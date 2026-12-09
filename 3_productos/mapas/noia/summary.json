@@ -1,0 +1,102 @@
+{
+ "site": "noia",
+ "name": "Ría de Noia (inner part)",
+ "licence": "CC BY 4.0",
+ "status": "preliminary public candidate (automatic mask, no accuracy assessment), pending the review of the authors",
+ "domain": "automatic",
+ "record_scenes": 143,
+ "record_first": "2021-01-02",
+ "record_last": "2026-11-02",
+ "tide_boundary": "EOT20 ocean tide model at the box centroid (no tide gauge)",
+ "pixels_with_elevation": 49281,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 2294,
+  "height": 2228,
+  "transform": [
+   6.8131202298017195,
+   0.0,
+   -1000773.8419809876,
+   0.0,
+   -6.8131202298017195,
+   5287270.646096878
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32629",
+  "shape": [
+   1279,
+   1147
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   500810.0,
+   0.0,
+   -10.0,
+   4744170.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3112,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 49281,
+    "min": -1.5241,
+    "p02": -1.3459,
+    "median": -0.1578,
+    "p98": 1.0303,
+    "max": 1.2086
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 49281,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.22,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 49281,
+    "min": 1.6223,
+    "p02": 4.0358,
+    "median": 45.0264,
+    "p98": 87.8355,
+    "max": 92.8419
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 49281,
+    "min": 0.0,
+    "p02": 0.0,
+    "median": 4.0,
+    "p98": 8.0,
+    "max": 9.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 49281,
+    "production_mask_px": 66198
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.055,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

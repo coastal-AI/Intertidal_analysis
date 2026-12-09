@@ -1,0 +1,7 @@
+site,rule,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+elbe,R2,not decisive [truth-sensitive],not decisive,not reachable,not decisive,not decisive,not decisive,decisive,not decisive,,False,True
+ems,R2,not decisive,not decisive,not decisive,not decisive,not decisive,not decisive,not applicable,not decisive,,False,False
+western_scheldt,R2,not decisive,not decisive,not reachable,not decisive,not decisive,not decisive,not applicable,not decisive,,False,False
+oosterschelde,R2,not decisive,not decisive,not reachable,not decisive,not decisive,not decisive,not applicable,not decisive,,False,False
+sf_bay_south,R2,decisive,decisive,not reachable,decisive,decisive,decisive,not applicable,decisive,,False,False
+tauranga,R2,decisive,decisive,not reachable,decisive,decisive,decisive,not applicable,decisive,,False,False

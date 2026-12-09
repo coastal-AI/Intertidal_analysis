@@ -1,0 +1,7 @@
+site,better_on_all_three_scores,worse_somewhere,drmse_le_minus_005
+elbe,True,False,True
+ems,True,False,True
+western_scheldt,False,True,False
+oosterschelde,False,True,False
+sf_bay_south,True,False,True
+tauranga,True,False,True

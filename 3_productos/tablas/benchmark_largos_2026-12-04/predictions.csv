@@ -1,0 +1,6 @@
+prediction,per_site,result
+p1,"{""elbe"": false, ""ems"": false, ""tauranga"": true}",not held
+p2,"{""elbe"": false, ""western_scheldt"": false, ""sf_bay_south"": null, ""tauranga"": false}",not held
+p3,"{""elbe"": true, ""ems"": true, ""western_scheldt"": true, ""oosterschelde"": true, ""sf_bay_south"": true, ""tauranga"": true}",held
+p4,"{""elbe gain (m) by band"": {""outer"": 0.05809745255385923, ""middle"": 0.15408300522234114, ""inner"": 0.21447132219030451}}",held
+p5,"{""western_scheldt"": {""NIDEM rmse"": ""better"", ""NIDEM sd"": ""better"", ""DEA rmse"": ""tied"", ""DEA sd"": ""worse"", ""CXR rmse"": ""better"", ""CXR sd"": ""better"", ""TAU0 rmse"": ""no clear change"", ""TAU0 sd"": ""no clear change""}, ""oosterschelde"": {""NIDEM rmse"": ""tied"", ""NIDEM sd"": ""better"", ""DEA rmse"": ""worse"", ""DEA sd"": ""tied"", ""CXR rmse"": ""better"", ""CXR sd"": ""better"", ""TAU0 rmse"": ""hurts"", ""TAU0 sd"": ""the delay helps""}, ""sf_bay_south"": {""NIDEM rmse"": ""better"", ""NIDEM sd"": ""better"", ""DEA rmse"": ""better"", ""DEA sd"": ""better"", ""CXR rmse"": ""better"", ""CXR sd"": ""better"", ""TAU0 rmse"": ""the delay helps"", ""TAU0 sd"": ""the delay helps""}}",no direction predicted

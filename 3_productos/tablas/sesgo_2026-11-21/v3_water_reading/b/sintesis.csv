@@ -1,0 +1,5 @@
+verdad,f1,f2,f3,b1_verdad,corchete_eps_f2_inf,corchete_eps_f2_sup,eps_f1_somero,eps_f1_hondo,lectura,estado
+villaviciosa_2020,no óptico (+),inconcluso,cumple,ninguno,0.022526262844248662,0.12252626284424865,0.15167232382878082,0.1318394945953789,"pendiente de (c): parte no óptica (+) si (c) da no óptico (+); si no, mixto o sin resolver",pendiente de (c)
+eo_2020,inconcluso (f3),inconcluso,no cumple,β<0,0.049260336735544974,0.14926033673554495,0.22406781499374473,0.19288389628227876,mixto o sin resolver,decidida sin (c)
+foz_2016,inconcluso (f3),óptico,no cumple,β<0,-0.07699040753967756,0.02300959246032243,0.06412535756151694,0.04070894216189805,mixto o sin resolver,decidida sin (c)
+urdaibai_2024,óptico,inconcluso,cumple,β<0,-0.1394310276033174,-0.039431027603317424,-0.0020460225725071335,-0.015482537964372677,mixto o sin resolver,decidida sin (c)

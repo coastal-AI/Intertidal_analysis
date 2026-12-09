@@ -1,0 +1,66 @@
+site,frame,reading,rule,a,b,metric,d_point,n90_reachable,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+oosterschelde,all,0,R1,NIDEM,MAREA-0,rmse,0.004491754647167889,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+oosterschelde,all,0,R1,NIDEM,MAREA-0,sd,-0.0056301259832351735,False,better [1 km: tied],better,not reachable,tied,better,better,not applicable,better [1 km: tied],,False,False
+oosterschelde,all,0,R1,DEA_t0,MAREA-0,rmse,0.05727301421908837,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,all,0,R1,DEA_t0,MAREA-0,sd,-0.0002174755720279753,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+oosterschelde,all,0,R1,CXR_t0,MAREA-0,rmse,-0.0459006213706131,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,all,0,R1,CXR_t0,MAREA-0,sd,-0.06274712013348963,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,all,0,R3,MAREA-0 τ=0,MAREA-0,rmse,0.03259583297265267,False,hurts [datum-sensitive],hurts,not reachable,hurts,hurts,no clear change,not applicable,hurts,,True,False
+oosterschelde,all,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.04737219411212104,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+oosterschelde,all,own,R1 (R4),NIDEM,MAREA V0,rmse,0.17228954570120233,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,all,own,R1 (R4),NIDEM,MAREA V0,sd,-0.04068535876266832,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,all,own,R1 (R4),DEA 0.1,MAREA V0,rmse,0.15097436210958334,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,all,own,R1 (R4),DEA 0.1,MAREA V0,sd,-0.028335334493938352,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,all,own,R1 (R4),CXR 0.2,MAREA V0,rmse,0.015602631097055897,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,all,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.09577547548463355,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,0.12278008751787595,False,hurts,hurts,not reachable,hurts,hurts,hurts,not applicable,hurts,,False,False
+oosterschelde,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.04474155004663427,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+oosterschelde,outer,0,R1,NIDEM,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R1,NIDEM,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R1,DEA_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R1,DEA_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R1,CXR_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R1,CXR_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R3,MAREA-0 τ=0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,0,R3,MAREA-0 τ=0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R1 (R4),NIDEM,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R1 (R4),NIDEM,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R1 (R4),DEA 0.1,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R1 (R4),DEA 0.1,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R1 (R4),CXR 0.2,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R1 (R4),CXR 0.2,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,middle,0,R1,NIDEM,MAREA-0,rmse,0.004491754647167889,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+oosterschelde,middle,0,R1,NIDEM,MAREA-0,sd,-0.0056301259832351735,False,better [1 km: tied],better,not reachable,tied,better,better,not applicable,better [1 km: tied],,False,False
+oosterschelde,middle,0,R1,DEA_t0,MAREA-0,rmse,0.05727301421908837,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,middle,0,R1,DEA_t0,MAREA-0,sd,-0.0002174755720279753,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+oosterschelde,middle,0,R1,CXR_t0,MAREA-0,rmse,-0.0459006213706131,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,middle,0,R1,CXR_t0,MAREA-0,sd,-0.06274712013348963,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,middle,0,R3,MAREA-0 τ=0,MAREA-0,rmse,0.03259583297265267,False,hurts [datum-sensitive],hurts,not reachable,hurts,hurts,no clear change,not applicable,hurts,,True,False
+oosterschelde,middle,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.04737219411212104,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+oosterschelde,middle,own,R1 (R4),NIDEM,MAREA V0,rmse,0.17228954570120233,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,middle,own,R1 (R4),NIDEM,MAREA V0,sd,-0.04068535876266832,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,middle,own,R1 (R4),DEA 0.1,MAREA V0,rmse,0.15097436210958334,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,middle,own,R1 (R4),DEA 0.1,MAREA V0,sd,-0.028335334493938352,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,middle,own,R1 (R4),CXR 0.2,MAREA V0,rmse,0.015602631097055897,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+oosterschelde,middle,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.09577547548463355,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+oosterschelde,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,0.12278008751787595,False,hurts,hurts,not reachable,hurts,hurts,hurts,not applicable,hurts,,False,False
+oosterschelde,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.04474155004663427,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+oosterschelde,inner,0,R1,NIDEM,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R1,NIDEM,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R1,DEA_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R1,DEA_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R1,CXR_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R1,CXR_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R3,MAREA-0 τ=0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,0,R3,MAREA-0 τ=0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R1 (R4),NIDEM,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R1 (R4),NIDEM,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R1 (R4),DEA 0.1,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R1 (R4),DEA 0.1,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R1 (R4),CXR 0.2,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R1 (R4),CXR 0.2,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+oosterschelde,,,R2,,,,,,not decisive,not decisive,not reachable,not decisive,not decisive,not decisive,not applicable,not decisive,,False,False

@@ -1,0 +1,102 @@
+{
+ "site": "corme",
+ "name": "Ría de Corme e Laxe",
+ "licence": "CC BY 4.0",
+ "status": "preliminary public candidate (automatic mask, no accuracy assessment), pending the review of the authors",
+ "domain": "automatic",
+ "record_scenes": 131,
+ "record_first": "2021-01-02",
+ "record_last": "2026-10-13",
+ "tide_boundary": "EOT20 ocean tide model at the box centroid (no tide gauge)",
+ "pixels_with_elevation": 46921,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 2175,
+  "height": 1971,
+  "transform": [
+   6.86529041421207,
+   0.0,
+   -1005224.173713914,
+   0.0,
+   -6.86529041421207,
+   5357760.500750823
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32629",
+  "shape": [
+   1112,
+   1301
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   497560.0,
+   0.0,
+   -10.0,
+   4794140.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3205,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 46921,
+    "min": -1.5986,
+    "p02": -1.2905,
+    "median": -0.366,
+    "p98": 1.1749,
+    "max": 1.1749
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 46921,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.22,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 46921,
+    "min": 1.6375,
+    "p02": 6.5364,
+    "median": 38.5524,
+    "p98": 90.5788,
+    "max": 90.5788
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 46921,
+    "min": 0.0,
+    "p02": 1.0,
+    "median": 22.0,
+    "p98": 35.0,
+    "max": 38.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 46921,
+    "production_mask_px": 59291
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.055,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

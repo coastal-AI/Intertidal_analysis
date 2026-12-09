@@ -1,0 +1,62 @@
+site,code,text
+ortigueira,mask_open_sea_landward,the mask rule takes wide water on landward edge(s) as open sea: {'east': 169} px
+ortigueira,c_holes,"holes on the flats: 23,841 px (20% of the cleaned mask), largest patches [3958, 3007, 2045] px (1 px = 0.01 ha)"
+ortigueira,gauge_partial,the cached fer2 record (2015-01-01 to 2026-01-01) reads at 73% of the record scenes: EOT20 alone in [2026]
+ortigueira,C_partial,C from 92 of 130 record scenes (the others have no gauge data around them)
+ferrol,b_landward_water,"water reaches the landward north edge at px 0-277 (277 px, 258 of permanent water); joined to the mouth through the water: True"
+ferrol,b_landward_water,"water reaches the landward north edge at px 1026-1036 (10 px, 3 of permanent water); joined to the mouth through the water: False"
+ferrol,b_false_mouth,a second exit on the west sea edge at px 0-262 (243 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+ferrol,b_false_mouth,a second exit on the west sea edge at px 277-306 (2 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+ferrol,b_false_mouth,a second exit on the west sea edge at px 322-618 (254 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+ferrol,b_cut_mask,"14% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [1823, 518, 469] px"
+ferrol,mask_ria_removed,"the ría stage of the mask cleaning removed 16,243 px (14% of the mask): a ría cut by a bridge or causeway keeps only its seaward part"
+ferrol,mask_open_sea_landward,"the mask rule takes wide water on landward edge(s) as open sea: {'north': 173, 'south': 159} px"
+ferrol,c_holes,"holes on the flats: 40,924 px (48% of the cleaned mask), largest patches [5468, 4966, 3572] px (1 px = 0.01 ha)"
+ferrol,gauge_partial,the cached fer2 record (2015-01-01 to 2026-01-01) reads at 78% of the record scenes: EOT20 alone in [2026]
+ferrol,C_partial,C from 130 of 171 record scenes (the others have no gauge data around them)
+betanzos,a_published_delay,"Ponte +55 min and Ares +10 min after A Coruña (IHM table): about +45 min inside; MAREA inner sections [0.0, 9.0, 13.0] min (bootstrap 0.0 to 23.450904315558667), largest delay per pixel 11 min"
+betanzos,b_landward_water,"water reaches the landward south edge at px 130-158 (28 px, 0 of permanent water); joined to the mouth through the water: False"
+betanzos,b_landward_water,"water reaches the landward west edge at px 0-13 (13 px, 1 of permanent water); joined to the mouth through the water: True"
+betanzos,b_cut_mask,"35% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [20460, 838, 151] px"
+betanzos,mask_ria_removed,"the ría stage of the mask cleaning removed 24,882 px (32% of the mask): a ría cut by a bridge or causeway keeps only its seaward part"
+betanzos,c_holes,"holes on the flats: 8,058 px (16% of the cleaned mask), largest patches [655, 515, 353] px (1 px = 0.01 ha)"
+betanzos,gauge_missing,no cached record of coru: the boundary is EOT20 alone (the consensus would need an IOC download)
+betanzos,gauge_not_nearest,"make_boundary would take the nearest IOC gauge, cor2, not the planned coru"
+betanzos,C_eot20_rule,"C by the EOT20-alone rule of Villaviciosa, with the non-tidal level of Ferrol2 (16 km away), on 143 of 189 scenes"
+corme,c_holes,"holes on the flats: 8,763 px (16% of the cleaned mask), largest patches [853, 808, 290] px (1 px = 0.01 ha)"
+corme,gauge_missing,no cached record of coru: the boundary is EOT20 alone (the consensus would need an IOC download)
+corme,gauge_not_nearest,"make_boundary would take the nearest IOC gauge, lang, not the planned coru"
+corme,C_eot20_rule,"C by the EOT20-alone rule of Villaviciosa, with the non-tidal level of Ferrol2 (62 km away), on 106 of 131 scenes"
+noia,b_inner_ria_only,"the box covers only the inner ría: the distance and the delays start at its west edge, not at the mouth of the ría"
+noia,c_holes,"holes on the flats: 13,302 px (21% of the cleaned mask), largest patches [1889, 1104, 830] px (1 px = 0.01 ha)"
+noia,gauge_missing,no cached record of vil2: the boundary is EOT20 alone (the consensus would need an IOC download)
+noia,C_eot20_rule,"C by the EOT20-alone rule of Villaviciosa, with the non-tidal level of Ferrol2 (94 km away), on 113 of 143 scenes"
+tina_menor,b_cut_mask,"13% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [800, 461, 164] px"
+tina_menor,c_holes,"holes on the flats: 4,499 px (30% of the cleaned mask), largest patches [658, 430, 380] px (1 px = 0.01 ha)"
+tina_menor,gauge_partial,"the cached san2 record (2023-01-01 to 2026-01-01) reads at 46% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+tina_menor,no_C,C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9319) m once Z0 is known
+san_vicente,mask_open_sea_landward,the mask rule takes wide water on landward edge(s) as open sea: {'east': 80} px
+san_vicente,c_holes,"holes on the flats: 4,914 px (13% of the cleaned mask), largest patches [2175, 206, 169] px (1 px = 0.01 ha)"
+san_vicente,gauge_partial,"the cached san2 record (2023-01-01 to 2026-01-01) reads at 45% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+san_vicente,no_C,C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9317) m once Z0 is known
+santander,a_published_delay,"Maura +9 min and Astillero +20 min after Promontorio, the gauge of the boundary (Derrotero); the v3 production (2023-2025, 51 scenes) fitted 0 there; MAREA inner sections [0.0, 0.0, 0.0] min (bootstrap 0.0 to 2.3066587996612524), largest delay per pixel 0 min"
+santander,b_landward_water,"water reaches the landward west edge at px 0-41 (41 px, 36 of permanent water); joined to the mouth through the water: True"
+santander,b_landward_water,"water reaches the landward east edge at px 0-23 (23 px, 19 of permanent water); joined to the mouth through the water: True"
+santander,b_false_mouth,a second exit on the north sea edge at px 0-19 (13 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+santander,b_false_mouth,a second exit on the north sea edge at px 51-263 (204 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+santander,b_false_mouth,a second exit on the north sea edge at px 350-373 (2 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+santander,b_cut_mask,"17% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [1465, 886, 829] px"
+santander,mask_ria_removed,"the ría stage of the mask cleaning removed 12,853 px (11% of the mask): a ría cut by a bridge or causeway keeps only its seaward part"
+santander,mask_open_sea_landward,"the mask rule takes wide water on landward edge(s) as open sea: {'west': 34, 'east': 19} px"
+santander,c_holes,"holes on the flats: 10,779 px (11% of the cleaned mask), largest patches [928, 805, 695] px (1 px = 0.01 ha)"
+santander,gauge_partial,"the cached san2 record (2023-01-01 to 2026-01-01) reads at 52% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+santander,no_C,C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9269) m once Z0 is known
+mogro,b_false_mouth,a second exit on the north sea edge at px 445-541 (77 px of permanent water not joined to the open sea): it seeds the distance as a mouth
+mogro,b_cut_mask,"13% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [1399, 533, 52] px"
+mogro,c_holes,"holes on the flats: 4,420 px (22% of the cleaned mask), largest patches [1702, 1386, 513] px (1 px = 0.01 ha)"
+mogro,gauge_partial,"the cached san2 record (2023-01-01 to 2026-01-01) reads at 54% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+mogro,no_C,C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9351) m once Z0 is known
+santona_wide,b_cut_mask,"18% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [15959, 928, 399] px"
+santona_wide,c_holes,"holes on the flats: 8,596 px (7% of the cleaned mask), largest patches [879, 519, 344] px (1 px = 0.01 ha)"
+santona_wide,gauge_partial,"the cached san2 record (2023-01-01 to 2026-01-01) reads at 60% of the record scenes: EOT20 alone in [2022, 2026]"
+santona_wide,no_C,C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9330) m once Z0 is known

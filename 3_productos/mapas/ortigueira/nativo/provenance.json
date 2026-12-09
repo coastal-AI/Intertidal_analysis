@@ -1,0 +1,102 @@
+{
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "site": "ortigueira",
+ "started_utc": "2026-11-23T22:45:08Z",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "tracked_changes": true,
+ "code_diff_vs_commit": "",
+ "python": "3.13.3",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "scipy": "1.17.1",
+  "skimage": "0.26.0",
+  "xarray": "2025.1.1",
+  "pyintertidal": "0.1.0"
+ },
+ "mask_rule": {
+  "k": 3,
+  "passes": 1,
+  "edge": "reflect",
+  "ria": {
+   "family": "opening",
+   "param": 10,
+   "base": "M",
+   "gap": 3,
+   "mouth": true
+  }
+ },
+ "inputs": {
+  "logs/v2/claude/est10/est10_boxes.py": "5ab478aaa045dccc425fc0c9164089c11d65c46a4e8fac1e371a79b0634d6e35",
+  "est10_mask.py": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "results/est10/products_ortigueira_10m/overpass_times.json": "7ef20e5b0aec96af34b0fb733699107c87721721aa57425119c566804368514d",
+  "pyintertidal/marea.py": "d26974d6af68b82a25e188384d9a67baa59b16761de4e20fbebca0859dbd80ff",
+  "pyintertidal/boundary.py": "a752d090d6431f0c147506f7d0c409f741f70421c14eb560774ded1fdfdde532",
+  "pyintertidal/geometry.py": "da56e6b5954f74a94498056be66a6279524dbb1fcc9670da2257f90299b26964",
+  "pyintertidal/gauges.py": "2782969c355e223ee91e6498c29397fac690656676daf5146e053a6f5556d370",
+  "experiments/v3/datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3",
+  "results/scene_rule_choice/decision.json": "44c4551ccdab1c65cd43ed6d3e5c00876ea709a2d3403cbdd1b45502769d8713",
+  "data_v4/gauges/ioc_fer2_2015-01-01_2019-12-31.json": "8f4ad6f1e9c67abe421715e379c7dda51fac36002f67207865cb19dbcb44a771",
+  "data_v4/gauges/ioc_fer2_2017-01-01_2023-12-31.json": "02b862f62b4473e852a00eebcacedca9fe95c3e916a48eb32ddbedd0a7217cb8",
+  "data_v4/gauges/ioc_fer2_2023-01-01_2025-12-31.json": "8c80b7aa1e82d42c6f3332ab63ab2d67f9390132ce1286a0e01b2eacb2200ceb",
+  "data_v4/gauges/ioc_fer2_2025-09-27_2025-12-31.json": "fd79ac337d83dde03cad7de5fb1fd41139f9bc3f9f0bb4826c5858bdc2dd363d"
+ },
+ "finished_utc": "2026-11-23T23:13:32Z",
+ "minutes": 28.6,
+ "outputs": {
+  "results/est10/products_ortigueira_10m/comparison_eot20_g1/marea_effect_by_band.csv": {
+   "bytes": 449,
+   "sha256": "64976867fc2cf5effa00f61d50063d5f477fb78a2b535f1bb273e230ee9ef228"
+  },
+  "results/est10/products_ortigueira_10m/comparison_eot20_g1/products.npz": {
+   "bytes": 748662,
+   "sha256": "69ef3b47b3a1672bf76265b2ff1573682384d9604d267ce42a3f0beeb94892f8"
+  },
+  "results/est10/products_ortigueira_10m/datum_nmma.json": {
+   "bytes": 4425,
+   "sha256": "35645bdcbf758bed0044381d7651f5a54c986a33375f4d88bb21fa9391cd9cb3"
+  },
+  "results/est10/products_ortigueira_10m/datum_nmma_scenes.csv": {
+   "bytes": 8140,
+   "sha256": "e78c147ddaa6fa562506a96118397f44e40d24dbc31fe7d65a425e38f1157b6f"
+  },
+  "results/est10/products_ortigueira_10m/est10_checks.json": {
+   "bytes": 4982,
+   "sha256": "610b47c32c41e1c3e170e60915812fe0bf9acfd6b6d5d56349d2649a8ae775cf"
+  },
+  "results/est10/products_ortigueira_10m/est10_edges.csv": {
+   "bytes": 146,
+   "sha256": "a1498eae3664c6de676445cbd408d87ae9d13571ce8611ba5301fe754c5578b1"
+  },
+  "results/est10/products_ortigueira_10m/est10_mask_flags.npz": {
+   "bytes": 190892,
+   "sha256": "2e1b8785a2b72996c1cce6427a37f660cd7a5693f6f7fee273f974c20a441a0d"
+  },
+  "results/est10/products_ortigueira_10m/marea_eot20_g1/figure.png": {
+   "bytes": 140239,
+   "sha256": "85010d40c6153cd7b4f1d783a0e51c586950e9f92efbfab913163fa40ad35596"
+  },
+  "results/est10/products_ortigueira_10m/marea_eot20_g1/marea.npz": {
+   "bytes": 596852,
+   "sha256": "f09c06b4fcfc4e74300b400f557c194e3a202886947bb6646065513923d34bb3"
+  },
+  "results/est10/products_ortigueira_10m/marea_eot20_g1/result.json": {
+   "bytes": 3277,
+   "sha256": "facc650283e421ea29f99e8d53099693afea356b2332634b8eaa7c3e25d2c13a"
+  },
+  "results/est10/products_ortigueira_10m/marea_extract.npz": {
+   "bytes": 294192093,
+   "sha256": "bef1ec0a5858d4f4e35d76ec23364d286abef7cef70d5295addc981f4f555c9f"
+  },
+  "results/est10/products_ortigueira_10m/quicklook_ortigueira.png": {
+   "bytes": 267313,
+   "sha256": "d0de1e58bcdad8c52a4913895c5f2cc494e7020690c7f3f3e8d6bce55b7e96ac"
+  },
+  "results/est10/products_ortigueira_10m/v3_production.json": {
+   "bytes": 2939,
+   "sha256": "ec945fe3121acab4ae5090c2764cb86435df15738b82cb445d4901e978687be2"
+  }
+ },
+ "cube_sha256": "7310bd8d62d68e6f7195086e94f8881c063345283efeb59e4a663941e526e365"
+}

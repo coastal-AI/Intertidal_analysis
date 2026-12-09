@@ -1,0 +1,42 @@
+constante,valor
+RUN,"{'registro': 'results/v3_nb05_nmma', 'todas': 'results/v3_nb05_nmma_ninf'}"
+N_REC,"{'villaviciosa_2020': 120, 'eo_2020': 100, 'foz_2016': 120, 'urdaibai_2024': 120}"
+EDGES,"(-0.8, 0.8, 0.05)"
+EXPOSED,0.3
+COVERED,0.5
+MIN_LOOKS,3
+BLOCK,50
+BLOCK_1KM,100
+PASO,10.0
+PLANO_MIN,5
+S_EDGES,"(0.01, 0.03, 0.05)"
+V_IMG,-0.5
+DESNUDO,-0.35
+V_MIN,0.05
+NEG,0.05
+MEAN,0.1
+A1,"(0.05, 0.02, 0.04)"
+B_DID,0.03
+C_SI,0.05
+C_NO,0.03
+P_SI,0.05
+P_NO,0.2
+VERANO,"(4, 5, 6, 7, 8, 9)"
+SUB,"(3, 0.5)"
+ORB_MIN,15
+MIN_COV,200
+GUARDA_TURB,3
+B_KEYS,"('eo_2020', 'villaviciosa_2020', 'foz_2016')"
+STAC_URL,'https:/search'
+STAC,"(1000, 30)"
+FLOOR,-0.07
+FLOOR_MARGIN,0.1
+C,"{'villaviciosa_2020': 0.34052979247965814, 'eo_2020': 0.3213511329918741, 'foz_2016': 0.31330293526983327, 'urdaibai_2024': 0.3801621027352827}"
+CAPAS,"{'villaviciosa_2020': [('IEO', 'ieo_capa36_zostera_noltii_asturias_villaviciosa.geojson', 'ESPECIE', 'Zostera noltii')], 'eo_2020': [('IEO', 'ieo_capa36_zostera_noltii_asturias_eo.geojson', 'ESPECIE', 'Zostera noltii')], 'foz_2016': [('IEO', 'ieo_capa32_praderas_galicia_foz.geojson', 'ESPECIE', 'Zostera noltei')], 'urdaibai_2024': [('IEO', 'ieo_capa41_praderas_paisvasco_urdaibai.geojson', 'ESPECIE', 'Zostera'), ('AZTI', 'emodnet_seagrass_eov_poly_2025_urdaibai_azti2009.json', 'eunis_code', 'A2.61')]}"
+CUOTA_TOL,0.005
+PRED_A1,"{'villaviciosa_2020': (0.03, 0.06), 'eo_2020': (0.03, 0.15), 'foz_2016': (0.03, 0.06), 'urdaibai_2024': (0.03, 0.06)}"
+PRED_A2,"{'villaviciosa_2020': (0.0, 0.03), 'eo_2020': (0.04, 0.09), 'foz_2016': (0.0, 0.03), 'urdaibai_2024': (0.0, 0.03)}"
+BOOT,2000
+PERM,2000
+SEED,20261119
+KEYS,"['villaviciosa_2020', 'eo_2020', 'foz_2016', 'urdaibai_2024']"

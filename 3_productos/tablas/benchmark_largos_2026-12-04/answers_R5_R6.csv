@@ -1,0 +1,9 @@
+rule,variant,no_interval_sites,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+R5,six sites,{},not shown,not shown,not shown,not shown,not shown,not shown,not shown,not shown,,False,False
+R6,six sites,{},the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,,False,False
+R5,without Tauranga,{},not shown,not shown,not shown,not shown,not shown,not shown,not shown,not shown,,False,False
+R6,without Tauranga,{},the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,,False,False
+R5,without the Ems,{},not shown,not shown,not reachable,not shown,not shown,not shown,not shown,not shown,,False,False
+R6,without the Ems,{},the delay explains the gain,the delay explains the gain,not reachable,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,,False,False
+R5,without the Westerschelde outer band,{},not shown,not shown,not shown,not shown,not shown,not shown,not shown,not shown,,False,False
+R6,without the Westerschelde outer band,{},the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,the delay explains the gain,,False,False

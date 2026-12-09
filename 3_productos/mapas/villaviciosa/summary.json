@@ -1,0 +1,102 @@
+{
+ "site": "villaviciosa",
+ "name": "Ría de Villaviciosa",
+ "licence": "CC BY 4.0",
+ "status": "public candidate, pending the review of the authors",
+ "domain": "hand-cleaned",
+ "record_scenes": 97,
+ "record_first": "2023-01-06",
+ "record_last": "2025-12-28",
+ "tide_boundary": "EOT20 ocean tide model at the site centroid (no tide gauge)",
+ "pixels_with_elevation": 26964,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 1451,
+  "height": 1432,
+  "transform": [
+   6.894355949183854,
+   0.0,
+   -605238.3378542722,
+   0.0,
+   -6.894355949183854,
+   5396428.72891545
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32630",
+  "shape": [
+   915,
+   915
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   301020.0,
+   0.0,
+   -10.0,
+   4824840.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3778,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 26964,
+    "min": -2.1725,
+    "p02": -1.3597,
+    "median": 0.1303,
+    "p98": 0.943,
+    "max": 1.1462
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 26964,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.22,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 26964,
+    "min": 0.1795,
+    "p02": 8.241,
+    "median": 53.2863,
+    "p98": 80.1347,
+    "max": 86.4296
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 26964,
+    "min": 0.0,
+    "p02": 1.0,
+    "median": 6.0,
+    "p98": 15.0,
+    "max": 16.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 26964,
+    "production_mask_px": 32120
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.055,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

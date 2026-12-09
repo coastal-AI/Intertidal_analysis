@@ -1,0 +1,102 @@
+{
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "site": "noia",
+ "started_utc": "2026-11-23T22:49:05Z",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "tracked_changes": true,
+ "code_diff_vs_commit": "",
+ "python": "3.13.3",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "scipy": "1.17.1",
+  "skimage": "0.26.0",
+  "xarray": "2025.1.1",
+  "pyintertidal": "0.1.0"
+ },
+ "mask_rule": {
+  "k": 3,
+  "passes": 1,
+  "edge": "reflect",
+  "ria": {
+   "family": "opening",
+   "param": 10,
+   "base": "M",
+   "gap": 3,
+   "mouth": true
+  }
+ },
+ "inputs": {
+  "logs/v2/claude/est10/est10_boxes.py": "5ab478aaa045dccc425fc0c9164089c11d65c46a4e8fac1e371a79b0634d6e35",
+  "est10_mask.py": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "results/est10/products_noia_10m/overpass_times.json": "4075cf130f6054b852326f7bc65aeccc6356aacc81394e2a1c0b43ceb9eb32f6",
+  "pyintertidal/marea.py": "d26974d6af68b82a25e188384d9a67baa59b16761de4e20fbebca0859dbd80ff",
+  "pyintertidal/boundary.py": "a752d090d6431f0c147506f7d0c409f741f70421c14eb560774ded1fdfdde532",
+  "pyintertidal/geometry.py": "da56e6b5954f74a94498056be66a6279524dbb1fcc9670da2257f90299b26964",
+  "pyintertidal/gauges.py": "2782969c355e223ee91e6498c29397fac690656676daf5146e053a6f5556d370",
+  "experiments/v3/datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3",
+  "results/scene_rule_choice/decision.json": "44c4551ccdab1c65cd43ed6d3e5c00876ea709a2d3403cbdd1b45502769d8713",
+  "data_v4/gauges/ioc_fer2_2015-01-01_2019-12-31.json": "8f4ad6f1e9c67abe421715e379c7dda51fac36002f67207865cb19dbcb44a771",
+  "data_v4/gauges/ioc_fer2_2017-01-01_2023-12-31.json": "02b862f62b4473e852a00eebcacedca9fe95c3e916a48eb32ddbedd0a7217cb8",
+  "data_v4/gauges/ioc_fer2_2023-01-01_2025-12-31.json": "8c80b7aa1e82d42c6f3332ab63ab2d67f9390132ce1286a0e01b2eacb2200ceb",
+  "data_v4/gauges/ioc_fer2_2025-09-27_2025-12-31.json": "fd79ac337d83dde03cad7de5fb1fd41139f9bc3f9f0bb4826c5858bdc2dd363d"
+ },
+ "finished_utc": "2026-11-23T23:10:27Z",
+ "minutes": 21.4,
+ "outputs": {
+  "results/est10/products_noia_10m/comparison_eot20_g0/marea_effect_by_band.csv": {
+   "bytes": 347,
+   "sha256": "2ba66804abb5cbe5c5932fd0bad01be11b9326c10f768effd339394003db869e"
+  },
+  "results/est10/products_noia_10m/comparison_eot20_g0/products.npz": {
+   "bytes": 483118,
+   "sha256": "362b839b5f3c77b4d5871324518252a5828abab0a9aa5683ed8f8d1ea6f0be58"
+  },
+  "results/est10/products_noia_10m/datum_nmma.json": {
+   "bytes": 3856,
+   "sha256": "3e83359dc0baf4acb7706ad2f5975ea7505349fb83332f079c43c1fd50ee12b0"
+  },
+  "results/est10/products_noia_10m/datum_nmma_scenes.csv": {
+   "bytes": 8509,
+   "sha256": "02e6691a928a8f816873c29f41b9febd01b1c76f78927b0ef7f99338a2517e9c"
+  },
+  "results/est10/products_noia_10m/est10_checks.json": {
+   "bytes": 4277,
+   "sha256": "bc5db1566157934e1130e0ef4cdc37989ad022a15047667523294090d4a4dc21"
+  },
+  "results/est10/products_noia_10m/est10_edges.csv": {
+   "bytes": 210,
+   "sha256": "1496ea4a2e948eb6fbfbbe982174a8cb1c24dec6623cb687e4e65235bfe6d824"
+  },
+  "results/est10/products_noia_10m/est10_mask_flags.npz": {
+   "bytes": 110813,
+   "sha256": "a6ec520d1e8dc6431f7ee689fe295518fab91773fcbb32077e1de6103609d1cc"
+  },
+  "results/est10/products_noia_10m/marea_eot20_g0/figure.png": {
+   "bytes": 128864,
+   "sha256": "77093281609b8447fc595bf8f07ab699bfdd8d0f4123c7dd413511afdecb8f1d"
+  },
+  "results/est10/products_noia_10m/marea_eot20_g0/marea.npz": {
+   "bytes": 378082,
+   "sha256": "809d42b087b585d52a7e5a9d2d0e352a4909499412be7320b64a3653bd22fa2f"
+  },
+  "results/est10/products_noia_10m/marea_eot20_g0/result.json": {
+   "bytes": 3444,
+   "sha256": "e56d23243b9f68b8f7cdd88a71368b4fdd40c5be7dc8469a19476e45db68d24d"
+  },
+  "results/est10/products_noia_10m/marea_extract.npz": {
+   "bytes": 104789277,
+   "sha256": "11f8715e49463f03d175cd305a94ec3d8b3125b4f2ec8c67d16f023c8dd5c68e"
+  },
+  "results/est10/products_noia_10m/quicklook_noia.png": {
+   "bytes": 226413,
+   "sha256": "edb4813ad9fbeb1ccb3a1489ce31bdf1eb047805bcda5f2f804a643e5baeddf8"
+  },
+  "results/est10/products_noia_10m/v3_production.json": {
+   "bytes": 2599,
+   "sha256": "db7e4a547d54db684c06034744099c29e5ad4e304d5e1c23a258f83d9bfcf2dd"
+  }
+ },
+ "cube_sha256": "a56a4fb75c387bf45a57efcfb65c66a8f76ca34960135a20dc46310da6e9c904"
+}

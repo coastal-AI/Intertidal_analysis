@@ -1,0 +1,25 @@
+prediccion,verdad,cumplida,detalle
+(q1),villaviciosa_2020,True,"{'MAREA': 'coincide', 'CXR': 'lee más alto'}"
+(q2),villaviciosa_2020,True,"{'cxr': {'MAREA − CXR': 'MAREA mejor', 'CXR − NIDEM': 'CXR peor', 'CXR − DEA': 'CXR peor'}, 'd_rmse': {'MAREA − NIDEM': -0.0075, 'MAREA − DEA': -0.0025, 'DEA − NIDEM': -0.0051}}"
+(q3),villaviciosa_2020,True,MAREA peor
+(q4),villaviciosa_2020,True,"{'MAREA': 'baja', 'DEA': 'baja', 'CXR': 'baja'}"
+(q5),villaviciosa_2020,True,"{'comunes_a_los_cuatro': 17063, 'enmienda_27': 17022}"
+(q6),villaviciosa_2020,False,inconcluso (ventana)
+(q1),eo_2020,True,"{'MAREA': 'coincide', 'CXR': 'lee más alto'}"
+(q2),eo_2020,True,"{'cxr': {'MAREA − CXR': 'MAREA mejor', 'CXR − NIDEM': 'CXR peor', 'CXR − DEA': 'CXR peor'}, 'd_rmse': {'MAREA − NIDEM': -0.0008, 'MAREA − DEA': -0.0142, 'DEA − NIDEM': 0.0134}}"
+(q3),eo_2020,True,MAREA peor
+(q4),eo_2020,True,"{'MAREA': 'baja', 'DEA': 'baja', 'CXR': 'baja'}"
+(q5),eo_2020,True,"{'comunes_a_los_cuatro': 11059, 'enmienda_27': 10942}"
+(q6),eo_2020,True,MAREA mejor
+(q1),foz_2016,True,"{'MAREA': 'coincide', 'CXR': 'lee más alto'}"
+(q2),foz_2016,True,"{'cxr': {'MAREA − CXR': 'MAREA mejor', 'CXR − NIDEM': 'CXR peor', 'CXR − DEA': 'CXR peor'}, 'd_rmse': {'MAREA − NIDEM': 0.0155, 'MAREA − DEA': 0.0036, 'DEA − NIDEM': 0.0118}}"
+(q3),foz_2016,,inconcluso (ventana)
+(q4),foz_2016,True,"{'MAREA': 'baja', 'DEA': 'baja', 'CXR': 'baja'}"
+(q5),foz_2016,True,"{'comunes_a_los_cuatro': 15916, 'enmienda_27': 15903}"
+(q6),foz_2016,True,empate
+(q1),urdaibai_2024,True,"{'MAREA': 'inconcluso', 'CXR': 'lee más alto'}"
+(q2),urdaibai_2024,True,"{'cxr': {'MAREA − CXR': 'empate', 'CXR − NIDEM': 'empate', 'CXR − DEA': 'empate'}, 'd_rmse': {'MAREA − NIDEM': -0.0114, 'MAREA − DEA': 0.002, 'DEA − NIDEM': -0.0133}}"
+(q3),urdaibai_2024,True,MAREA mejor
+(q4),urdaibai_2024,True,"{'MAREA': 'baja', 'DEA': 'baja', 'CXR': 'baja'}"
+(q5),urdaibai_2024,True,"{'comunes_a_los_cuatro': 7623, 'enmienda_27': 7608}"
+(q6),urdaibai_2024,True,empate

@@ -1,0 +1,18 @@
+constante,valor,uso
+EDGES,"−0,8 a +0,8 m, paso 0,05","(c), (e)"
+RATE / DT,0.15 m/h / 15 min,fase (R1)
+EXPOSED / COVERED / MIN_LOOKS,0.3 / 0.5 m / 3,"(c), (e)"
+THETAS,"(-0.1, 0.0, 0.1, 0.2)",(c)
+C_ENTRY,"mediana expuesta < −0,15 y cubierta > +0,25",(c)
+CONTRAST,0.02,(e3)
+A_B03 / A_B08 / PATH,"0.063 / (3.41, 3.54) m⁻¹ / (2.0, 2.4)",(c): pendiente física
+"K profunda (K3, K8)","(0.126, 6.82)",(c)
+"K somera (K3, K8)","(0.1512, 8.496)",(c)
+D_K,"(0.05, 0.15)",(e3): horquilla de ε
+FLOOR (item8_suelo_y_vuelo.csv) / FLOOR_MARGIN,-0.07 / 0.1 m,versión de Mundaka 2024
+BLOCK,50 px (sensibilidad 100 px),"(c); en (e), solo la sensibilidad"
+BLOCK_MIN_B1 / BLOCK_MIN_B2P / LOT_MIN,30 / 100 / 30 px,otras pruebas: no se usan aquí
+B3_MIN_COVERED_PX / B3_MIN_LOOKS,200 / 500,otras pruebas: no se usan aquí
+SLOPE_SEEN,"−2,55 / −3,05 m por unidad de NDWI",otras pruebas: no se usa aquí
+NEG / MEAN,0.05 / 0.1 m,"(c), (e)"
+BOOT / SEED,2000 / 20261119,"(c), (e)"

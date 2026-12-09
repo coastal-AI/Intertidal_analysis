@@ -1,0 +1,134 @@
+{
+ "schema": "marea-tide-levels/2",
+ "site": "betanzos",
+ "tide_model": "EOT20",
+ "tide_point_4326": [
+  -8.235,
+  43.3325
+ ],
+ "epoch": {
+  "first_utc": "2007-01-01 00:00:00",
+  "last_utc": "2025-12-31 23:50:00",
+  "step_min": 10,
+  "samples": 999360
+ },
+ "definition": "EOT20 tide model at the site, 19 years (2007-2025) every 10 min. LAT and HAT: its lowest and highest levels. MSL: its mean. MLWS, MLWN, MHWN and MHWS: the means of its tidal-day low and high waters on spring and on neap days.",
+ "heights": {
+  "level_m": "m above the mean sea level of the tide model at the site (the zero of the map heights)",
+  "level_nmma_m": "m above NMMA (mean sea level at Alicante): level_m + C",
+  "C_m": 0.3258,
+  "C_sigma_m": 0.055,
+  "C_source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 143 of its 189 images"
+ },
+ "map": {
+  "images": 189,
+  "period": "2022-2026",
+  "z_p01_m": -1.503,
+  "z_p99_m": 1.045,
+  "rule": "A datum is drawn only between the 1st and 99th percentiles of the mapped heights, inside the automatic intertidal mask.",
+  "pixels": 41372
+ },
+ "springs_neaps": {
+  "springs": 470,
+  "neaps": 470,
+  "mean_spring_range_m": 3.358,
+  "mean_neap_range_m": 1.497
+ },
+ "levels": [
+  {
+   "id": "LAT",
+   "name": "Lowest astronomical tide",
+   "level_m": -2.195,
+   "level_nmma_m": -1.869,
+   "emersion_pct": 0.0,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "below the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "MLWS",
+   "name": "Mean low water springs",
+   "level_m": -1.686,
+   "level_nmma_m": -1.36,
+   "emersion_pct": 1.6,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "below the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "MLWN",
+   "name": "Mean low water neaps",
+   "level_m": -0.754,
+   "level_nmma_m": -0.428,
+   "emersion_pct": 25.1,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 41,
+   "length_m": 14503.4
+  },
+  {
+   "id": "MSL",
+   "name": "Mean sea level",
+   "level_m": 0.0,
+   "level_nmma_m": 0.326,
+   "emersion_pct": 49.9,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 59,
+   "length_m": 20971.7
+  },
+  {
+   "id": "MHWN",
+   "name": "Mean high water neaps",
+   "level_m": 0.743,
+   "level_nmma_m": 1.069,
+   "emersion_pct": 74.5,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 5,
+   "length_m": 1035.3
+  },
+  {
+   "id": "MHWS",
+   "name": "Mean high water springs",
+   "level_m": 1.672,
+   "level_nmma_m": 1.998,
+   "emersion_pct": 98.4,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "above the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "HAT",
+   "name": "Highest astronomical tide",
+   "level_m": 2.221,
+   "level_nmma_m": 2.547,
+   "emersion_pct": 100.0,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "above the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  }
+ ],
+ "lines_file": "tide_lines.geojson",
+ "cotidal": {
+  "drawn": false,
+  "max_delay_min": 11,
+  "why_not": "Lines of equal delay are drawn at Mundaka only."
+ },
+ "licence": "CC BY 4.0",
+ "attribution": "MAREA products by the authors of the MAREA project (see 3_productos/README.md), CC BY 4.0. Contains modified Copernicus Sentinel-2 data processed in the Copernicus Data Space Ecosystem. Tide: EOT20 (Hart-Davis et al., 2021, Earth System Science Data 13, 3869-3884; CC BY 4.0) and, where stated, sea-level records of the IOC Sea Level Station Monitoring Facility (VLIZ/IOC-UNESCO).",
+ "domain": "Pixels with a MAREA elevation inside an automatic intertidal mask: the mask of the production (the pixels seen wet in 10 to 90 % of more than 30 clear Sentinel-2 looks), cleaned by a fixed rule without any hand editing: a 3 x 3 median filter removes isolated pixels, then only the pieces connected to the estuary, which reaches the open sea at its mouth, are kept. Every layer of the site is drawn on these pixels and nowhere else.",
+ "preliminary": "Preliminary: the mask was made by a rule and not checked by hand, and these elevations have no accuracy assessment (no survey of the ground at this site).",
+ "licence_note": "CC BY 4.0: the tide boundary of this map is the EOT20 model alone (CC BY 4.0); no IOC tide-gauge record enters the elevations."
+}

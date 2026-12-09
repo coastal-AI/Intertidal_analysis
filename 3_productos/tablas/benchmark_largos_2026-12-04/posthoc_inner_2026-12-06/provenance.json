@@ -1,0 +1,27 @@
+{
+ "note": "post hoc, not registered; asked 2026-12-06 after the registered scores were seen",
+ "rule": "gauge cells with delay >= min + 2/3 (max - min) of the site gauge delays (gauge_lags.json)",
+ "asked": [
+  "western_scheldt",
+  "oosterschelde",
+  "sf_bay_south"
+ ],
+ "cut_min": {
+  "elbe": 139.0,
+  "ems": 102.67,
+  "western_scheldt": 63.33,
+  "oosterschelde": 65.33,
+  "sf_bay_south": 57.0,
+  "tauranga": 77.0
+ },
+ "inputs": [
+  "elbe/intl_elbe_n75_pixels.npz",
+  "ems/intl_ems_n75_pixels.npz",
+  "oosterschelde/intl_oosterschelde_n75_pixels.npz",
+  "sf_bay_south/intl_sf_bay_south_n75_pixels.npz",
+  "tauranga/intl_tauranga_n75_pixels.npz",
+  "western_scheldt/intl_western_scheldt_n75_pixels.npz"
+ ],
+ "resamples": 2000,
+ "seed": 20261129
+}

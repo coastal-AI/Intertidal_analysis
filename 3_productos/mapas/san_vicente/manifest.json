@@ -1,0 +1,605 @@
+{
+ "schema": "marea-layers/2",
+ "status": "preliminary public candidate (automatic mask, no accuracy assessment), pending the review of the authors",
+ "site": {
+  "id": "san_vicente",
+  "name": "San Vicente",
+  "long_name": "Ría de San Vicente de la Barquera",
+  "production": {
+   "product": "results/est10/products_san_vicente_10m/marea_eot20_g1",
+   "record_scenes": 117,
+   "record_first": "2021-01-06",
+   "record_last": "2026-11-06",
+   "record_period": [
+    "2021-01-01",
+    "2026-12-31"
+   ],
+   "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Santander (san2, 50.2 km), the gauge median-demeaned; EOT20 alone where the cached gauge record has no sample within 1 h (the gauge reads at 45 % of the record scenes)",
+   "sections": [
+    {
+     "centre_km": 1.2,
+     "delay_min": 0.0,
+     "delay_lo_min": 0.0,
+     "delay_hi_min": 0.0
+    },
+    {
+     "centre_km": 3.88,
+     "delay_min": 0.0,
+     "delay_lo_min": 0.0,
+     "delay_hi_min": 4.5
+    },
+    {
+     "centre_km": 6.42,
+     "delay_min": 24.5,
+     "delay_lo_min": 15.5,
+     "delay_hi_min": 29.2
+    }
+   ],
+   "mask_pixels": 39764,
+   "pixels_with_elevation": 33381
+  },
+  "emersion_period": {
+   "start": "2021-01-01",
+   "end": "2026-11-23",
+   "step_min": 1,
+   "minutes": 3100320,
+   "gauge_minutes_share": 0.494,
+   "rule": "the production period (the whole calendar years of its cube), cut to the Sentinel-2 archive: from its first scene (2015-06-23) to the last scene of the cube"
+  }
+ },
+ "preliminary": {
+  "preliminary": true,
+  "why": "Preliminary: the mask was made by a rule and not checked by hand, and these elevations have no accuracy assessment (no survey of the ground at this site)."
+ },
+ "datum": {
+  "heights": "NMMA",
+  "C_m": 0.3737,
+  "sigma_m": 0.055,
+  "file": "datum_nmma_cantabria.json",
+  "path": "results/est10/products_san_vicente_10m/datum_nmma_cantabria.json",
+  "sha256": "7f7521a57956cbbef26e02355a883f1d6ad282f155b662595e039d158ef1dc55",
+  "rule": "the gauge is part of the tide level of this map; its zero is tied to NMMA through the REDNAP-tied mean sea level of 2011 on the coast and the REDMAR datum sheet of Santander 2, because its benchmark has only a 1998 tie",
+  "applied": "by heights.json and the NMMA labels; the rasters stay on the zero of the map"
+ },
+ "domain": {
+  "kind": "automatic",
+  "rule": "Pixels with a MAREA elevation inside an automatic intertidal mask: the mask of the production (the pixels seen wet in 10 to 90 % of more than 30 clear Sentinel-2 looks), cleaned by a fixed rule without any hand editing: a 3 x 3 median filter removes isolated pixels, then only the pieces connected to the estuary, which reaches the open sea at its mouth, are kept. Every layer of the site is drawn on these pixels and nowhere else.",
+  "mask": {
+   "file": "est10_mask_flags.npz",
+   "sha256": "a2df95aa52e6144aac8c276cf4f9d62d09791adad15ef920a534c4cdaba9c5ef",
+   "values": "kept: True for the pixels of the production mask (the keep of marea.npz, in that order) that the rule keeps",
+   "grid": "the native 10 m grid of the production (source_grid)",
+   "rule": {
+    "module": "est10_mask.py",
+    "sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "label": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "median": {
+     "k": 3,
+     "passes": 1,
+     "edge": "reflect"
+    },
+    "ria": {
+     "family": "opening",
+     "param": 10,
+     "base": "M",
+     "gap": 3,
+     "mouth": true
+    }
+   },
+   "check": "computed again from the production with the rule: identical flags"
+  },
+  "counts": {
+   "production_mask_px": 39764,
+   "before_px": 33381,
+   "median_mask_px": 37287,
+   "cleaned_mask_px": 37159,
+   "after_px": 32245,
+   "removed_px": 1136,
+   "removed_pct": 3.4,
+   "removed_by_median_px": 1102,
+   "removed_by_ria_px": 34,
+   "removed_groups": 794,
+   "removed_largest_px": 26,
+   "holes_px": 4914,
+   "holes_failed_guards_px": 4914,
+   "holes_outside_production_mask_px": 0,
+   "hole_groups": 488,
+   "hole_groups_9px_or_less": 445,
+   "hole_largest_px": 2175,
+   "elevation_outside_scale_px": 0
+  }
+ },
+ "grid": {
+  "crs": "EPSG:3857",
+  "width": 1341,
+  "height": 1199,
+  "transform": [
+   6.879230982164991,
+   0.0,
+   -494438.7662202979,
+   0.0,
+   -6.879230982164991,
+   5373974.538384798
+  ],
+  "pixel_size_3857_m": 6.879230982164991,
+  "pixel_size_ground_m": 5.0,
+  "oversampling": 2,
+  "bounds_3857": [
+   -494438.766,
+   5365726.34,
+   -485213.717,
+   5373974.538
+  ],
+  "bounds_4326": [
+   -4.441619,
+   43.3521444,
+   -4.358749,
+   43.4059984
+  ],
+  "corners_4326": [
+   [
+    -4.441619,
+    43.4059984
+   ],
+   [
+    -4.358749,
+    43.4059984
+   ],
+   [
+    -4.358749,
+    43.3521444
+   ],
+   [
+    -4.441619,
+    43.3521444
+   ]
+  ],
+  "centre_4326": [
+   -4.400184,
+   43.379077
+  ],
+  "pixel_of_point": "col = floor((x - bounds_3857[0]) / pixel_size_3857_m), row = floor((bounds_3857[3] - y) / pixel_size_3857_m), with x, y in EPSG:3857"
+ },
+ "source_grid": {
+  "crs": "EPSG:32630",
+  "pixel_m": 10.0,
+  "shape": [
+   733,
+   661
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   383270.0,
+   0.0,
+   -10.0,
+   4806800.0
+  ],
+  "crop_rows_cols": [
+   0,
+   586,
+   0,
+   660
+  ],
+  "grid_from": "ndwi_cube_san_vicente_2021-2026_10m.nc"
+ },
+ "layer_order": [
+  "elevation",
+  "sigma",
+  "emersion",
+  "delay",
+  "mask"
+ ],
+ "layers": [
+  {
+   "id": "elevation",
+   "title": "Elevation",
+   "units": "m",
+   "description": "MAREA elevation z of each 10 m pixel: the water level at which the pixel turns from dry to wet in the Sentinel-2 archive, with the tide taken at the pixel (its own delay after the mouth). Metres above the zero of the tide boundary of the production (see vertical_reference). Drawn only on the pixels with a MAREA elevation inside the automatic intertidal mask (a 3 x 3 median, then the pieces connected to the estuary). Preliminary: no accuracy assessment.",
+   "files": {
+    "cog": "elevation.tif",
+    "values_png": "elevation_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8
+    ],
+    "bytes": 394710
+   },
+   "values": {
+    "scale": 0.0001,
+    "offset": -3.0001,
+    "bytes": 84829,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "linear",
+    "domain": [
+     -2.2,
+     1.2
+    ],
+    "ticks": [
+     -2,
+     -1,
+     0,
+     1
+    ],
+    "out_of_domain": "clamped to the end colours",
+    "out_of_domain_px": 0,
+    "colours": "not stored here"
+   },
+   "web_pixels": 129125,
+   "source_pixels_read_back": 32245,
+   "stats": {
+    "pixels": 32245,
+    "min": -1.9681,
+    "p02": -1.4741,
+    "median": 0.2199,
+    "p98": 0.7845,
+    "max": 0.9963
+   },
+   "vertical_reference": "zero of the tide boundary of the production: the mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Santander (san2) with its median removed (EOT20 alone where the gauge record has no sample), approximately the local mean sea level over the production period; not the Spanish orthometric datum (NMMA, Alicante). NMMA height = value + C, with C = 0.3737 m (heights.json)."
+  },
+  {
+   "id": "sigma",
+   "title": "Uncertainty (sigma)",
+   "units": "m",
+   "description": "Width sigma of the fitted dry-to-wet transition of the pixel, the uncertainty of its elevation. The fit picks sigma from eight widths (0.03, 0.06, 0.10, 0.15, 0.22, 0.32, 0.45 and 0.65 m), so the layer has eight classes; a larger sigma is a less sharp transition. Drawn only on the pixels with a MAREA elevation inside the automatic intertidal mask (a 3 x 3 median, then the pieces connected to the estuary). Preliminary: no accuracy assessment.",
+   "files": {
+    "cog": "sigma.tif",
+    "values_png": "sigma_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8
+    ],
+    "bytes": 291830
+   },
+   "values": {
+    "scale": 0.001,
+    "offset": -0.001,
+    "bytes": 55520,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "categorical",
+    "classes": [
+     {
+      "value": 0.03
+     },
+     {
+      "value": 0.06
+     },
+     {
+      "value": 0.1
+     },
+     {
+      "value": 0.15
+     },
+     {
+      "value": 0.22
+     },
+     {
+      "value": 0.32
+     },
+     {
+      "value": 0.45
+     },
+     {
+      "value": 0.65
+     }
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 129125,
+   "source_pixels_read_back": 32245,
+   "stats": {
+    "pixels": 32245,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.22,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  {
+   "id": "emersion",
+   "title": "Emersion time",
+   "units": "%",
+   "description": "Share of time the pixel is out of the water, P(h(t - tau) <= z) over the production period, with h the tide boundary of the production every minute and tau the delay of the pixel. The production does not store it: computed for this layer from z, tau and h. Drawn only on the pixels with a MAREA elevation inside the automatic intertidal mask (a 3 x 3 median, then the pieces connected to the estuary). Preliminary: no accuracy assessment.",
+   "files": {
+    "cog": "emersion.tif",
+    "values_png": "emersion_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8
+    ],
+    "bytes": 389224
+   },
+   "values": {
+    "scale": 0.002,
+    "offset": -0.002,
+    "bytes": 94531,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "linear",
+    "domain": [
+     0.0,
+     100.0
+    ],
+    "ticks": [
+     0,
+     20,
+     40,
+     60,
+     80,
+     100
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 129125,
+   "source_pixels_read_back": 32245,
+   "stats": {
+    "pixels": 32245,
+    "min": 0.7411,
+    "p02": 6.6169,
+    "median": 55.6422,
+    "p98": 73.9615,
+    "max": 81.2707
+   }
+  },
+  {
+   "id": "delay",
+   "title": "Tidal delay (tau)",
+   "units": "min",
+   "description": "How much later than at the mouth the tide reaches the pixel. MAREA fits one delay per 3 km section of the distance from the mouth, on the wet and dry looks of the archive, smooths that profile along the distance (Gaussian kernel, 3 km), anchors it at 0 at the mouth and rounds it to the minute. Drawn only on the pixels with a MAREA elevation inside the automatic intertidal mask (a 3 x 3 median, then the pieces connected to the estuary). Preliminary: no accuracy assessment.",
+   "files": {
+    "cog": "delay.tif",
+    "values_png": "delay_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8
+    ],
+    "bytes": 141686
+   },
+   "values": {
+    "scale": 0.1,
+    "offset": -0.1,
+    "bytes": 22284,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "linear",
+    "domain": [
+     0.0,
+     20.0
+    ],
+    "ticks": [
+     0.0,
+     5.0,
+     10.0,
+     15.0,
+     20.0
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 129125,
+   "source_pixels_read_back": 32245,
+   "stats": {
+    "pixels": 32245,
+    "min": 0.0,
+    "p02": 2.0,
+    "median": 5.0,
+    "p98": 12.0,
+    "max": 13.0
+   }
+  },
+  {
+   "id": "mask",
+   "title": "Intertidal mask",
+   "units": "1",
+   "description": "The domain of every layer of this site: the pixels with a MAREA elevation inside the automatic intertidal mask (value 1; 0 elsewhere in the frame).",
+   "files": {
+    "cog": "mask.tif",
+    "values_png": "mask_values.png"
+   },
+   "cog": {
+    "dtype": "uint8",
+    "nodata": 255,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8
+    ],
+    "bytes": 37634
+   },
+   "values": {
+    "scale": 1.0,
+    "offset": -1.0,
+    "bytes": 20460,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "single",
+    "value": 1,
+    "colours": "not stored here"
+   },
+   "web_pixels": 129125,
+   "source_pixels_read_back": 32245,
+   "stats": {
+    "pixels_inside": 32245,
+    "production_mask_px": 39764
+   }
+  }
+ ],
+ "vectors": [
+  {
+   "id": "tide_lines",
+   "title": "Tide lines",
+   "type": "lines",
+   "file": "tide_lines.geojson",
+   "levels_file": "tide_levels.json",
+   "crs": "EPSG:4326",
+   "decimals": 5,
+   "units": "m",
+   "value_property": "level_m",
+   "nmma_property": "level_nmma_m",
+   "label_property": "label",
+   "description": "Contours of the MAREA elevation map at the tidal datums of the site, inside the domain.",
+   "drawn": [
+    "MLWN",
+    "MSL"
+   ],
+   "features": 64,
+   "length_km": 22.24,
+   "bytes": 29667
+  }
+ ],
+ "production_checks": {
+  "flags": [
+   {
+    "code": "mask_open_sea_landward",
+    "text": "the mask rule takes wide water on landward edge(s) as open sea: {'east': 80} px"
+   },
+   {
+    "code": "c_holes",
+    "text": "holes on the flats: 4,914 px (13% of the cleaned mask), largest patches [2175, 206, 169] px (1 px = 0.01 ha)"
+   },
+   {
+    "code": "gauge_partial",
+    "text": "the cached san2 record (2023-01-01 to 2026-01-01) reads at 45% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+   },
+   {
+    "code": "no_C",
+    "text": "C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9317) m once Z0 is known"
+   }
+  ],
+  "about": "The checks of the production: a flag asks for a look, it is not a verdict."
+ },
+ "values_png_howto": "Each values PNG is an 8-bit RGB image on the grid of the site: code = 256 * R + G (B = 0); value = offset + scale * code when code > 0, and code 0 is no data. It has no colour profile or gamma chunk, so it decodes losslessly; in a browser, decode it with createImageBitmap with colorSpaceConversion and premultiplyAlpha set to none, draw it on a canvas and read getImageData.",
+ "licence": "CC BY-NC 4.0",
+ "attribution": "MAREA products by the authors of the MAREA project (see 3_productos/README.md), CC BY-NC 4.0. Contains modified Copernicus Sentinel-2 data processed in the Copernicus Data Space Ecosystem. Tide: EOT20 (Hart-Davis et al., 2021, Earth System Science Data 13, 3869-3884; CC BY 4.0) and, where stated, sea-level records of the IOC Sea Level Station Monitoring Facility (VLIZ/IOC-UNESCO).",
+ "provenance": {
+  "generated_by": "notebooks/validation/est10_layers.ipynb",
+  "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+  "branch": "validacion-10m",
+  "uncommitted_changes": true,
+  "library_uncommitted_changes": false,
+  "date_utc": "2026-11-24T09:58:06Z",
+  "versions": {
+   "python": "3.13.3",
+   "numpy": "2.4.6",
+   "pandas": "2.3.3",
+   "rasterio": "1.5.0",
+   "gdal": "3.12.1",
+   "pyproj": "3.7.2",
+   "xarray": "2025.1.1",
+   "Pillow": "12.2.0",
+   "scipy": "1.17.1",
+   "scikit-image": "0.26.0",
+   "shapely": "2.1.2",
+   "matplotlib": "3.10.9",
+   "pyintertidal": "0.1.0",
+   "pyTMD": "",
+   "eo-tides": "0.10.4"
+  },
+  "inputs": [
+   {
+    "path": "results/est10/products_san_vicente_10m/marea_eot20_g1/marea.npz",
+    "sha256": "52746a76334571a42a7b4083878163f375ff9f0b057b9c02258c5cc306fabadc"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/marea_eot20_g1/result.json",
+    "sha256": "2d58f7e35aeb1a8469d7efa16be1a24e1081ac9f9890f6daecefb49bf151d12a"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/v3_production.json",
+    "sha256": "bb1367413a33a3dbaa3b5e00675b2d12985f99cf0bb9139aeb6c1adde0ded754"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/est10_mask_flags.npz",
+    "sha256": "a2df95aa52e6144aac8c276cf4f9d62d09791adad15ef920a534c4cdaba9c5ef"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/datum_nmma.json",
+    "sha256": "4c752a1a28a426a50ac2a1286867a29b8ceb8f368a833497e6ae78cabc7490b1"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/est10_checks.json",
+    "sha256": "4cc3d12c25a90a2e866a50a9dd7d06460bd78c210fdbbaab95a8e1af741d87b3"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/overpass_times.json",
+    "sha256": "1839c3ebcaef0da16a9d960e981a326fa846b4ebadc505f9b73b2da3053f2b95"
+   },
+   {
+    "path": "data_v4/gauges/ioc_san2_2023-01-01_2025-12-31.json",
+    "sha256": "3ee87293dddd7d1849d146deb5e365b674c5a16f9f2a96fff4154bd4f1fbb381"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/datum_nmma_cantabria.json",
+    "sha256": "7f7521a57956cbbef26e02355a883f1d6ad282f155b662595e039d158ef1dc55",
+    "read": "the constant C to NMMA"
+   },
+   {
+    "path": "results/est10/products_san_vicente_10m/marea_extract.npz",
+    "sha256": "ab4d0e86e72cedd198a08e5609278125e579f3ecf89d6a532daab0703f87450b",
+    "read": "keep and sea only (the mask rule)"
+   },
+   {
+    "path": "est10_mask.py",
+    "sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "read": "the automatic mask rule, run again"
+   },
+   {
+    "path": "results/est10/ndwi_cube_san_vicente_2021-2026_10m.nc",
+    "bytes": 612347420,
+    "read": "x and y coordinates and CRS only"
+   },
+   {
+    "path": "tide_models/EOT20",
+    "read": "EOT20 tide constituents (through pyTMD and eo-tides)"
+   }
+  ]
+ },
+ "licence_note": "CC BY-NC 4.0: the tide boundary of this map mixes EOT20 with IOC Sea Level Station Monitoring Facility records, which are distributed under CC BY-NC 4.0, so the map may not be used commercially."
+}

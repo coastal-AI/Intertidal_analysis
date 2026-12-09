@@ -1,0 +1,390 @@
+{
+ "site": "ferrol",
+ "product": "results/est10/products_ferrol_10m/marea_eot20_g1",
+ "boundary": "consensus EOT20 + fer2",
+ "boundary_tag": "eot20_g1",
+ "mouth_side": "west",
+ "box": {
+  "west": -8.33,
+  "south": 43.44,
+  "east": -8.13,
+  "north": 43.535
+ },
+ "counts": {
+  "cube_scenes": 762,
+  "usable_dates": 171,
+  "record_scenes": 171,
+  "record_first": "2022-01-14",
+  "record_last": "2026-09-28",
+  "mask_px": 112189,
+  "pipeline_mask_px": 100137,
+  "px_with_z": 53200,
+  "coverage": 0.47419978785798966,
+  "area_with_z_km2": 5.32,
+  "level_range_m": [
+   -1.8310308669408162,
+   1.2859101852416992
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   1.7196551211459368,
+   4.558969696196703,
+   7.622619766708767,
+   9.905290039756363,
+   14.037138161802377,
+   15.93325035256032
+  ],
+  "px_per_section": [
+   23775,
+   13632,
+   20661,
+   10515,
+   13340,
+   14947
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.4147947137992943
+  ],
+  "tau_applied_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.4147947137992943
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_hi_min": [
+   0.0,
+   3.5071257581791047,
+   3.5071257581791047,
+   3.5071257581791047,
+   3.5071257581791047,
+   4.30186876145031
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 0.0,
+  "tau_px_median": 0.0,
+  "px_shifted": 0,
+  "s_max_km": 17.684032440185547,
+  "negative_sections_clipped": false
+ },
+ "published": null,
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 277,
+   "sea_px": 258,
+   "intertidal_px": 19,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 1012,
+   "length_px": 1,
+   "sea_px": 0,
+   "intertidal_px": 1,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 1026,
+   "length_px": 10,
+   "sea_px": 3,
+   "intertidal_px": 7,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 1110,
+   "length_px": 2,
+   "sea_px": 0,
+   "intertidal_px": 2,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 1115,
+   "length_px": 4,
+   "sea_px": 0,
+   "intertidal_px": 4,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 1120,
+   "length_px": 7,
+   "sea_px": 0,
+   "intertidal_px": 7,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": false,
+   "first_px": 1143,
+   "length_px": 2,
+   "sea_px": 0,
+   "intertidal_px": 2,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "south",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 264,
+   "sea_px": 178,
+   "intertidal_px": 86,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 262,
+   "sea_px": 243,
+   "intertidal_px": 19,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 277,
+   "length_px": 29,
+   "sea_px": 2,
+   "intertidal_px": 27,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 311,
+   "length_px": 4,
+   "sea_px": 0,
+   "intertidal_px": 4,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 322,
+   "length_px": 296,
+   "sea_px": 254,
+   "intertidal_px": 42,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 777,
+   "length_px": 2,
+   "sea_px": 0,
+   "intertidal_px": 2,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 788,
+   "length_px": 1,
+   "sea_px": 0,
+   "intertidal_px": 1,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 793,
+   "length_px": 3,
+   "sea_px": 0,
+   "intertidal_px": 3,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 819,
+   "length_px": 7,
+   "sea_px": 0,
+   "intertidal_px": 7,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 845,
+   "length_px": 60,
+   "sea_px": 51,
+   "intertidal_px": 9,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 916,
+   "length_px": 155,
+   "sea_px": 150,
+   "intertidal_px": 5,
+   "reaches_mouth": true,
+   "open_sea": true
+  }
+ ],
+ "no_mouth_path": {
+  "px": 15319,
+  "share": 0.13654636372549894,
+  "largest_pieces_px": [
+   1823,
+   518,
+   469,
+   361,
+   300
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 112189,
+  "median_px": 102355,
+  "kept_px": 86112,
+  "removed_by_median_px": 9834,
+  "removed_by_ria_px": 16243,
+  "kept_share": 0.7675618821809624,
+  "kept_with_z": 45188,
+  "coverage_in_kept": 0.5247584541062802,
+  "open_sea_on_landward_edges_px": {
+   "north": 173,
+   "south": 159,
+   "east": 0
+  }
+ },
+ "holes": {
+  "px": 40924,
+  "share_of_kept": 0.4752415458937198,
+  "patches": 1295,
+  "largest_px": [
+   5468,
+   4966,
+   3572,
+   1857,
+   1500
+  ],
+  "patches_ge_1ha": 52,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "fer2",
+  "nearest": "fer2",
+  "distance_km": 1.953130469450452,
+  "in_boundary": true,
+  "cached_files": [
+   "ioc_fer2_2015-01-01_2019-12-31.json",
+   "ioc_fer2_2017-01-01_2023-12-31.json",
+   "ioc_fer2_2023-01-01_2025-12-31.json",
+   "ioc_fer2_2025-09-27_2025-12-31.json"
+  ],
+  "first": "2015-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.7777777777777778,
+  "reads_by_year": {
+   "2022": 0.9375,
+   "2023": 1.0,
+   "2024": 0.9722222222222222,
+   "2025": 0.9444444444444444,
+   "2026": 0.0
+  }
+ },
+ "datum": {
+  "C_m": 0.33589321791231136,
+  "C_minus_Z0_m": 2.215893217912311,
+  "gauge": "fer2",
+  "status": "ok",
+  "n_scenes_used": 130,
+  "uncertainty_1sigma_m": 0.047
+ },
+ "flags": [
+  {
+   "code": "b_landward_water",
+   "text": "water reaches the landward north edge at px 0-277 (277 px, 258 of permanent water); joined to the mouth through the water: True"
+  },
+  {
+   "code": "b_landward_water",
+   "text": "water reaches the landward north edge at px 1026-1036 (10 px, 3 of permanent water); joined to the mouth through the water: False"
+  },
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the west sea edge at px 0-262 (243 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the west sea edge at px 277-306 (2 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the west sea edge at px 322-618 (254 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_cut_mask",
+   "text": "14% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [1823, 518, 469] px"
+  },
+  {
+   "code": "mask_ria_removed",
+   "text": "the ría stage of the mask cleaning removed 16,243 px (14% of the mask): a ría cut by a bridge or causeway keeps only its seaward part"
+  },
+  {
+   "code": "mask_open_sea_landward",
+   "text": "the mask rule takes wide water on landward edge(s) as open sea: {'north': 173, 'south': 159} px"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 40,924 px (48% of the cleaned mask), largest patches [5468, 4966, 3572] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_partial",
+   "text": "the cached fer2 record (2015-01-01 to 2026-01-01) reads at 78% of the record scenes: EOT20 alone in [2026]"
+  },
+  {
+   "code": "C_partial",
+   "text": "C from 130 of 171 record scenes (the others have no gauge data around them)"
+  }
+ ],
+ "written_utc": "2026-11-23T22:55:37Z"
+}

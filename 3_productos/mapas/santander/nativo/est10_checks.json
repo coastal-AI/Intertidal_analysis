@@ -1,0 +1,335 @@
+{
+ "site": "santander",
+ "product": "results/est10/products_santander_10m/marea_eot20_g1",
+ "boundary": "consensus EOT20 + san2",
+ "boundary_tag": "eot20_g1",
+ "mouth_side": "north",
+ "box": {
+  "west": -3.88,
+  "south": 43.36,
+  "east": -3.68,
+  "north": 43.48
+ },
+ "counts": {
+  "cube_scenes": 483,
+  "usable_dates": 99,
+  "record_scenes": 99,
+  "record_first": "2021-03-02",
+  "record_last": "2026-10-14",
+  "mask_px": 120381,
+  "pipeline_mask_px": 141256,
+  "px_with_z": 93965,
+  "coverage": 0.7805633779417017,
+  "area_with_z_km2": 9.3965,
+  "level_range_m": [
+   -2.25279391002655,
+   1.1363695859909058
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   0.97,
+   4.96534054609519,
+   7.420163773909301,
+   9.921646096690711,
+   12.862367235014643
+  ],
+  "px_per_section": [
+   18390,
+   27771,
+   38599,
+   11668,
+   3385
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_applied_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_hi_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3066587996612524
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 0.0,
+  "tau_px_median": 0.0,
+  "px_shifted": 0,
+  "s_max_km": 14.381189346313477,
+  "negative_sections_clipped": false
+ },
+ "published": {
+  "published_min": 20,
+  "lines": {
+   "Maura +9 after Promontorio": 9,
+   "Astillero +20 after Promontorio": 20
+  },
+  "note": "Maura +9 min and Astillero +20 min after Promontorio, the gauge of the boundary (Derrotero); the v3 production (2023-2025, 51 scenes) fitted 0 there",
+  "inner_sections_km": [
+   7.420163773909301,
+   9.921646096690711,
+   12.862367235014643
+  ],
+  "inner_applied_min": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "inner_fitted_min": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "inner_boot_range_min": [
+   0.0,
+   2.3066587996612524
+  ],
+  "max_applied_min": 0.0,
+  "max_px_min": 0.0,
+  "within_pm10": false
+ },
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 19,
+   "sea_px": 13,
+   "intertidal_px": 6,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 28,
+   "length_px": 5,
+   "sea_px": 0,
+   "intertidal_px": 5,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 51,
+   "length_px": 212,
+   "sea_px": 204,
+   "intertidal_px": 8,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 350,
+   "length_px": 23,
+   "sea_px": 2,
+   "intertidal_px": 21,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 495,
+   "length_px": 3,
+   "sea_px": 0,
+   "intertidal_px": 3,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 748,
+   "length_px": 1,
+   "sea_px": 0,
+   "intertidal_px": 1,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 762,
+   "length_px": 870,
+   "sea_px": 847,
+   "intertidal_px": 23,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "west",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 41,
+   "sea_px": 36,
+   "intertidal_px": 5,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": false,
+   "first_px": 156,
+   "length_px": 2,
+   "sea_px": 0,
+   "intertidal_px": 2,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "east",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 23,
+   "sea_px": 19,
+   "intertidal_px": 4,
+   "reaches_mouth": true,
+   "open_sea": false
+  }
+ ],
+ "no_mouth_path": {
+  "px": 20568,
+  "share": 0.17085752735066165,
+  "largest_pieces_px": [
+   1465,
+   886,
+   829,
+   701,
+   659
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 120381,
+  "median_px": 114358,
+  "kept_px": 101505,
+  "removed_by_median_px": 6023,
+  "removed_by_ria_px": 12853,
+  "kept_share": 0.8431978468362947,
+  "kept_with_z": 90726,
+  "coverage_in_kept": 0.8938081867888281,
+  "open_sea_on_landward_edges_px": {
+   "south": 0,
+   "west": 34,
+   "east": 19
+  }
+ },
+ "holes": {
+  "px": 10779,
+  "share_of_kept": 0.10619181321117187,
+  "patches": 596,
+  "largest_px": [
+   928,
+   805,
+   695,
+   653,
+   461
+  ],
+  "patches_ge_1ha": 22,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "san2",
+  "nearest": "san2",
+  "distance_km": 4.673796993987122,
+  "in_boundary": true,
+  "cached_files": [
+   "ioc_san2_2023-01-01_2025-12-31.json"
+  ],
+  "first": "2023-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.5151515151515151,
+  "reads_by_year": {
+   "2021": 0.0,
+   "2022": 0.0,
+   "2023": 1.0,
+   "2024": 1.0,
+   "2025": 1.0,
+   "2026": 0.0
+  }
+ },
+ "datum": {
+  "C_m": null,
+  "C_minus_Z0_m": 2.9269025080817217,
+  "gauge": "san2",
+  "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+  "n_scenes_used": 50,
+  "uncertainty_1sigma_m": null
+ },
+ "flags": [
+  {
+   "code": "a_published_delay",
+   "text": "Maura +9 min and Astillero +20 min after Promontorio, the gauge of the boundary (Derrotero); the v3 production (2023-2025, 51 scenes) fitted 0 there; MAREA inner sections [0.0, 0.0, 0.0] min (bootstrap 0.0 to 2.3066587996612524), largest delay per pixel 0 min"
+  },
+  {
+   "code": "b_landward_water",
+   "text": "water reaches the landward west edge at px 0-41 (41 px, 36 of permanent water); joined to the mouth through the water: True"
+  },
+  {
+   "code": "b_landward_water",
+   "text": "water reaches the landward east edge at px 0-23 (23 px, 19 of permanent water); joined to the mouth through the water: True"
+  },
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the north sea edge at px 0-19 (13 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the north sea edge at px 51-263 (204 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the north sea edge at px 350-373 (2 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_cut_mask",
+   "text": "17% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [1465, 886, 829] px"
+  },
+  {
+   "code": "mask_ria_removed",
+   "text": "the ría stage of the mask cleaning removed 12,853 px (11% of the mask): a ría cut by a bridge or causeway keeps only its seaward part"
+  },
+  {
+   "code": "mask_open_sea_landward",
+   "text": "the mask rule takes wide water on landward edge(s) as open sea: {'west': 34, 'east': 19} px"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 10,779 px (11% of the cleaned mask), largest patches [928, 805, 695] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_partial",
+   "text": "the cached san2 record (2023-01-01 to 2026-01-01) reads at 52% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+  },
+  {
+   "code": "no_C",
+   "text": "C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9269) m once Z0 is known"
+  }
+ ],
+ "written_utc": "2026-11-23T22:42:10Z"
+}

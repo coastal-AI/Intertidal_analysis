@@ -1,0 +1,133 @@
+{
+ "schema": "marea-tide-levels/2",
+ "site": "foz",
+ "tide_model": "EOT20",
+ "tide_point_4326": [
+  -7.2575,
+  43.5625
+ ],
+ "epoch": {
+  "first_utc": "2007-01-01 00:00:00",
+  "last_utc": "2025-12-31 23:50:00",
+  "step_min": 10,
+  "samples": 999360
+ },
+ "definition": "EOT20 tide model at the site, 19 years (2007-2025) every 10 min. LAT and HAT: its lowest and highest levels. MSL: its mean. MLWS, MLWN, MHWN and MHWS: the means of its tidal-day low and high waters on spring and on neap days.",
+ "heights": {
+  "level_m": "m above the mean sea level of the tide model at the site (the zero of the map heights)",
+  "level_nmma_m": "m above NMMA (mean sea level at Alicante): level_m + C",
+  "C_m": 0.3151,
+  "C_sigma_m": 0.047,
+  "C_source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 137 of its 140 images"
+ },
+ "map": {
+  "images": 140,
+  "period": "2015-2019",
+  "z_p01_m": -1.637,
+  "z_p99_m": 0.808,
+  "rule": "A datum is drawn only between the 1st and 99th percentiles of the mapped heights, inside the intertidal mask cleaned by hand.",
+  "pixels": 30720
+ },
+ "springs_neaps": {
+  "springs": 470,
+  "neaps": 470,
+  "mean_spring_range_m": 3.548,
+  "mean_neap_range_m": 1.597
+ },
+ "levels": [
+  {
+   "id": "LAT",
+   "name": "Lowest astronomical tide",
+   "level_m": -2.331,
+   "level_nmma_m": -2.016,
+   "emersion_pct": 0.0,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "below the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "MLWS",
+   "name": "Mean low water springs",
+   "level_m": -1.787,
+   "level_nmma_m": -1.472,
+   "emersion_pct": 1.6,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "below the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "MLWN",
+   "name": "Mean low water neaps",
+   "level_m": -0.809,
+   "level_nmma_m": -0.494,
+   "emersion_pct": 24.9,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 31,
+   "length_m": 12431.2
+  },
+  {
+   "id": "MSL",
+   "name": "Mean sea level",
+   "level_m": 0.0,
+   "level_nmma_m": 0.315,
+   "emersion_pct": 49.7,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 18,
+   "length_m": 12881.1
+  },
+  {
+   "id": "MHWN",
+   "name": "Mean high water neaps",
+   "level_m": 0.788,
+   "level_nmma_m": 1.103,
+   "emersion_pct": 74.5,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 5,
+   "length_m": 1019.9
+  },
+  {
+   "id": "MHWS",
+   "name": "Mean high water springs",
+   "level_m": 1.761,
+   "level_nmma_m": 2.076,
+   "emersion_pct": 98.4,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "above the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "HAT",
+   "name": "Highest astronomical tide",
+   "level_m": 2.324,
+   "level_nmma_m": 2.639,
+   "emersion_pct": 100.0,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "above the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  }
+ ],
+ "lines_file": "tide_lines.geojson",
+ "cotidal": {
+  "drawn": false,
+  "max_delay_min": 9,
+  "why_not": "No line of equal delay crosses the estuary at 5-min steps."
+ },
+ "licence": "CC BY-NC 4.0",
+ "attribution": "MAREA products by the authors of the MAREA project (see 3_productos/README.md), CC BY-NC 4.0. Contains modified Copernicus Sentinel-2 data processed in the Copernicus Data Space Ecosystem. Tide: EOT20 (Hart-Davis et al., 2021, Earth System Science Data 13, 3869-3884; CC BY 4.0) and, where stated, sea-level records of the IOC Sea Level Station Monitoring Facility (VLIZ/IOC-UNESCO).",
+ "domain": "Pixels with a MAREA elevation inside the intertidal mask cleaned by hand (value 1). Every layer of the site is drawn on these pixels and nowhere else.",
+ "licence_note": "CC BY-NC 4.0: the tide boundary of this map mixes EOT20 with IOC Sea Level Station Monitoring Facility records, which are distributed under CC BY-NC 4.0, so the map may not be used commercially."
+}

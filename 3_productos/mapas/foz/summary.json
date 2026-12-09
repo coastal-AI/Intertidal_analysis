@@ -1,0 +1,102 @@
+{
+ "site": "foz",
+ "name": "Ría de Foz",
+ "licence": "CC BY-NC 4.0",
+ "status": "public candidate, pending the review of the authors",
+ "domain": "hand-cleaned",
+ "record_scenes": 140,
+ "record_first": "2015-07-25",
+ "record_last": "2019-12-31",
+ "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Ferrol2 (fer2, 80.5 km), the gauge median-demeaned",
+ "pixels_with_elevation": 30720,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 1441,
+  "height": 1454,
+  "transform": [
+   6.9005335781055965,
+   0.0,
+   -812858.4106205206,
+   0.0,
+   -6.9005335781055965,
+   5403954.562108592
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32629",
+  "shape": [
+   848,
+   705
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   637200.0,
+   0.0,
+   -10.0,
+   4829000.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3151,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 30720,
+    "min": -1.853,
+    "p02": -1.4933,
+    "median": 0.0172,
+    "p98": 0.8084,
+    "max": 1.1681
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 30720,
+    "min": 0.03,
+    "p02": 0.06,
+    "median": 0.22,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 30720,
+    "min": 1.1674,
+    "p02": 5.659,
+    "median": 50.6681,
+    "p98": 75.2942,
+    "max": 87.31
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 30720,
+    "min": 0.0,
+    "p02": 2.0,
+    "median": 7.0,
+    "p98": 9.0,
+    "max": 9.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 30720,
+    "production_mask_px": 33912
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.047,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

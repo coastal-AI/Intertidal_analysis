@@ -1,0 +1,133 @@
+{
+ "schema": "marea-tide-levels/2",
+ "site": "eo",
+ "tide_model": "EOT20",
+ "tide_point_4326": [
+  -7.04,
+  43.51
+ ],
+ "epoch": {
+  "first_utc": "2007-01-01 00:00:00",
+  "last_utc": "2025-12-31 23:50:00",
+  "step_min": 10,
+  "samples": 999360
+ },
+ "definition": "EOT20 tide model at the site, 19 years (2007-2025) every 10 min. LAT and HAT: its lowest and highest levels. MSL: its mean. MLWS, MLWN, MHWN and MHWS: the means of its tidal-day low and high waters on spring and on neap days.",
+ "heights": {
+  "level_m": "m above the mean sea level of the tide model at the site (the zero of the map heights)",
+  "level_nmma_m": "m above NMMA (mean sea level at Alicante): level_m + C",
+  "C_m": 0.324,
+  "C_sigma_m": 0.047,
+  "C_source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 111 of its 114 images"
+ },
+ "map": {
+  "images": 114,
+  "period": "2017-2023",
+  "z_p01_m": -1.672,
+  "z_p99_m": 0.923,
+  "rule": "A datum is drawn only between the 1st and 99th percentiles of the mapped heights, inside the intertidal mask cleaned by hand.",
+  "pixels": 42964
+ },
+ "springs_neaps": {
+  "springs": 470,
+  "neaps": 470,
+  "mean_spring_range_m": 3.558,
+  "mean_neap_range_m": 1.603
+ },
+ "levels": [
+  {
+   "id": "LAT",
+   "name": "Lowest astronomical tide",
+   "level_m": -2.339,
+   "level_nmma_m": -2.015,
+   "emersion_pct": 0.0,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "below the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "MLWS",
+   "name": "Mean low water springs",
+   "level_m": -1.793,
+   "level_nmma_m": -1.469,
+   "emersion_pct": 1.6,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "below the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "MLWN",
+   "name": "Mean low water neaps",
+   "level_m": -0.813,
+   "level_nmma_m": -0.489,
+   "emersion_pct": 24.8,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 55,
+   "length_m": 12844.2
+  },
+  {
+   "id": "MSL",
+   "name": "Mean sea level",
+   "level_m": 0.0,
+   "level_nmma_m": 0.324,
+   "emersion_pct": 49.7,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 24,
+   "length_m": 8157.2
+  },
+  {
+   "id": "MHWN",
+   "name": "Mean high water neaps",
+   "level_m": 0.791,
+   "level_nmma_m": 1.115,
+   "emersion_pct": 74.5,
+   "in_map_range": true,
+   "drawn": true,
+   "why_not": null,
+   "lines": 2,
+   "length_m": 1086.9
+  },
+  {
+   "id": "MHWS",
+   "name": "Mean high water springs",
+   "level_m": 1.765,
+   "level_nmma_m": 2.089,
+   "emersion_pct": 98.4,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "above the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  },
+  {
+   "id": "HAT",
+   "name": "Highest astronomical tide",
+   "level_m": 2.329,
+   "level_nmma_m": 2.653,
+   "emersion_pct": 100.0,
+   "in_map_range": false,
+   "drawn": false,
+   "why_not": "above the mapped heights",
+   "lines": 0,
+   "length_m": 0.0
+  }
+ ],
+ "lines_file": "tide_lines.geojson",
+ "cotidal": {
+  "drawn": false,
+  "max_delay_min": 0,
+  "why_not": "No delay here: every section is 0 min."
+ },
+ "licence": "CC BY-NC 4.0",
+ "attribution": "MAREA products by the authors of the MAREA project (see 3_productos/README.md), CC BY-NC 4.0. Contains modified Copernicus Sentinel-2 data processed in the Copernicus Data Space Ecosystem. Tide: EOT20 (Hart-Davis et al., 2021, Earth System Science Data 13, 3869-3884; CC BY 4.0) and, where stated, sea-level records of the IOC Sea Level Station Monitoring Facility (VLIZ/IOC-UNESCO).",
+ "domain": "Pixels with a MAREA elevation inside the intertidal mask cleaned by hand (value 1). Every layer of the site is drawn on these pixels and nowhere else.",
+ "licence_note": "CC BY-NC 4.0: the tide boundary of this map mixes EOT20 with IOC Sea Level Station Monitoring Facility records, which are distributed under CC BY-NC 4.0, so the map may not be used commercially."
+}

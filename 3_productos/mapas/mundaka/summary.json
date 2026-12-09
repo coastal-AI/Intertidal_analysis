@@ -1,0 +1,102 @@
+{
+ "site": "mundaka",
+ "name": "Ría de Mundaka (Urdaibai)",
+ "licence": "CC BY-NC 4.0",
+ "status": "public candidate, pending the review of the authors",
+ "domain": "hand-cleaned",
+ "record_scenes": 197,
+ "record_first": "2022-01-01",
+ "record_last": "2026-10-31",
+ "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Bilbao3 (bil3, 29.6 km), the gauge median-demeaned",
+ "pixels_with_elevation": 34038,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 1805,
+  "height": 2131,
+  "transform": [
+   6.877992376341451,
+   0.0,
+   -304532.7895301407,
+   0.0,
+   -6.877992376341451,
+   5377660.669626229
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32630",
+  "shape": [
+   1504,
+   898
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   521440.0,
+   0.0,
+   -10.0,
+   4809200.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3742,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 34038,
+    "min": -2.1204,
+    "p02": -1.5912,
+    "median": -0.1359,
+    "p98": 0.7241,
+    "max": 0.9225
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 34038,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.32,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 34038,
+    "min": 0.2587,
+    "p02": 4.5733,
+    "median": 45.8799,
+    "p98": 71.2654,
+    "max": 78.4166
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 34038,
+    "min": 0.0,
+    "p02": 4.0,
+    "median": 16.0,
+    "p98": 50.0,
+    "max": 80.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 34038,
+    "production_mask_px": 55446
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.042,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

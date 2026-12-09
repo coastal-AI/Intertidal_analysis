@@ -1,0 +1,205 @@
+{
+ "site": "noia",
+ "product": "results/est10/products_noia_10m/marea_eot20_g0",
+ "boundary": "EOT20",
+ "boundary_tag": "eot20_g0",
+ "mouth_side": "west",
+ "box": {
+  "west": -8.99,
+  "south": 42.735,
+  "east": -8.85,
+  "north": 42.85
+ },
+ "counts": {
+  "cube_scenes": 482,
+  "usable_dates": 143,
+  "record_scenes": 143,
+  "record_first": "2021-01-02",
+  "record_last": "2026-11-02",
+  "mask_px": 66198,
+  "pipeline_mask_px": 62835,
+  "px_with_z": 51521,
+  "coverage": 0.7782863530620261,
+  "area_with_z_km2": 5.1521,
+  "level_range_m": [
+   -1.5835214853286743,
+   1.3273794651031494
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   2.1216652224137054,
+   4.308284271247462,
+   8.05742207411233,
+   10.33708765546355,
+   13.358103166302708
+  ],
+  "px_per_section": [
+   10069,
+   8613,
+   23806,
+   18752,
+   3762
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   1.6251375990704473,
+   9.481003649758051,
+   9.481003649758051
+  ],
+  "tau_applied_min": [
+   0.0,
+   0.0,
+   1.6251375990704473,
+   9.481003649758051,
+   9.481003649758051
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   4.07859184653902,
+   4.07859184653902
+  ],
+  "tau_hi_min": [
+   0.0,
+   0.0,
+   5.015486097243231,
+   13.589865826354439,
+   192.77807601709753
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 9.0,
+  "tau_px_median": 4.0,
+  "px_shifted": 52961,
+  "s_max_km": 15.285331726074219,
+  "negative_sections_clipped": false
+ },
+ "published": null,
+ "edges": [
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 789,
+   "length_px": 422,
+   "sea_px": 396,
+   "intertidal_px": 26,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "east",
+   "sea_edge": false,
+   "first_px": 127,
+   "length_px": 2,
+   "sea_px": 0,
+   "intertidal_px": 2,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "east",
+   "sea_edge": false,
+   "first_px": 156,
+   "length_px": 3,
+   "sea_px": 0,
+   "intertidal_px": 3,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "east",
+   "sea_edge": false,
+   "first_px": 275,
+   "length_px": 2,
+   "sea_px": 0,
+   "intertidal_px": 2,
+   "reaches_mouth": true,
+   "open_sea": false
+  }
+ ],
+ "no_mouth_path": {
+  "px": 1196,
+  "share": 0.018067011087948278,
+  "largest_pieces_px": [
+   333,
+   131,
+   118,
+   62,
+   43
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 66198,
+  "median_px": 63131,
+  "kept_px": 62583,
+  "removed_by_median_px": 3067,
+  "removed_by_ria_px": 548,
+  "kept_share": 0.9453910994289858,
+  "kept_with_z": 49281,
+  "coverage_in_kept": 0.78745026604669,
+  "open_sea_on_landward_edges_px": {
+   "north": 0,
+   "south": 0,
+   "east": 0
+  }
+ },
+ "holes": {
+  "px": 13302,
+  "share_of_kept": 0.21254973395331,
+  "patches": 1435,
+  "largest_px": [
+   1889,
+   1104,
+   830,
+   828,
+   496
+  ],
+  "patches_ge_1ha": 14,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "vil2",
+  "nearest": "vil2",
+  "distance_km": 24.59697791353337,
+  "in_boundary": false,
+  "cached_files": [],
+  "first": null,
+  "last": null,
+  "reads_at_record_scenes": 0.0,
+  "reads_by_year": null
+ },
+ "datum": {
+  "C_m": 0.3111530313224929,
+  "C_minus_Z0_m": null,
+  "gauge": "fer2",
+  "status": "ok",
+  "n_scenes_used": 113,
+  "uncertainty_1sigma_m": 0.055
+ },
+ "flags": [
+  {
+   "code": "b_inner_ria_only",
+   "text": "the box covers only the inner ría: the distance and the delays start at its west edge, not at the mouth of the ría"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 13,302 px (21% of the cleaned mask), largest patches [1889, 1104, 830] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_missing",
+   "text": "no cached record of vil2: the boundary is EOT20 alone (the consensus would need an IOC download)"
+  },
+  {
+   "code": "C_eot20_rule",
+   "text": "C by the EOT20-alone rule of Villaviciosa, with the non-tidal level of Ferrol2 (94 km away), on 113 of 143 scenes"
+  }
+ ],
+ "written_utc": "2026-11-23T23:10:22Z"
+}

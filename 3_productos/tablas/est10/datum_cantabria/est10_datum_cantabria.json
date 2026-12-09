@@ -1,0 +1,125 @@
+{
+ "sheet": {
+  "station": "Santander2 (REDMAR 3109; IOC san2)",
+  "benchmark": "NGU84 (Puerto Chico, gauge hut)",
+  "url": "https:/3109.pdf",
+  "file": "results/est10/datum_cantabria/sources/3109.pdf",
+  "nmma_below_bm": 3.851,
+  "nmma_year": 1998,
+  "chart_datum_below_bm": 5.906,
+  "chart_datum_year": 2013,
+  "cero_redmar_below_bm": 6.306,
+  "cero_redmar_year": 1992,
+  "msl2011_above_cero": 2.846
+ },
+ "ign_sheet": {
+  "rednap": "24234001",
+  "name": "NGU-84",
+  "status": "PENDIENTE DE NIVELACIÓN",
+  "previous": "23234001 NGAB-Mareógrafo",
+  "url": "https:/24234001.pdf",
+  "file": "results/est10/datum_cantabria/sources/ign_24234001.pdf"
+ },
+ "read_on": "2026-11-24",
+ "msl2011_nmma_m": 0.288,
+ "Z0_eff_m": -2.5580000000000003,
+ "Z0_1998_m": -2.455,
+ "Z0_bilbao3_msl_m": -2.5500000000000003,
+ "uncertainty_1sigma_m": 0.055,
+ "checks": {
+  "fer2_msl2011_nmma": 0.28100000000000014,
+  "bil3_msl2011_nmma": 0.2959999999999998
+ },
+ "table": [
+  {
+   "site": "tina_menor",
+   "C_m": 0.3739,
+   "C_minus_Z0_m": 2.9319,
+   "scenes": 56,
+   "record": 123,
+   "boot95": [
+    0.3629,
+    0.385
+   ],
+   "C_tie_1998_m": 0.4769,
+   "C_bilbao3_m": 0.3819,
+   "sigma_m": 0.055
+  },
+  {
+   "site": "san_vicente",
+   "C_m": 0.3737,
+   "C_minus_Z0_m": 2.9317,
+   "scenes": 51,
+   "record": 117,
+   "boot95": [
+    0.3619,
+    0.386
+   ],
+   "C_tie_1998_m": 0.4767,
+   "C_bilbao3_m": 0.3817,
+   "sigma_m": 0.055
+  },
+  {
+   "site": "santander",
+   "C_m": 0.3689,
+   "C_minus_Z0_m": 2.9269,
+   "scenes": 50,
+   "record": 99,
+   "boot95": [
+    0.3581,
+    0.3803
+   ],
+   "C_tie_1998_m": 0.4719,
+   "C_bilbao3_m": 0.3769,
+   "sigma_m": 0.055
+  },
+  {
+   "site": "mogro",
+   "C_m": 0.3771,
+   "C_minus_Z0_m": 2.9351,
+   "scenes": 58,
+   "record": 111,
+   "boot95": [
+    0.366,
+    0.3884
+   ],
+   "C_tie_1998_m": 0.4801,
+   "C_bilbao3_m": 0.3851,
+   "sigma_m": 0.055
+  },
+  {
+   "site": "santona_wide",
+   "C_m": 0.375,
+   "C_minus_Z0_m": 2.933,
+   "scenes": 104,
+   "record": 176,
+   "boot95": [
+    0.3666,
+    0.384
+   ],
+   "C_tie_1998_m": 0.478,
+   "C_bilbao3_m": 0.383,
+   "sigma_m": 0.055
+  }
+ ],
+ "provenance": {
+  "notebook": "notebooks/validation/est10_datum_cantabria.ipynb",
+  "started_utc": "2026-11-24T09:53:44Z",
+  "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+  "tracked_changes": true,
+  "inputs": {
+   "results/est10/datum_cantabria/sources/3109.pdf": "d8de79fd5e3dc9ae0edbe7c39eb5202cbea8594069fd4d06a104d531342e02fb",
+   "results/est10/datum_cantabria/sources/ign_24234001.pdf": "ba7f98e761258639c1418ce58975643bbbadda08c633b7296869f4dd1c43b526",
+   "datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3"
+  },
+  "finished_utc": "2026-11-24T09:53:44Z",
+  "outputs": {
+   "results/est10/products_tina_menor_10m/datum_nmma_cantabria.json": "05284e63d21cdc962fbec131a9786a88e8a4ade00bd74e5ffbe9098b993fe721",
+   "results/est10/products_san_vicente_10m/datum_nmma_cantabria.json": "7f7521a57956cbbef26e02355a883f1d6ad282f155b662595e039d158ef1dc55",
+   "results/est10/products_santander_10m/datum_nmma_cantabria.json": "1b97961d01ae4fb280a359b5b4a4d8d3fc0b168dd8bd535a49fc6879217b99ca",
+   "results/est10/products_mogro_10m/datum_nmma_cantabria.json": "a8784d3d7d105c90646735147eece5d75f5eadeca560bf93d843732ed6eeac99",
+   "results/est10/products_santona_wide_10m/datum_nmma_cantabria.json": "c8f5574785e6eba34f97691b33b219eb6a4e9f91ad4f02f28220cb316fa1db7b",
+   "results/est10/datum_cantabria/est10_datum_cantabria.csv": "b7589ca7d909db2387a1d3dae3474e9f0af61bfc7b68b0bf8c6517ec5b73b0ac"
+  }
+ }
+}

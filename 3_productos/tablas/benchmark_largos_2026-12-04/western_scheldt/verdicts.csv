@@ -1,0 +1,82 @@
+site,frame,reading,rule,a,b,metric,d_point,n90_reachable,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+western_scheldt,all,0,R1,NIDEM,MAREA-0,rmse,-0.009950391524601976,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+western_scheldt,all,0,R1,NIDEM,MAREA-0,sd,-0.021594098977291754,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all,0,R1,DEA_t0,MAREA-0,rmse,0.012760221870971533,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all,0,R1,DEA_t0,MAREA-0,sd,0.0336342176565973,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all,0,R1,CXR_t0,MAREA-0,rmse,-0.10315515540706005,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all,0,R1,CXR_t0,MAREA-0,sd,-0.04808938035567195,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all,0,R3,MAREA-0 τ=0,MAREA-0,rmse,0.01611796011914557,False,hurts [datum-sensitive],hurts,not reachable,hurts,hurts,no clear change,not applicable,hurts,,True,False
+western_scheldt,all,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.0020708062933382787,False,no clear change,no clear change,not reachable,no clear change,no clear change,no clear change,not applicable,no clear change,,False,False
+western_scheldt,all,own,R1 (R4),NIDEM,MAREA V0,rmse,0.09635191557863959,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all,own,R1 (R4),NIDEM,MAREA V0,sd,-0.016679954160459587,False,better [1 km: tied],better,not reachable,tied,better,better,not applicable,better [1 km: tied],,False,False
+western_scheldt,all,own,R1 (R4),DEA 0.1,MAREA V0,rmse,0.0452638833673038,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.02031418259685125,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.11855250882389301,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.07189704592393709,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.018460311302008425,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+western_scheldt,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.05850413601108556,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+western_scheldt,outer,0,R1,NIDEM,MAREA-0,rmse,0.025786629512466464,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,0,R1,NIDEM,MAREA-0,sd,0.027430739259903136,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,0,R1,DEA_t0,MAREA-0,rmse,0.026775666111360397,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,0,R1,DEA_t0,MAREA-0,sd,0.04739462752658791,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,0,R1,CXR_t0,MAREA-0,rmse,-0.10012843922135711,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,outer,0,R1,CXR_t0,MAREA-0,sd,-0.013539487650561344,False,better [1 km: tied],better,not reachable,tied,better,better,not applicable,better [1 km: tied],,False,False
+western_scheldt,outer,0,R3,MAREA-0 τ=0,MAREA-0,rmse,0.01894176636676781,False,hurts,hurts,not reachable,hurts,hurts,hurts,not applicable,hurts,,False,False
+western_scheldt,outer,0,R3,MAREA-0 τ=0,MAREA-0,sd,0.018145134823556286,False,hurts,hurts,not reachable,hurts,hurts,hurts,not applicable,hurts,,False,False
+western_scheldt,outer,own,R1 (R4),NIDEM,MAREA V0,rmse,0.1261360683191996,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,own,R1 (R4),NIDEM,MAREA V0,sd,0.04245898668911574,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,own,R1 (R4),DEA 0.1,MAREA V0,rmse,0.05084857120036551,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.03493661116123464,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,outer,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.10490450410551622,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,outer,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.023229868031101997,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.02132097880767414,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+western_scheldt,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.022659838654683573,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+western_scheldt,middle,0,R1,NIDEM,MAREA-0,rmse,-0.03728214182487105,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,0,R1,NIDEM,MAREA-0,sd,-0.05760043511579582,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,0,R1,DEA_t0,MAREA-0,rmse,0.001592865297873003,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+western_scheldt,middle,0,R1,DEA_t0,MAREA-0,sd,0.022291407048121048,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,middle,0,R1,CXR_t0,MAREA-0,rmse,-0.1056299764827004,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,0,R1,CXR_t0,MAREA-0,sd,-0.07326261421536062,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,0,R3,MAREA-0 τ=0,MAREA-0,rmse,0.013814271074587825,False,no clear change [datum-sensitive],no clear change,not reachable,no clear change,hurts,no clear change,not applicable,no clear change,,True,False
+western_scheldt,middle,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.0031316382986453783,False,no clear change,no clear change,not reachable,no clear change,no clear change,no clear change,not applicable,no clear change,,False,False
+western_scheldt,middle,own,R1 (R4),NIDEM,MAREA V0,rmse,0.07386375684354196,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,middle,own,R1 (R4),NIDEM,MAREA V0,sd,-0.062440793008346485,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,own,R1 (R4),DEA 0.1,MAREA V0,rmse,0.04082617694846191,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,middle,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.00706874796709156,False,worse [1 km: tied],worse,not reachable,tied,worse,worse,not applicable,worse [1 km: tied],,False,False
+western_scheldt,middle,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.12940192803845973,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.11222862071715628,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.01614573364997518,False,the delay helps [1 km: no clear change] [datum-sensitive],the delay helps,not reachable,no clear change,no clear change,the delay helps,not applicable,the delay helps [1 km: no clear change],,True,False
+western_scheldt,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.08828390145931603,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+western_scheldt,inner,0,R1,NIDEM,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R1,NIDEM,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R1,DEA_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R1,DEA_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R1,CXR_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R1,CXR_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R3,MAREA-0 τ=0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,0,R3,MAREA-0 τ=0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R1 (R4),NIDEM,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R1 (R4),NIDEM,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R1 (R4),DEA 0.1,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R1 (R4),DEA 0.1,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R1 (R4),CXR 0.2,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R1 (R4),CXR 0.2,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+western_scheldt,all but outer,0,R1,NIDEM,MAREA-0,rmse,-0.03728214182487105,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,0,R1,NIDEM,MAREA-0,sd,-0.05760043511579582,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,0,R1,DEA_t0,MAREA-0,rmse,0.001592865297873003,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+western_scheldt,all but outer,0,R1,DEA_t0,MAREA-0,sd,0.022291407048121048,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all but outer,0,R1,CXR_t0,MAREA-0,rmse,-0.1056299764827004,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,0,R1,CXR_t0,MAREA-0,sd,-0.07326261421536062,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,0,R3,MAREA-0 τ=0,MAREA-0,rmse,0.013814271074587825,False,no clear change [datum-sensitive],no clear change,not reachable,no clear change,hurts,no clear change,not applicable,no clear change,,True,False
+western_scheldt,all but outer,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.0031316382986453783,False,no clear change,no clear change,not reachable,no clear change,no clear change,no clear change,not applicable,no clear change,,False,False
+western_scheldt,all but outer,own,R1 (R4),NIDEM,MAREA V0,rmse,0.07386375684354196,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all but outer,own,R1 (R4),NIDEM,MAREA V0,sd,-0.062440793008346485,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,own,R1 (R4),DEA 0.1,MAREA V0,rmse,0.04082617694846191,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+western_scheldt,all but outer,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.00706874796709156,False,worse [1 km: tied],worse,not reachable,tied,worse,worse,not applicable,worse [1 km: tied],,False,False
+western_scheldt,all but outer,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.12940192803845973,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.11222862071715628,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+western_scheldt,all but outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.01614573364997518,False,the delay helps [1 km: no clear change] [datum-sensitive],the delay helps,not reachable,no clear change,no clear change,the delay helps,not applicable,the delay helps [1 km: no clear change],,True,False
+western_scheldt,all but outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.08828390145931603,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+western_scheldt,,,R2,,,,,,not decisive,not decisive,not reachable,not decisive,not decisive,not decisive,not applicable,not decisive,,False,False

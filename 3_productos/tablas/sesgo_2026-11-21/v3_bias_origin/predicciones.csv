@@ -1,0 +1,13 @@
+prueba,verdad,definicion,prediccion,valor,cumplida
+a1,villaviciosa_2020,,β_S4 de +0.03 a +0.06 m,0.14808334624019157,False
+a2,villaviciosa_2020,V_img,β_V de +0.00 a +0.03 m,-0.028712564701529608,False
+a2,villaviciosa_2020,V_map,β_V de +0.00 a +0.03 m,0.07453749505951275,False
+a1,eo_2020,,β_S4 de +0.03 a +0.15 m,0.2610438925038283,False
+a2,eo_2020,V_img,β_V de +0.04 a +0.09 m,0.2854499126494011,False
+a2,eo_2020,V_map,β_V de +0.04 a +0.09 m,0.10488141058086727,False
+a1,foz_2016,,β_S4 de +0.03 a +0.06 m,0.13932036221465985,False
+a2,foz_2016,V_img,β_V de +0.00 a +0.03 m,0.2540937509674663,False
+a2,foz_2016,V_map,β_V de +0.00 a +0.03 m,0.1034864035606321,False
+a1,urdaibai_2024,,β_S4 de +0.03 a +0.06 m,-0.11524902501808106,False
+a2,urdaibai_2024,V_img,β_V de +0.00 a +0.03 m,0.1942119196419887,False
+a2,urdaibai_2024,V_map,β_V de +0.00 a +0.03 m,0.02845387776942448,True

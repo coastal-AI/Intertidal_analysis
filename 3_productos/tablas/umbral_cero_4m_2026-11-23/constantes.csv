@@ -1,0 +1,18 @@
+constante,valor
+RUN,"{'registro': 'results/v3_nb05_nmma', 'todas': 'results/v3_nb05_nmma_ninf'}"
+RERUN,'results/v3_common_threshold/reruns'
+N_REC,"{'villaviciosa_2020': 120, 'eo_2020': 100, 'foz_2016': 120, 'urdaibai_2024': 120}"
+N_ALL,"{'villaviciosa_2020': 305, 'eo_2020': 114, 'foz_2016': 140, 'urdaibai_2024': 197}"
+A26,'results/v3_bias_origin'
+BLOCK,50
+BLOCK_1KM,100
+NMAD_K,1.4826
+MIN_PX,30
+TOL_ACUERDO,0.05
+METODOS,"{'MAREA': ('MAREA (V0, punto medio)', 'MAREA', 'MAREA-0 (cruce con 0)', 'MAREA_ndwi0', 'cambio de nivel'), 'NIDEM': ('NIDEM (0)', 'NIDEM', 'NIDEM (0)', 'NIDEM', 'cambio de nivel'), 'DEA': ('DEA (0,1)', 'DEA', 'DEA (0)', 'DEA_t0', 'cambio de nivel'), 'CXR': ('CXR (0,2)', 'E7', 'CXR (0)', 'E7_t0', 'cambio de nivel')}"
+PARES,"[('MAREA', 'NIDEM'), ('MAREA', 'DEA'), ('MAREA', 'CXR'), ('DEA', 'NIDEM'), ('CXR', 'NIDEM'), ('CXR', 'DEA')]"
+Q2_RMSE,0.03
+PX27,"{'villaviciosa_2020': 17022, 'eo_2020': 10942, 'foz_2016': 15903, 'urdaibai_2024': 7608}"
+BOOT,2000
+SEED,20261122
+KEYS,"['villaviciosa_2020', 'eo_2020', 'foz_2016', 'urdaibai_2024']"

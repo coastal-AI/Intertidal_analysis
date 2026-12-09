@@ -1,0 +1,7 @@
+site,bands,s_km_from,s_km_to,s_km_max_site,headline_px,blocks_500m,mean_tau_min
+elbe,"[np.int64(21), np.int64(22), np.int64(23), np.int64(24), np.int64(25), np.int64(26), np.int64(27), np.int64(28), np.int64(29), np.int64(30), np.int64(31), np.int64(32)]",63.0,97.0,97.0,90,28,178.7
+ems,"[np.int64(11), np.int64(12)]",33.0,37.1,37.1,9312,90,126.45682989690722
+western_scheldt,"[np.int64(17), np.int64(18), np.int64(19)]",51.0,58.7,58.7,4221,32,80.28002842928215
+oosterschelde,[np.int64(15)],45.0,47.6,47.6,5770,28,56.0
+sf_bay_south,"[np.int64(21), np.int64(22), np.int64(23)]",63.0,71.6,71.6,4625,31,73.856
+tauranga,"[np.int64(8), np.int64(9)]",24.0,29.5,29.5,4150,56,101.48361445783132

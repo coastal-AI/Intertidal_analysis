@@ -1,0 +1,180 @@
+{
+ "site": "corme",
+ "product": "results/est10/products_corme_10m/marea_eot20_g0",
+ "boundary": "EOT20",
+ "boundary_tag": "eot20_g0",
+ "mouth_side": "west+north",
+ "box": {
+  "west": -9.03,
+  "south": 43.2,
+  "east": -8.87,
+  "north": 43.3
+ },
+ "counts": {
+  "cube_scenes": 482,
+  "usable_dates": 131,
+  "record_scenes": 131,
+  "record_first": "2021-01-02",
+  "record_last": "2026-10-13",
+  "mask_px": 59291,
+  "pipeline_mask_px": 112303,
+  "px_with_z": 48929,
+  "coverage": 0.8252348585788737,
+  "area_with_z_km2": 4.8929,
+  "level_range_m": [
+   -1.66024911403656,
+   1.3597534894943237
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   1.19,
+   4.060904037956232,
+   7.828233764908637,
+   10.03283837971576
+  ],
+  "px_per_section": [
+   19693,
+   9538,
+   17427,
+   12376
+  ],
+  "tau_fit_min": [
+   0.0,
+   1.075518897994909,
+   21.313747656829747,
+   46.12762950733155
+  ],
+  "tau_applied_min": [
+   0.0,
+   1.075518897994909,
+   21.313747656829747,
+   46.12762950733155
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   14.669762050922554,
+   38.581518509460665
+  ],
+  "tau_hi_min": [
+   0.0,
+   37.27400315807384,
+   37.27400315807384,
+   54.578641570112424
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 38.0,
+  "tau_px_median": 15.0,
+  "px_shifted": 59034,
+  "s_max_km": 12.65205192565918,
+  "negative_sections_clipped": false
+ },
+ "published": null,
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 972,
+   "sea_px": 941,
+   "intertidal_px": 31,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 944,
+   "sea_px": 932,
+   "intertidal_px": 12,
+   "reaches_mouth": true,
+   "open_sea": true
+  }
+ ],
+ "no_mouth_path": {
+  "px": 257,
+  "share": 0.00433455330488607,
+  "largest_pieces_px": [
+   26,
+   23,
+   22,
+   22,
+   16
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 59291,
+  "median_px": 55891,
+  "kept_px": 55684,
+  "removed_by_median_px": 3400,
+  "removed_by_ria_px": 207,
+  "kept_share": 0.9391644600360932,
+  "kept_with_z": 46921,
+  "coverage_in_kept": 0.8426298398103584,
+  "open_sea_on_landward_edges_px": {
+   "south": 0,
+   "east": 0
+  }
+ },
+ "holes": {
+  "px": 8763,
+  "share_of_kept": 0.15737016018964156,
+  "patches": 1543,
+  "largest_px": [
+   853,
+   808,
+   290,
+   223,
+   197
+  ],
+  "patches_ge_1ha": 13,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "coru",
+  "nearest": "lang",
+  "distance_km": 46.35256560659601,
+  "in_boundary": false,
+  "cached_files": [
+   "ioc_coru_2025-09-27_2025-12-31.json"
+  ],
+  "first": null,
+  "last": null,
+  "reads_at_record_scenes": 0.0,
+  "reads_by_year": null
+ },
+ "datum": {
+  "C_m": 0.3204721630138413,
+  "C_minus_Z0_m": null,
+  "gauge": "fer2",
+  "status": "ok",
+  "n_scenes_used": 106,
+  "uncertainty_1sigma_m": 0.055
+ },
+ "flags": [
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 8,763 px (16% of the cleaned mask), largest patches [853, 808, 290] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_missing",
+   "text": "no cached record of coru: the boundary is EOT20 alone (the consensus would need an IOC download)"
+  },
+  {
+   "code": "gauge_not_nearest",
+   "text": "make_boundary would take the nearest IOC gauge, lang, not the planned coru"
+  },
+  {
+   "code": "C_eot20_rule",
+   "text": "C by the EOT20-alone rule of Villaviciosa, with the non-tidal level of Ferrol2 (62 km away), on 106 of 131 scenes"
+  }
+ ],
+ "written_utc": "2026-11-23T23:19:41Z"
+}

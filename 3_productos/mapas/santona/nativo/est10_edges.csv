@@ -1,0 +1,5 @@
+edge,sea_edge,first_px,length_px,sea_px,intertidal_px,reaches_mouth,open_sea
+north,True,268,1,0,1,False,False
+north,True,362,944,926,18,True,True
+south,False,1000,1,0,1,False,False
+east,True,0,728,719,9,True,True

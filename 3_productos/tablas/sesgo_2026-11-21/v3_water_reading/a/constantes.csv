@@ -1,0 +1,23 @@
+constante,valor
+EDGES,"-0.8 a +0.8 m, paso 0.05 (32 bins)"
+RATE (m/h),0.15
+DT (min),15
+EXPOSED (m),0.3
+COVERED (m),0.5
+MIN_LOOKS,3
+CONTRAST,0.02
+D_K (m),"(0.05, 0.15)"
+"FLOOR (m, cero del nivel)",-0.07
+FLOOR_MARGIN (m),0.1
+BLOCK (px),50
+BLOCK_1KM (px),100
+LOT_MIN (px),30
+NEG (m),0.05
+MEAN (m),0.1
+BOOT,2000
+SEED,20261119
+N_REC,"{""villaviciosa_2020"": 120, ""eo_2020"": 100, ""foz_2016"": 120, ""urdaibai_2024"": 120}"
+RUN_REC,results/v3_nb05_nmma
+RUN_ALL,results/v3_nb05_nmma_ninf
+C (m),"{""villaviciosa_2020"": 0.34052979247965814, ""eo_2020"": 0.3213511329918741, ""foz_2016"": 0.31330293526983327, ""urdaibai_2024"": 0.3801621027352827}"
+PRINCIPAL,"{""villaviciosa_2020"": ""todos"", ""eo_2020"": ""asturiano"", ""foz_2016"": ""sin_agua_vuelo"", ""urdaibai_2024"": ""sin_zona_suelo""}"

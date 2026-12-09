@@ -1,0 +1,473 @@
+{
+ "key": "intl_ems",
+ "site": "ems",
+ "stage": "production",
+ "registration": {
+  "path": "intl_long_estuaries_benchmark_2026-12-02.md",
+  "sha256": "ac9364f41030db03a1da4246b2a3dc239538bc3c0d8b48476e884bf93a12a291"
+ },
+ "checked": {
+  "intl_code/intl_bench/windows/a22/intl_ems/intl_ems_windows.json": {
+   "path": "intl_ems_windows.json",
+   "sha256": "838e9426fd3fcfb8fef680c64f90b8d4782489a4a1bb2bab6e5c33174dd3668e",
+   "registered": "838e9426fd3fcfb8fef680c64f90b8d4782489a4a1bb2bab6e5c33174dd3668e"
+  },
+  "intl_code/intl_bench/sites.py": {
+   "path": "sites.py",
+   "sha256": "bfcb81c6205b506c5b68a084ff3dfb9f19ef061946688d6c2077b94fbeeaf561",
+   "registered": "bfcb81c6205b506c5b68a084ff3dfb9f19ef061946688d6c2077b94fbeeaf561"
+  },
+  "intl_code/intl_bench/windows/intl_windows.ipynb": {
+   "path": "intl_windows.ipynb",
+   "sha256": "d6e7ddf3b2b3c3612b2363ee037187559d30cef4d625c7fdc23824061a1d1d4f",
+   "registered": "d6e7ddf3b2b3c3612b2363ee037187559d30cef4d625c7fdc23824061a1d1d4f"
+  },
+  "intl_code/intl_bench/windows/run_windows.sh": {
+   "path": "run_windows.sh",
+   "sha256": "e4bbdc3f33057b67d6ae6335d5ccd23765c05d04346bd5a76c8fbe4dc5c6804e",
+   "registered": "e4bbdc3f33057b67d6ae6335d5ccd23765c05d04346bd5a76c8fbe4dc5c6804e"
+  },
+  "intl_code/experiments/intl_sites.py": {
+   "path": "intl_sites.py",
+   "sha256": "5519846881130ee2bf5a5271051b7773c8f653d01d8b4b935bcf552679400357",
+   "registered": "5519846881130ee2bf5a5271051b7773c8f653d01d8b4b935bcf552679400357"
+  },
+  "tmp/intl_scenes/count_scenes.py": {
+   "path": "count_scenes.py",
+   "sha256": "17b7c4e576055290712e96faeae8d152d7c447b428f694b2fd95dcce9016cf67",
+   "registered": "17b7c4e576055290712e96faeae8d152d7c447b428f694b2fd95dcce9016cf67"
+  },
+  "prereg/reaches/gauge_lags.json": {
+   "path": "gauge_lags.json",
+   "sha256": "1fa20bbbf1379855b77500f8887b97f3c5785ee57aee47972d56f41b33733c9a",
+   "registered": "1fa20bbbf1379855b77500f8887b97f3c5785ee57aee47972d56f41b33733c9a"
+  },
+  "prereg/datum/datum_c.py": {
+   "path": "datum_c.py",
+   "sha256": "362908bf7328afb0a7c712fa94b2b3bffdd24574e9bffa696bded71373ea2c8b",
+   "registered": "362908bf7328afb0a7c712fa94b2b3bffdd24574e9bffa696bded71373ea2c8b"
+  },
+  "prereg/datum/datum_c_output.csv": {
+   "path": "datum_c_output.csv",
+   "sha256": "8e1ede576e7c32e54dacba6e5afde53e49d1e2e95e2cf7128151d61a03dce55f",
+   "registered": "8e1ede576e7c32e54dacba6e5afde53e49d1e2e95e2cf7128151d61a03dce55f"
+  },
+  "prereg/datum/datum_c_annual.csv": {
+   "path": "datum_c_annual.csv",
+   "sha256": "68265cb6472f81b7f34f699e07249fbdd4c5d48e3f09eee6609595239e7e4a30",
+   "registered": "68265cb6472f81b7f34f699e07249fbdd4c5d48e3f09eee6609595239e7e4a30"
+  },
+  "ems/truth_10m.tif": {
+   "path": "truth_10m.tif",
+   "sha256": "fc5c32a8c3f63f3f67cf2ed813c24cb78861765d639df43aacc29fad7b2c220d",
+   "registered": "fc5c32a8c3f63f3f67cf2ed813c24cb78861765d639df43aacc29fad7b2c220d"
+  },
+  "ems/README.md": {
+   "path": "README.md",
+   "sha256": "84bce3c48e46baa39ca370840d4ce3ea321e5bce850c58952d59116b5764dc57",
+   "registered": "84bce3c48e46baa39ca370840d4ce3ea321e5bce850c58952d59116b5764dc57"
+  }
+ },
+ "manifest": "ems_2017-2025.manifest.json",
+ "manifest_sha256": "2d5c93c3ba6098354c86ac327f9b7e8abadf45adaf7f9744793bb1aeec349ae4",
+ "period": [
+  "2017-01-01",
+  "2025-12-31"
+ ],
+ "overpass": "overpass_times.json",
+ "out": "production",
+ "settings": {
+  "bank": [
+   -45.0,
+   -30.0,
+   -15.0,
+   0.0,
+   15.0,
+   30.0,
+   45.0,
+   60.0,
+   75.0,
+   90.0,
+   105.0,
+   120.0,
+   135.0,
+   150.0,
+   165.0,
+   180.0,
+   195.0,
+   210.0,
+   225.0,
+   240.0,
+   255.0,
+   270.0,
+   285.0,
+   300.0
+  ],
+  "tau_bounds": [
+   -45.0,
+   300.0
+  ],
+  "t_chunk": 8,
+  "stream_chunk": 16
+ },
+ "checks": {
+  "record_is_S": true,
+  "record": 152,
+  "S": 152,
+  "products_record_is_S": true,
+  "boundary": "EOT20 at (6.850, 53.500)",
+  "boundary_is_point": true,
+  "members": [],
+  "tau_used_min": [
+   0.0,
+   61.71940221623055,
+   61.71940221623055,
+   61.71940221623055,
+   61.71940221623055,
+   65.94529312181211,
+   65.94529312181211,
+   65.94529312181211,
+   75.94132269363918,
+   103.7172147964533,
+   112.60327767323886,
+   125.33279226201549,
+   144.70855359584817
+  ],
+  "keep_px": 1873652,
+  "cube_dates": 1311
+ },
+ "sizes": {
+  "frame_px": 10942078,
+  "dates": 1311,
+  "keep_px": 1873652,
+  "record": 152,
+  "usable": 152,
+  "transition_px": 3132853,
+  "n_bands": 13
+ },
+ "cells_run": [
+  {
+   "cell": 2,
+   "sha256": "6e714102991fd7bf61582cff8ded28d5fb0018f7a844ea92f7f1baf3b1c0c4e7",
+   "sha256_run": "0bccfd03b693c1b43aae49fa88a86a62484acb1afc4550fe26101d3749babd80",
+   "seconds": 0.1,
+   "swaps": [
+    {
+     "cell": "production#cell2",
+     "old": "from experiments.v3.sites import NEW, V3, config as v3_config",
+     "new": "from intl_bench.sites import NEW, V3, config as v3_config",
+     "count": 1
+    },
+    {
+     "cell": "production#cell2",
+     "old": "V3C = v3_config(KEY, V3RULE)",
+     "new": "V3C = v3_config(KEY, 'a22')",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "cell": 4,
+   "sha256": "2434ef95b66239c6768e69acefab6acf4f4ac5e714875fb079c33ed91e0bf87e",
+   "sha256_run": "04249e2d8fd44cc1b7a00705d6b36c5c9116e04d4a71020ea7a10dd8cbccf8f0",
+   "seconds": 0.0,
+   "swaps": [
+    {
+     "cell": "production#cell4",
+     "old": "from pyintertidal import SentinelCube, explain, viz, marea",
+     "new": "from pyintertidal import explain, viz, marea\nfrom intl_bench.cube import StoreCube as SentinelCube",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "cell": 6,
+   "sha256": "2ad1923cdec0f1d2194102cabc273d012d2fa43804715e996d3a3f6e6cc45ceb",
+   "sha256_run": "2ad1923cdec0f1d2194102cabc273d012d2fa43804715e996d3a3f6e6cc45ceb",
+   "seconds": 0.3,
+   "swaps": []
+  },
+  {
+   "cell": 8,
+   "sha256": "28ae7a071bad7992dcf5f6bb8425dbb9e6587a36a91aa5afbd2c181482c146a9",
+   "sha256_run": "28ae7a071bad7992dcf5f6bb8425dbb9e6587a36a91aa5afbd2c181482c146a9",
+   "seconds": 0.5,
+   "swaps": []
+  },
+  {
+   "cell": 10,
+   "sha256": "4be36a54cb3e5f63341886fdca5ad7ae8d1fe34f241166401e9a87212cae8089",
+   "sha256_run": "4be36a54cb3e5f63341886fdca5ad7ae8d1fe34f241166401e9a87212cae8089",
+   "seconds": 1188.5,
+   "swaps": []
+  },
+  {
+   "cell": 12,
+   "sha256": "13ca5ed753f0cdc48aaceef24a19e9919edbe5901fc84e1a54891d5269bd8476",
+   "sha256_run": "13ca5ed753f0cdc48aaceef24a19e9919edbe5901fc84e1a54891d5269bd8476",
+   "seconds": 2165.7,
+   "swaps": []
+  },
+  {
+   "cell": 13,
+   "sha256": "22b1ac6199b3ecb9470240cb9b47b30efc24e46908e18e1c9fb4643e616d6afb",
+   "sha256_run": "22b1ac6199b3ecb9470240cb9b47b30efc24e46908e18e1c9fb4643e616d6afb",
+   "seconds": 1549.8,
+   "swaps": []
+  },
+  {
+   "cell": 15,
+   "sha256": "0fc2569beabbeb4fa28c743ab46ff59df269529dbfb28125216f60121a4339d7",
+   "sha256_run": "d46ceb724ddae990ac8ad745bbe046e5260cf21b2588ca64731c1fe4b059084a",
+   "seconds": 81.1,
+   "swaps": [
+    {
+     "cell": "production#cell15",
+     "old": "boundary = make_boundary(aoi, tide_model=TIDE_MODEL, n_gauges=N_GAUGES,\n                         period=TIME_EXTENT, exclude=JUDGE_GAUGES)",
+     "new": "boundary = intl_boundary.for_site(V3C)                 # the draft's (a): EOT20 at the sea-edge point",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "cell": 17,
+   "sha256": "6b1f5584fb7892ea1b4df79aeb17d6b950e398a8a0e3543b52c0d11ccb5b75ab",
+   "sha256_run": "5a21dd87ca0a5e566d7b0a2d05e7f67795db7b3e232b3b79b73a6652b30f4e49",
+   "seconds": 343.9,
+   "swaps": [
+    {
+     "cell": "production#cell17",
+     "old": "record_pool = (usable_dates if SCENE_RULE == \"transition\" else",
+     "new": "print('overpass hours (UTC)', intl_sites.check_overpass(KEY, overpass))   # the site's overpass window\nrecord_pool = (intl_cube.full_looks(cube, reference_map, usable_dates, V3C['full_look'])   # full looks\n               if SCENE_RULE == \"transition\" else",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "cell": 19,
+   "sha256": "27832cff4e015c1f03d51e53b92ce8552af1b3216cddffaa17fa75d7da85ebc0",
+   "sha256_run": "4ae39c97c5d951fb6e625265b0d631b2648d689705cfc2a873acda94e6d5c1cf",
+   "seconds": 13698.3,
+   "swaps": [
+    {
+     "cell": "production#cell19",
+     "old": "ex = marea.extract(cube.cache_path)",
+     "new": "ex = intl_cube.extract(cube)",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "cell": 21,
+   "sha256": "99d8dab56c082553da011061b15b43defb0c9aa2641ec672707803ca061b38f6",
+   "sha256_run": "99d8dab56c082553da011061b15b43defb0c9aa2641ec672707803ca061b38f6",
+   "seconds": 1275.4,
+   "swaps": []
+  },
+  {
+   "cell": 22,
+   "sha256": "8950f853b5e96ca3a9e5562b7621c259a4c552f41237f153a55616bd3a31879f",
+   "sha256_run": "8950f853b5e96ca3a9e5562b7621c259a4c552f41237f153a55616bd3a31879f",
+   "seconds": 1.0,
+   "swaps": []
+  },
+  {
+   "cell": 24,
+   "sha256": "15833a9a0e366625ac1ca660b93fb00de3183d4331ae9da4213f07297a49aa1f",
+   "sha256_run": "28ff40385254ee5dd55bf3e4098ff0ef2ba75c717048c876900426814508cc98",
+   "seconds": 6.9,
+   "swaps": [
+    {
+     "cell": "production#cell24",
+     "old": "assert V3C[\"expected_gauge\"] in member_codes, f\"boundary gauge {member_codes}, expected {V3C['expected_gauge']}\"",
+     "new": "assert not member_codes and boundary.name.startswith('EOT20 at'), 'an INTL run reads the point boundary only'",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "notebook_sha256": {
+  "notebooks/validation/v3_production_site.ipynb": "1421aa814a8b7acf1679aa584042681273a21f49a3e6e9fc95418d359faf93a9"
+ },
+ "full_look_shares": {
+  "2017-01-16": 0.9993641578458996,
+  "2017-01-26": 0.9993641578458996,
+  "2017-02-15": 0.9993641578458996,
+  "2017-05-11": 0.9993641578458996,
+  "2017-05-26": 0.9993641578458996,
+  "2017-05-28": 0.9993641578458996,
+  "2017-06-02": 0.9993641578458996,
+  "2017-08-14": 0.9993641578458996,
+  "2017-09-23": 0.9993641578458996,
+  "2017-10-15": 0.9993641578458996,
+  "2017-11-17": 0.9993641578458996,
+  "2017-12-29": 0.9993641578458996,
+  "2018-01-08": 0.9993641578458996,
+  "2018-02-07": 0.9993641578458996,
+  "2018-03-17": 0.9993641578458996,
+  "2018-03-19": 0.9993641578458996,
+  "2018-04-21": 0.9993641578458996,
+  "2018-05-06": 0.9993641578458996,
+  "2018-05-08": 0.9993641578458996,
+  "2018-05-21": 0.9993641578458996,
+  "2018-06-30": 0.9993641578458996,
+  "2018-07-02": 0.9993641578458996,
+  "2018-07-12": 0.9993641578458996,
+  "2018-07-15": 0.9993641578458996,
+  "2018-07-17": 0.9993641578458996,
+  "2018-07-27": 0.9993641578458996,
+  "2018-08-06": 0.9993641578458996,
+  "2018-09-18": 0.9993641578458996,
+  "2018-10-10": 0.9993641578458996,
+  "2018-11-02": 0.9993641578458996,
+  "2018-11-07": 0.9993641578458996,
+  "2018-11-17": 0.9993641578458996,
+  "2018-12-04": 0.9993641578458996,
+  "2019-02-15": 1.0,
+  "2019-02-27": 1.0,
+  "2019-03-29": 1.0,
+  "2019-04-01": 0.9999974464170518,
+  "2019-04-08": 1.0,
+  "2019-04-16": 1.0,
+  "2019-04-18": 1.0,
+  "2019-04-21": 1.0,
+  "2019-04-23": 1.0,
+  "2019-05-13": 1.0,
+  "2019-06-25": 1.0,
+  "2019-07-27": 1.0,
+  "2019-07-30": 1.0,
+  "2019-08-24": 1.0,
+  "2019-08-26": 1.0,
+  "2019-10-03": 1.0,
+  "2019-11-19": 1.0,
+  "2019-12-27": 1.0,
+  "2020-02-05": 1.0,
+  "2020-03-23": 1.0,
+  "2020-03-26": 1.0,
+  "2020-03-31": 1.0,
+  "2020-04-05": 1.0,
+  "2020-04-20": 1.0,
+  "2020-04-22": 1.0,
+  "2020-04-25": 1.0,
+  "2020-05-07": 1.0,
+  "2020-05-30": 1.0,
+  "2020-06-24": 1.0,
+  "2020-06-26": 1.0,
+  "2020-08-08": 1.0,
+  "2020-08-10": 1.0,
+  "2020-08-13": 1.0,
+  "2020-09-22": 1.0,
+  "2020-11-03": 1.0,
+  "2020-11-08": 1.0,
+  "2020-11-13": 1.0,
+  "2021-01-12": 1.0,
+  "2021-01-25": 1.0,
+  "2021-02-26": 1.0,
+  "2021-03-31": 1.0,
+  "2021-04-20": 1.0,
+  "2021-06-01": 1.0,
+  "2021-06-16": 1.0,
+  "2021-08-23": 1.0,
+  "2021-10-04": 1.0,
+  "2021-10-24": 1.0,
+  "2021-12-21": 1.0,
+  "2022-01-10": 1.0,
+  "2022-03-03": 1.0,
+  "2022-03-08": 1.0,
+  "2022-03-18": 1.0,
+  "2022-03-21": 1.0,
+  "2022-03-23": 1.0,
+  "2022-04-17": 1.0,
+  "2022-04-20": 1.0,
+  "2022-04-22": 1.0,
+  "2022-05-15": 1.0,
+  "2022-06-16": 1.0,
+  "2022-07-19": 1.0,
+  "2022-08-10": 1.0,
+  "2022-08-13": 1.0,
+  "2022-08-25": 1.0,
+  "2022-09-02": 1.0,
+  "2022-09-22": 1.0,
+  "2022-10-12": 1.0,
+  "2023-01-05": 0.9993641578458996,
+  "2023-02-14": 0.9993641578458996,
+  "2023-04-02": 0.9993641578458996,
+  "2023-04-05": 0.9993641578458996,
+  "2023-04-07": 0.9993641578458996,
+  "2023-04-30": 0.9993641578458996,
+  "2023-05-05": 0.9993641578458996,
+  "2023-05-27": 0.9993641578458996,
+  "2023-06-04": 0.9993641578458996,
+  "2023-06-06": 0.9993641578458996,
+  "2023-06-09": 0.9993641578458996,
+  "2023-06-11": 0.9993641578458996,
+  "2023-09-04": 0.9993641578458996,
+  "2023-09-07": 0.9993641578458996,
+  "2023-09-09": 0.9993641578458996,
+  "2023-09-24": 0.9993641578458996,
+  "2023-10-17": 0.9993641578458996,
+  "2024-01-07": 0.9993641578458996,
+  "2024-01-10": 0.9993641578458996,
+  "2024-05-01": 0.9993641578458996,
+  "2024-05-11": 0.9993641578458996,
+  "2024-05-14": 0.9993641578458996,
+  "2024-06-25": 0.9993641578458996,
+  "2024-07-20": 0.9993641578458996,
+  "2024-07-28": 0.9993641578458996,
+  "2024-07-30": 0.9993641578458996,
+  "2024-08-02": 0.9993641578458996,
+  "2024-08-12": 0.9993641578458996,
+  "2024-09-01": 0.9993641578458996,
+  "2024-09-21": 0.9993641578458996,
+  "2024-10-26": 0.9993641578458996,
+  "2025-02-18": 0.9993641578458996,
+  "2025-03-07": 0.9993641578458996,
+  "2025-03-10": 0.9993641578458996,
+  "2025-03-17": 0.9993641578458996,
+  "2025-03-22": 0.9993641578458996,
+  "2025-03-27": 0.9993641578458996,
+  "2025-04-01": 0.9993641578458996,
+  "2025-04-03": 0.9993641578458996,
+  "2025-04-04": 0.9993641578458996,
+  "2025-04-06": 0.9993641578458996,
+  "2025-04-26": 0.9993641578458996,
+  "2025-05-01": 0.9993641578458996,
+  "2025-05-11": 0.9993641578458996,
+  "2025-05-13": 0.9993641578458996,
+  "2025-06-12": 0.9993641578458996,
+  "2025-06-13": 0.9993641578458996,
+  "2025-07-02": 0.9993641578458996,
+  "2025-08-19": 0.9993641578458996,
+  "2025-08-29": 0.9993641578458996,
+  "2025-09-06": 0.9993641578458996,
+  "2025-12-25": 0.9993641578458996,
+  "2025-12-30": 0.9993641578458996
+ },
+ "intl_bench": {
+  "__init__.py": "44256166aafb1e535d3e89582657a907d1149b71f7163624d60416cd2d2656b3",
+  "bank.py": "2ec69eaf30d23def7dc7e815fdb03815c505befcf87c1292591d7dfc18f40326",
+  "boundary.py": "b7cc281f4479dcfa8566896573bc4ca01e3bad1e9b1efd1e0db697098d4b9423",
+  "cells.py": "a06b9ee66699d6f9ee947c21a2f4f27dc049ec25e363a62db17703149e12777a",
+  "cube.py": "f5bbd7f1ff5e4c94b221b5e44f350c5da9f6daaf48bd2dbc1fb7eb809d93e54f",
+  "elbe_sizing.ipynb": "8fc4b9680db3e859bfdf89f525f75099a29afb42dde223cf5c83ef684ed4137a",
+  "execute_nb.py": "27f2691789a0e1a83ca83bad5cda98785ebd6597c8e54f46f4ddc92c2536deed",
+  "execute_site.py": "ddd80972abf04b20846dbccb865884453105cee1e726c99d29583f9bfd490efe",
+  "foz_2016_gates.ipynb": "f96767dbcdefe97439a25e75c4610673ce67c9d117933302a385085512911fd3",
+  "foz_2016_production_nc.ipynb": "4cf22c09e412d24bc8059e9170baf04e9fc220b9d11aa2961dc5131721d2294a",
+  "guard.py": "3d233f557c6f19612a24add4ccf541b942937da5adce6a5df8aba1866dacaa37",
+  "intl_checks.ipynb": "51d34bfa2cb2b10fbdb5749e3eb90ed635b81cb7598dff3df65ee719eba72fef",
+  "intl_scores.ipynb": "4fa9e42e9be0419731394e78b360b6109549950559a51a6bddf2bf9459bf8ec7",
+  "intl_site.ipynb": "05c708cd77cbef45419883cf9c0d5e2c5d75acaac3cb5b93a1ad7b866ef48933",
+  "meter.py": "e0f54a9eb8d03eb68524c1463c744ec96bbc282d2f756b9cfd8a749e13f0043d",
+  "run_gates.sh": "f64cccb97f0c4912b94ced30e961a5589bbc09aaac8b1dfab1aef0a380a36722",
+  "run_nb.sh": "23f514f6497ff9439ae4071325f8fb58c77d090a677603d8deccf8dc66149eb2",
+  "run_site.sh": "61501869382e82c5b5b958f719cb6ecdd75ab1df90888c6c4e62c3108a824f6d",
+  "run_sites.sh": "b5b383435db80dcec0401ee1ec6620556d8a0581eea3ea7a815e8dd90819b2d0",
+  "scoring.py": "f691d1327d80f835d4dce08393574b293c3c3b1a7bc3e8ee981d3c67734c98f4",
+  "sites.py": "bfcb81c6205b506c5b68a084ff3dfb9f19ef061946688d6c2077b94fbeeaf561",
+  "swaps.py": "55eabcbae72c28fc201d4bde647122d5e1a32f4c78600b46d4de70ea1e05c951"
+ },
+ "peak_gb": 30.798,
+ "repo_changed": {},
+ "seconds": 20637.3
+}

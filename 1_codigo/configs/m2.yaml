@@ -1,0 +1,10 @@
+# Settings of the delay fit (pyintertidal.marea.fit_section_delays), unchanged from the
+# 2026-11-23 production. Only the keys read by the code are kept; the key names are the
+# original ones, so that the records still match.
+
+seed: 20260819          # random seed: pixel subsample of the fit (seed + 31) and the bootstrap (seed)
+sigma0_m: 0.20          # fixed width sigma (m), used only if no sigma grid is given (never in the production)
+sigma_perfil_m: [0.06, 0.1, 0.15, 0.22, 0.32, 0.45]   # widths sigma (m) profiled per pixel in the likelihood
+z_puntos: 60            # levels of the elevation grid profiled per pixel
+max_px_banda:
+  m2a: 1200             # at most this many pixels per section in the fit (600 in the bootstrap)

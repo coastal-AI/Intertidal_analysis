@@ -1,0 +1,13 @@
+{
+ "note": "post hoc, not registered; asked 2026-12-07 (where the inner part lies); descriptive, no scores",
+ "inner_part": "the gauges of inner_reach.csv (intl_posthoc_inner.ipynb)",
+ "distance": "s_km and band3km of the per-pixel files (band b = 3b to 3b + 3 km from the mouth)",
+ "inputs": [
+  "elbe/intl_elbe_n75_pixels.npz",
+  "ems/intl_ems_n75_pixels.npz",
+  "oosterschelde/intl_oosterschelde_n75_pixels.npz",
+  "sf_bay_south/intl_sf_bay_south_n75_pixels.npz",
+  "tauranga/intl_tauranga_n75_pixels.npz",
+  "western_scheldt/intl_western_scheldt_n75_pixels.npz"
+ ]
+}

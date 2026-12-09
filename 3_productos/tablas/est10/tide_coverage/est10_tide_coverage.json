@@ -1,0 +1,1247 @@
+{
+ "reference": {
+  "model": "EOT20",
+  "epoch": [
+   "2007-01-01",
+   "2026-01-01"
+  ],
+  "step": "10min",
+  "instants": 999360
+ },
+ "thresholds": {
+  "min_coverage": 0.85,
+  "min_entropy": 0.7,
+  "max_vmr": 1.2,
+  "max_vsr": 0.25,
+  "min_representativity": 0.8
+ },
+ "table": [
+  {
+   "site": "ortigueira",
+   "boundary": "consensus EOT20 + fer2",
+   "gauge_reads_pct": 73.1,
+   "record_scenes": 130,
+   "record": "2022-01-12 to 2026-11-06",
+   "sampled_min_m": -2.023,
+   "sampled_max_m": 1.266,
+   "LAT_m": -2.294,
+   "HAT_m": 2.302,
+   "range_m": 4.596,
+   "coverage_pct": 71.6,
+   "missing_low_m": 0.271,
+   "missing_high_m": 1.035,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 72.5,
+   "eot20_missing_low_m": 0.207,
+   "eot20_missing_high_m": 1.056,
+   "map_px_with_z_pct": 78.2
+  },
+  {
+   "site": "ferrol",
+   "boundary": "consensus EOT20 + fer2",
+   "gauge_reads_pct": 77.8,
+   "record_scenes": 171,
+   "record": "2022-01-14 to 2026-09-28",
+   "sampled_min_m": -1.831,
+   "sampled_max_m": 1.286,
+   "LAT_m": -2.198,
+   "HAT_m": 2.224,
+   "range_m": 4.422,
+   "coverage_pct": 70.5,
+   "missing_low_m": 0.367,
+   "missing_high_m": 0.938,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 70.3,
+   "eot20_missing_low_m": 0.449,
+   "eot20_missing_high_m": 0.866,
+   "map_px_with_z_pct": 47.4
+  },
+  {
+   "site": "betanzos",
+   "boundary": "EOT20",
+   "gauge_reads_pct": 0.0,
+   "record_scenes": 189,
+   "record": "2022-01-12 to 2026-11-06",
+   "sampled_min_m": -1.746,
+   "sampled_max_m": 1.227,
+   "LAT_m": -2.195,
+   "HAT_m": 2.22,
+   "range_m": 4.415,
+   "coverage_pct": 67.3,
+   "missing_low_m": 0.449,
+   "missing_high_m": 0.993,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 67.3,
+   "eot20_missing_low_m": 0.449,
+   "eot20_missing_high_m": 0.993,
+   "map_px_with_z_pct": 61.9
+  },
+  {
+   "site": "corme",
+   "boundary": "EOT20",
+   "gauge_reads_pct": 0.0,
+   "record_scenes": 131,
+   "record": "2021-01-02 to 2026-10-13",
+   "sampled_min_m": -1.66,
+   "sampled_max_m": 1.36,
+   "LAT_m": -2.14,
+   "HAT_m": 2.175,
+   "range_m": 4.316,
+   "coverage_pct": 70.0,
+   "missing_low_m": 0.48,
+   "missing_high_m": 0.815,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 70.0,
+   "eot20_missing_low_m": 0.48,
+   "eot20_missing_high_m": 0.815,
+   "map_px_with_z_pct": 82.5
+  },
+  {
+   "site": "noia",
+   "boundary": "EOT20",
+   "gauge_reads_pct": 0.0,
+   "record_scenes": 143,
+   "record": "2021-01-02 to 2026-11-02",
+   "sampled_min_m": -1.584,
+   "sampled_max_m": 1.327,
+   "LAT_m": -2.036,
+   "HAT_m": 2.071,
+   "range_m": 4.107,
+   "coverage_pct": 70.9,
+   "missing_low_m": 0.453,
+   "missing_high_m": 0.744,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 70.9,
+   "eot20_missing_low_m": 0.453,
+   "eot20_missing_high_m": 0.744,
+   "map_px_with_z_pct": 77.8
+  },
+  {
+   "site": "tina_menor",
+   "boundary": "consensus EOT20 + san2",
+   "gauge_reads_pct": 46.3,
+   "record_scenes": 123,
+   "record": "2021-01-06 to 2026-11-06",
+   "sampled_min_m": -2.25,
+   "sampled_max_m": 1.208,
+   "LAT_m": -2.419,
+   "HAT_m": 2.446,
+   "range_m": 4.865,
+   "coverage_pct": 71.1,
+   "missing_low_m": 0.169,
+   "missing_high_m": 1.237,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 71.5,
+   "eot20_missing_low_m": 0.217,
+   "eot20_missing_high_m": 1.169,
+   "map_px_with_z_pct": 65.1
+  },
+  {
+   "site": "san_vicente",
+   "boundary": "consensus EOT20 + san2",
+   "gauge_reads_pct": 45.3,
+   "record_scenes": 117,
+   "record": "2021-01-06 to 2026-11-06",
+   "sampled_min_m": -2.25,
+   "sampled_max_m": 1.208,
+   "LAT_m": -2.419,
+   "HAT_m": 2.446,
+   "range_m": 4.865,
+   "coverage_pct": 71.1,
+   "missing_low_m": 0.169,
+   "missing_high_m": 1.238,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 71.5,
+   "eot20_missing_low_m": 0.216,
+   "eot20_missing_high_m": 1.169,
+   "map_px_with_z_pct": 83.9
+  },
+  {
+   "site": "santander",
+   "boundary": "consensus EOT20 + san2",
+   "gauge_reads_pct": 51.5,
+   "record_scenes": 99,
+   "record": "2021-03-02 to 2026-10-14",
+   "sampled_min_m": -2.253,
+   "sampled_max_m": 1.136,
+   "LAT_m": -2.422,
+   "HAT_m": 2.445,
+   "range_m": 4.867,
+   "coverage_pct": 69.6,
+   "missing_low_m": 0.17,
+   "missing_high_m": 1.308,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 68.7,
+   "eot20_missing_low_m": 0.215,
+   "eot20_missing_high_m": 1.308,
+   "map_px_with_z_pct": 78.1
+  },
+  {
+   "site": "mogro",
+   "boundary": "consensus EOT20 + san2",
+   "gauge_reads_pct": 54.1,
+   "record_scenes": 111,
+   "record": "2021-01-16 to 2026-10-14",
+   "sampled_min_m": -2.251,
+   "sampled_max_m": 1.132,
+   "LAT_m": -2.418,
+   "HAT_m": 2.442,
+   "range_m": 4.86,
+   "coverage_pct": 69.6,
+   "missing_low_m": 0.167,
+   "missing_high_m": 1.31,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 68.6,
+   "eot20_missing_low_m": 0.213,
+   "eot20_missing_high_m": 1.31,
+   "map_px_with_z_pct": 75.4
+  },
+  {
+   "site": "santona_wide",
+   "boundary": "consensus EOT20 + san2",
+   "gauge_reads_pct": 60.2,
+   "record_scenes": 176,
+   "record": "2022-01-06 to 2026-10-31",
+   "sampled_min_m": -2.256,
+   "sampled_max_m": 1.004,
+   "LAT_m": -2.43,
+   "HAT_m": 2.449,
+   "range_m": 4.879,
+   "coverage_pct": 66.8,
+   "missing_low_m": 0.174,
+   "missing_high_m": 1.445,
+   "range_check": false,
+   "suitable": false,
+   "failed_checks": "range_coverage",
+   "eot20_coverage_pct": 66.5,
+   "eot20_missing_low_m": 0.215,
+   "eot20_missing_high_m": 1.417,
+   "map_px_with_z_pct": 90.4
+  }
+ ],
+ "details": {
+  "ortigueira": {
+   "tide_point_lat_lon": [
+    43.69500000000001,
+    -7.8500000000000005
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 72% of the tidal range was imaged (0.27 m missing at the bottom, 1.04 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 130,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.715889119416822,
+     "coverage_pct": 71.5889119416822,
+     "sampled_range": 3.2898786836942038,
+     "sampled_min": -2.023384382247925,
+     "sampled_max": 1.2664943014462788,
+     "reference_range": 4.595514297485352,
+     "reference_min": -2.2939748764038086,
+     "reference_max": 2.301539421081543,
+     "unsampled_low": 0.27059049415588365,
+     "unsampled_high": 1.0350451196352641
+    },
+    "uniformity": {
+     "ks_statistic": 0.27123363116137666,
+     "ks_pvalue": 6.1254372513769305e-09,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6618590599863965,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8472744061425278,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.03766720842052848,
+     "pattern": "regular",
+     "mean_gap": 0.025502935532513208,
+     "variance_gap": 0.0009606243880384764
+    },
+    "gaps": {
+     "n_gaps": 129,
+     "mean_gap": 0.025502935532513208,
+     "median_gap": 0.015967488288879395,
+     "std_gap": 0.030993941150464818,
+     "min_gap": 0.0002653707981108422,
+     "max_gap": 0.24503402900695814,
+     "max_gap_between": [
+      -2.023384382247925,
+      -1.7783503532409668
+     ],
+     "p90_gap": 0.05919847492853787
+    },
+    "resolution": {
+     "vsr": 0.025502935532513208,
+     "vsr_median": 0.015967488288879395,
+     "vsr_min": 0.0002653707981108422,
+     "vsr_max": 0.24503402900695814,
+     "quality": "detailed",
+     "n_levels": 130
+    },
+    "representativity": {
+     "representativity": 1.0,
+     "representativity_pct": 100.0,
+     "quantiles_covered": 10,
+     "quantiles_total": 10,
+     "empty_quantiles": []
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.7251072426311742,
+    "coverage_pct": 72.51072426311742,
+    "sampled_range": 3.3322407007217407,
+    "sampled_min": -2.0865187644958496,
+    "sampled_max": 1.2457219362258911,
+    "reference_range": 4.595514297485352,
+    "reference_min": -2.2939748764038086,
+    "reference_max": 2.301539421081543,
+    "unsampled_low": 0.20745611190795898,
+    "unsampled_high": 1.0558174848556519
+   }
+  },
+  "ferrol": {
+   "tide_point_lat_lon": [
+    43.48749999999999,
+    -8.23
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 70% of the tidal range was imaged (0.37 m missing at the bottom, 0.94 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 171,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.7048392738804181,
+     "coverage_pct": 70.4839273880418,
+     "sampled_range": 3.1169410521825154,
+     "sampled_min": -1.8310308669408162,
+     "sampled_max": 1.2859101852416992,
+     "reference_range": 4.422201156616211,
+     "reference_min": -2.197833776473999,
+     "reference_max": 2.224367380142212,
+     "unsampled_low": 0.36680290953318284,
+     "unsampled_high": 0.9384571949005127
+    },
+    "uniformity": {
+     "ks_statistic": 0.2573567135688408,
+     "ks_pvalue": 1.7812355875749995e-10,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.628821392361248,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8396302096404549,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.036521482322836765,
+     "pattern": "regular",
+     "mean_gap": 0.0183349473657795,
+     "variance_gap": 0.0006696194561094586
+    },
+    "gaps": {
+     "n_gaps": 170,
+     "mean_gap": 0.0183349473657795,
+     "median_gap": 0.009901895221074375,
+     "std_gap": 0.02587700632046641,
+     "min_gap": 1.0132789611816406e-05,
+     "max_gap": 0.2158276738166809,
+     "max_gap_between": [
+      1.0700825114250183,
+      1.2859101852416992
+     ],
+     "p90_gap": 0.04814389168262492
+    },
+    "resolution": {
+     "vsr": 0.0183349473657795,
+     "vsr_median": 0.009901895221074375,
+     "vsr_min": 1.0132789611816406e-05,
+     "vsr_max": 0.2158276738166809,
+     "quality": "detailed",
+     "n_levels": 171
+    },
+    "representativity": {
+     "representativity": 1.0,
+     "representativity_pct": 100.0,
+     "quantiles_covered": 10,
+     "quantiles_total": 10,
+     "empty_quantiles": []
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.702685230193396,
+    "coverage_pct": 70.2685230193396,
+    "sampled_range": 3.1074154376983643,
+    "sampled_min": -1.7486450672149658,
+    "sampled_max": 1.3587703704833984,
+    "reference_range": 4.422201156616211,
+    "reference_min": -2.197833776473999,
+    "reference_max": 2.224367380142212,
+    "unsampled_low": 0.4491887092590332,
+    "unsampled_high": 0.8655970096588135
+   }
+  },
+  "betanzos": {
+   "tide_point_lat_lon": [
+    43.332499999999996,
+    -8.235
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 67% of the tidal range was imaged (0.45 m missing at the bottom, 0.99 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 189,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.6733940662165319,
+     "coverage_pct": 67.33940662165318,
+     "sampled_range": 2.9733452796936035,
+     "sampled_min": -1.7459508180618286,
+     "sampled_max": 1.227394461631775,
+     "reference_range": 4.41546106338501,
+     "reference_min": -2.1952428817749023,
+     "reference_max": 2.2202181816101074,
+     "unsampled_low": 0.44929206371307373,
+     "unsampled_high": 0.9928237199783325
+    },
+    "uniformity": {
+     "ks_statistic": 0.2548605660377038,
+     "ks_pvalue": 2.6076456589315966e-11,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6438685925197665,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8431118039261901,
+     "n_bins": 20,
+     "bins_occupied": 14,
+     "bins_empty": 6
+    },
+    "dispersion": {
+     "vmr": 0.022096387649461844,
+     "pattern": "regular",
+     "mean_gap": 0.015815666381348955,
+     "variance_gap": 0.0003494690952968479
+    },
+    "gaps": {
+     "n_gaps": 188,
+     "mean_gap": 0.015815666381348955,
+     "median_gap": 0.009493514895439148,
+     "std_gap": 0.018694092524026085,
+     "min_gap": 5.3822994232177734e-05,
+     "max_gap": 0.11816012859344482,
+     "max_gap_between": [
+      -1.6871131658554077,
+      -1.568953037261963
+     ],
+     "p90_gap": 0.039491933584213254
+    },
+    "resolution": {
+     "vsr": 0.015815666381348955,
+     "vsr_median": 0.009493514895439148,
+     "vsr_min": 5.3822994232177734e-05,
+     "vsr_max": 0.11816012859344482,
+     "quality": "detailed",
+     "n_levels": 189
+    },
+    "representativity": {
+     "representativity": 1.0,
+     "representativity_pct": 100.0,
+     "quantiles_covered": 10,
+     "quantiles_total": 10,
+     "empty_quantiles": []
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.6733940662165319,
+    "coverage_pct": 67.33940662165318,
+    "sampled_range": 2.9733452796936035,
+    "sampled_min": -1.7459508180618286,
+    "sampled_max": 1.227394461631775,
+    "reference_range": 4.41546106338501,
+    "reference_min": -2.1952428817749023,
+    "reference_max": 2.2202181816101074,
+    "unsampled_low": 0.44929206371307373,
+    "unsampled_high": 0.9928237199783325
+   }
+  },
+  "corme": {
+   "tide_point_lat_lon": [
+    43.25000000000001,
+    -8.95
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 70% of the tidal range was imaged (0.48 m missing at the bottom, 0.82 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 131,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.699769266567551,
+     "coverage_pct": 69.9769266567551,
+     "sampled_range": 3.020002603530884,
+     "sampled_min": -1.66024911403656,
+     "sampled_max": 1.3597534894943237,
+     "reference_range": 4.315711975097656,
+     "reference_min": -2.1404738426208496,
+     "reference_max": 2.1752381324768066,
+     "unsampled_low": 0.48022472858428955,
+     "unsampled_high": 0.8154846429824829
+    },
+    "uniformity": {
+     "ks_statistic": 0.24281034197968987,
+     "ks_pvalue": 2.76740217581656e-07,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6782118039445404,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8510580748198221,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.02976034245217565,
+     "pattern": "regular",
+     "mean_gap": 0.023230789257929874,
+     "variance_gap": 0.0006913562437503164
+    },
+    "gaps": {
+     "n_gaps": 130,
+     "mean_gap": 0.023230789257929874,
+     "median_gap": 0.014585599303245544,
+     "std_gap": 0.026293654058542653,
+     "min_gap": 0.00010311603546142578,
+     "max_gap": 0.1831340789794922,
+     "max_gap_between": [
+      1.0098787546157837,
+      1.1930128335952759
+     ],
+     "p90_gap": 0.05512962937355043
+    },
+    "resolution": {
+     "vsr": 0.023230789257929874,
+     "vsr_median": 0.014585599303245544,
+     "vsr_min": 0.00010311603546142578,
+     "vsr_max": 0.1831340789794922,
+     "quality": "detailed",
+     "n_levels": 131
+    },
+    "representativity": {
+     "representativity": 1.0,
+     "representativity_pct": 100.0,
+     "quantiles_covered": 10,
+     "quantiles_total": 10,
+     "empty_quantiles": []
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.699769266567551,
+    "coverage_pct": 69.9769266567551,
+    "sampled_range": 3.020002603530884,
+    "sampled_min": -1.66024911403656,
+    "sampled_max": 1.3597534894943237,
+    "reference_range": 4.315711975097656,
+    "reference_min": -2.1404738426208496,
+    "reference_max": 2.1752381324768066,
+    "unsampled_low": 0.48022472858428955,
+    "unsampled_high": 0.8154846429824829
+   }
+  },
+  "noia": {
+   "tide_point_lat_lon": [
+    42.7925,
+    -8.919999999999998
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 71% of the tidal range was imaged (0.45 m missing at the bottom, 0.74 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 143,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.7087080535442097,
+     "coverage_pct": 70.87080535442098,
+     "sampled_range": 2.9109009504318237,
+     "sampled_min": -1.5835214853286743,
+     "sampled_max": 1.3273794651031494,
+     "reference_range": 4.10733437538147,
+     "reference_min": -2.0363271236419678,
+     "reference_max": 2.071007251739502,
+     "unsampled_low": 0.45280563831329346,
+     "unsampled_high": 0.7436277866363525
+    },
+    "uniformity": {
+     "ks_statistic": 0.22886689560414264,
+     "ks_pvalue": 4.5728573330853024e-07,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6948646159964826,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8549111727164859,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.019619196305603367,
+     "pattern": "regular",
+     "mean_gap": 0.020499302467829744,
+     "variance_gap": 0.0004021798392442913
+    },
+    "gaps": {
+     "n_gaps": 142,
+     "mean_gap": 0.020499302467829744,
+     "median_gap": 0.014299333095550537,
+     "std_gap": 0.020054421937425456,
+     "min_gap": 0.00012552738189697266,
+     "max_gap": 0.09189283847808838,
+     "max_gap_between": [
+      -1.4005976915359497,
+      -1.3087048530578613
+     ],
+     "p90_gap": 0.050300690531730675
+    },
+    "resolution": {
+     "vsr": 0.020499302467829744,
+     "vsr_median": 0.014299333095550537,
+     "vsr_min": 0.00012552738189697266,
+     "vsr_max": 0.09189283847808838,
+     "quality": "detailed",
+     "n_levels": 143
+    },
+    "representativity": {
+     "representativity": 1.0,
+     "representativity_pct": 100.0,
+     "quantiles_covered": 10,
+     "quantiles_total": 10,
+     "empty_quantiles": []
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.7087080535442097,
+    "coverage_pct": 70.87080535442098,
+    "sampled_range": 2.9109009504318237,
+    "sampled_min": -1.5835214853286743,
+    "sampled_max": 1.3273794651031494,
+    "reference_range": 4.10733437538147,
+    "reference_min": -2.0363271236419678,
+    "reference_max": 2.071007251739502,
+    "unsampled_low": 0.45280563831329346,
+    "unsampled_high": 0.7436277866363525
+   }
+  },
+  "tina_menor": {
+   "tide_point_lat_lon": [
+    43.379999999999995,
+    -4.471
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 71% of the tidal range was imaged (0.17 m missing at the bottom, 1.24 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 123,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.7108876266858549,
+     "coverage_pct": 71.08876266858549,
+     "sampled_range": 3.458268991756439,
+     "sampled_min": -2.2497926969528197,
+     "sampled_max": 1.2084762948036194,
+     "reference_range": 4.86471962928772,
+     "reference_min": -2.4190306663513184,
+     "reference_max": 2.4456889629364014,
+     "unsampled_low": 0.16923796939849867,
+     "unsampled_high": 1.237212668132782
+    },
+    "uniformity": {
+     "ks_statistic": 0.2843975576119885,
+     "ks_pvalue": 2.6882850485780617e-09,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6882350693589605,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8533772400614367,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.03919068431889061,
+     "pattern": "regular",
+     "mean_gap": 0.028346467145544587,
+     "variance_gap": 0.001110917445456842
+    },
+    "gaps": {
+     "n_gaps": 122,
+     "mean_gap": 0.028346467145544587,
+     "median_gap": 0.01895926332473763,
+     "std_gap": 0.03333042822192421,
+     "min_gap": 0.000373229598999103,
+     "max_gap": 0.19471681308746325,
+     "max_gap_between": [
+      -2.2497926969528197,
+      -2.0550758838653564
+     ],
+     "p90_gap": 0.07158353981177018
+    },
+    "resolution": {
+     "vsr": 0.028346467145544587,
+     "vsr_median": 0.01895926332473763,
+     "vsr_min": 0.000373229598999103,
+     "vsr_max": 0.19471681308746325,
+     "quality": "detailed",
+     "n_levels": 123
+    },
+    "representativity": {
+     "representativity": 0.9,
+     "representativity_pct": 90.0,
+     "quantiles_covered": 9,
+     "quantiles_total": 10,
+     "empty_quantiles": [
+      10
+     ]
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.7151363796113068,
+    "coverage_pct": 71.51363796113068,
+    "sampled_range": 3.4789379835128784,
+    "sampled_min": -2.2018353939056396,
+    "sampled_max": 1.2771025896072388,
+    "reference_range": 4.86471962928772,
+    "reference_min": -2.4190306663513184,
+    "reference_max": 2.4456889629364014,
+    "unsampled_low": 0.2171952724456787,
+    "unsampled_high": 1.1685863733291626
+   }
+  },
+  "san_vicente": {
+   "tide_point_lat_lon": [
+    43.3725,
+    -4.4
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 71% of the tidal range was imaged (0.17 m missing at the bottom, 1.24 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 117,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.7109254032193048,
+     "coverage_pct": 71.09254032193047,
+     "sampled_range": 3.458449713039398,
+     "sampled_min": -2.250446440696716,
+     "sampled_max": 1.208003272342682,
+     "reference_range": 4.864715337753296,
+     "reference_min": -2.4192068576812744,
+     "reference_max": 2.4455084800720215,
+     "unsampled_low": 0.16876041698455824,
+     "unsampled_high": 1.2375052077293396
+    },
+    "uniformity": {
+     "ks_statistic": 0.28391572993759473,
+     "ks_pvalue": 7.725190080048113e-09,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6898820211460075,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8537583088230839,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.03797168366196076,
+     "pattern": "regular",
+     "mean_gap": 0.029814221664132747,
+     "variance_gap": 0.001132096193658026
+    },
+    "gaps": {
+     "n_gaps": 116,
+     "mean_gap": 0.029814221664132747,
+     "median_gap": 0.019365501387913986,
+     "std_gap": 0.03364663718201309,
+     "min_gap": 0.00011494654814386829,
+     "max_gap": 0.19465220165252672,
+     "max_gap_between": [
+      -2.250446440696716,
+      -2.0557942390441895
+     ],
+     "p90_gap": 0.06665660658677408
+    },
+    "resolution": {
+     "vsr": 0.029814221664132747,
+     "vsr_median": 0.019365501387913986,
+     "vsr_min": 0.00011494654814386829,
+     "vsr_max": 0.19465220165252672,
+     "quality": "detailed",
+     "n_levels": 117
+    },
+    "representativity": {
+     "representativity": 0.9,
+     "representativity_pct": 90.0,
+     "quantiles_covered": 9,
+     "quantiles_total": 10,
+     "empty_quantiles": [
+      10
+     ]
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.7152113092984521,
+    "coverage_pct": 71.52113092984521,
+    "sampled_range": 3.4792994260787964,
+    "sampled_min": -2.2031428813934326,
+    "sampled_max": 1.2761565446853638,
+    "reference_range": 4.864715337753296,
+    "reference_min": -2.4192068576812744,
+    "reference_max": 2.4455084800720215,
+    "unsampled_low": 0.2160639762878418,
+    "unsampled_high": 1.1693519353866577
+   }
+  },
+  "santander": {
+   "tide_point_lat_lon": [
+    43.42,
+    -3.7800000000000007
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 70% of the tidal range was imaged (0.17 m missing at the bottom, 1.31 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 99,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.6963377710765616,
+     "coverage_pct": 69.63377710765616,
+     "sampled_range": 3.389163496017456,
+     "sampled_min": -2.25279391002655,
+     "sampled_max": 1.1363695859909058,
+     "reference_range": 4.867125749588013,
+     "reference_min": -2.422393798828125,
+     "reference_max": 2.4447319507598877,
+     "unsampled_low": 0.16959988880157484,
+     "unsampled_high": 1.308362364768982
+    },
+    "uniformity": {
+     "ks_statistic": 0.29006425806308533,
+     "ks_pvalue": 7.165751087693982e-08,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6680044112765717,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8486963065432875,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.039809310623306865,
+     "pattern": "regular",
+     "mean_gap": 0.03458330097976996,
+     "variance_gap": 0.001376737371082975
+    },
+    "gaps": {
+     "n_gaps": 98,
+     "mean_gap": 0.03458330097976996,
+     "median_gap": 0.02254883094032606,
+     "std_gap": 0.03710441174689305,
+     "min_gap": 0.000333330059051562,
+     "max_gap": 0.20152847841382027,
+     "max_gap_between": [
+      -0.16865302622318268,
+      0.03287545219063759
+     ],
+     "p90_gap": 0.07741320223768541
+    },
+    "resolution": {
+     "vsr": 0.03458330097976996,
+     "vsr_median": 0.02254883094032606,
+     "vsr_min": 0.000333330059051562,
+     "vsr_max": 0.20152847841382027,
+     "quality": "detailed",
+     "n_levels": 99
+    },
+    "representativity": {
+     "representativity": 0.9,
+     "representativity_pct": 90.0,
+     "quantiles_covered": 9,
+     "quantiles_total": 10,
+     "empty_quantiles": [
+      10
+     ]
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.6871010896579123,
+    "coverage_pct": 68.71010896579122,
+    "sampled_range": 3.3442074060440063,
+    "sampled_min": -2.2078378200531006,
+    "sampled_max": 1.1363695859909058,
+    "reference_range": 4.867125749588013,
+    "reference_min": -2.422393798828125,
+    "reference_max": 2.4447319507598877,
+    "unsampled_low": 0.21455597877502441,
+    "unsampled_high": 1.308362364768982
+   }
+  },
+  "mogro": {
+   "tide_point_lat_lon": [
+    43.42999999999999,
+    -3.948
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 70% of the tidal range was imaged (0.17 m missing at the bottom, 1.31 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 111,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.6961281669574582,
+     "coverage_pct": 69.61281669574582,
+     "sampled_range": 3.383037926673889,
+     "sampled_min": -2.250925423622131,
+     "sampled_max": 1.1321125030517578,
+     "reference_range": 4.8597917556762695,
+     "reference_min": -2.417571544647217,
+     "reference_max": 2.4422202110290527,
+     "unsampled_low": 0.16664612102508558,
+     "unsampled_high": 1.310107707977295
+    },
+    "uniformity": {
+     "ks_statistic": 0.2882271263255973,
+     "ks_pvalue": 1.1694008130531388e-08,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.6806896111203007,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.851631385416704,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.03699718509960112,
+     "pattern": "regular",
+     "mean_gap": 0.030754890242489896,
+     "variance_gap": 0.0011378443670193152
+    },
+    "gaps": {
+     "n_gaps": 110,
+     "mean_gap": 0.030754890242489896,
+     "median_gap": 0.020359890963236427,
+     "std_gap": 0.033731948758103425,
+     "min_gap": 9.092443784075588e-05,
+     "max_gap": 0.195777298927307,
+     "max_gap_between": [
+      -2.250925423622131,
+      -2.055148124694824
+     ],
+     "p90_gap": 0.07594191671371457
+    },
+    "resolution": {
+     "vsr": 0.030754890242489896,
+     "vsr_median": 0.020359890963236427,
+     "vsr_min": 9.092443784075588e-05,
+     "vsr_max": 0.195777298927307,
+     "quality": "detailed",
+     "n_levels": 111
+    },
+    "representativity": {
+     "representativity": 0.9,
+     "representativity_pct": 90.0,
+     "quantiles_covered": 9,
+     "quantiles_total": 10,
+     "empty_quantiles": [
+      10
+     ]
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.6864930676091833,
+    "coverage_pct": 68.64930676091832,
+    "sampled_range": 3.3362133502960205,
+    "sampled_min": -2.2041008472442627,
+    "sampled_max": 1.1321125030517578,
+    "reference_range": 4.8597917556762695,
+    "reference_min": -2.417571544647217,
+    "reference_max": 2.4422202110290527,
+    "unsampled_low": 0.2134706974029541,
+    "unsampled_high": 1.310107707977295
+   }
+  },
+  "santona_wide": {
+   "tide_point_lat_lon": [
+    43.4055,
+    -3.48
+   ],
+   "verdict": {
+    "suitable": false,
+    "checks": {
+     "range_coverage": false,
+     "entropy": true,
+     "dispersion": true,
+     "resolution": true,
+     "representativity": true
+    },
+    "reasons": [
+     "only 67% of the tidal range was imaged (0.17 m missing at the bottom, 1.45 m at the top)"
+    ]
+   },
+   "metrics": {
+    "n_sampled": 176,
+    "n_reference": 999360,
+    "range_coverage": {
+     "coverage": 0.6681837960730757,
+     "coverage_pct": 66.81837960730756,
+     "sampled_range": 3.260116817474365,
+     "sampled_min": -2.256410123825073,
+     "sampled_max": 1.003706693649292,
+     "reference_range": 4.879071950912476,
+     "reference_min": -2.4299957752227783,
+     "reference_max": 2.4490761756896973,
+     "unsampled_low": 0.1735856513977052,
+     "unsampled_high": 1.4453694820404053
+    },
+    "uniformity": {
+     "ks_statistic": 0.2962386077889454,
+     "ks_pvalue": 3.4713211233183725e-14,
+     "uniform": false,
+     "interpretation": "significantly non-uniform"
+    },
+    "entropy": {
+     "entropy": 3.657520703243347,
+     "entropy_max": 4.321928094887363,
+     "entropy_normalised": 0.8462706049112714,
+     "n_bins": 20,
+     "bins_occupied": 15,
+     "bins_empty": 5
+    },
+    "dispersion": {
+     "vmr": 0.026091704277712794,
+     "pattern": "regular",
+     "mean_gap": 0.01862923895699637,
+     "variance_gap": 0.000486068593784796
+    },
+    "gaps": {
+     "n_gaps": 175,
+     "mean_gap": 0.01862923895699637,
+     "median_gap": 0.010587431621551513,
+     "std_gap": 0.022046963368790633,
+     "min_gap": 0.00016931681633014506,
+     "max_gap": 0.11992284739116812,
+     "max_gap_between": [
+      -0.14037639917532588,
+      -0.020453551784157753
+     ],
+     "p90_gap": 0.04532249731063844
+    },
+    "resolution": {
+     "vsr": 0.01862923895699637,
+     "vsr_median": 0.010587431621551513,
+     "vsr_min": 0.00016931681633014506,
+     "vsr_max": 0.11992284739116812,
+     "quality": "detailed",
+     "n_levels": 176
+    },
+    "representativity": {
+     "representativity": 0.9,
+     "representativity_pct": 90.0,
+     "quantiles_covered": 9,
+     "quantiles_total": 10,
+     "empty_quantiles": [
+      10
+     ]
+    }
+   },
+   "eot20_alone_range": {
+    "coverage": 0.6654666262646224,
+    "coverage_pct": 66.54666262646224,
+    "sampled_range": 3.246859550476074,
+    "sampled_min": -2.2150702476501465,
+    "sampled_max": 1.0317893028259277,
+    "reference_range": 4.879071950912476,
+    "reference_min": -2.4299957752227783,
+    "reference_max": 2.4490761756896973,
+    "unsampled_low": 0.21492552757263184,
+    "unsampled_high": 1.4172868728637695
+   }
+  }
+ },
+ "provenance": {
+  "notebook": "notebooks/validation/est10_tide_coverage.ipynb",
+  "started_utc": "2026-11-24T09:53:51Z",
+  "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+  "tracked_changes": true,
+  "pyintertidal": "0.1.0",
+  "inputs": {
+   "results/est10/products_ortigueira_10m/v3_production.json": "ec945fe3121acab4ae5090c2764cb86435df15738b82cb445d4901e978687be2",
+   "results/est10/products_ortigueira_10m/marea_eot20_g1/result.json": "facc650283e421ea29f99e8d53099693afea356b2332634b8eaa7c3e25d2c13a",
+   "results/est10/products_ortigueira_10m/overpass_times.json": "7ef20e5b0aec96af34b0fb733699107c87721721aa57425119c566804368514d",
+   "data_v4/gauges/ioc_fer2_2015-01-01_2019-12-31.json": "8f4ad6f1e9c67abe421715e379c7dda51fac36002f67207865cb19dbcb44a771",
+   "data_v4/gauges/ioc_fer2_2017-01-01_2023-12-31.json": "02b862f62b4473e852a00eebcacedca9fe95c3e916a48eb32ddbedd0a7217cb8",
+   "data_v4/gauges/ioc_fer2_2023-01-01_2025-12-31.json": "8c80b7aa1e82d42c6f3332ab63ab2d67f9390132ce1286a0e01b2eacb2200ceb",
+   "data_v4/gauges/ioc_fer2_2025-09-27_2025-12-31.json": "fd79ac337d83dde03cad7de5fb1fd41139f9bc3f9f0bb4826c5858bdc2dd363d",
+   "results/est10/products_ferrol_10m/v3_production.json": "842fe9dabe9bf1134c38d5076278823d8ac8d75d942ec72422c8a94d6d136793",
+   "results/est10/products_ferrol_10m/marea_eot20_g1/result.json": "31a8971e7458e68e4b30ca821a9ad4de2c5a561d989cfc4dad3fcb1d46d8c41d",
+   "results/est10/products_ferrol_10m/overpass_times.json": "581dc11771e636acb7b64444ff79458ce86812f3546634499fe55f7b418d6542",
+   "results/est10/products_betanzos_10m/v3_production.json": "c39f29963fed6ff1d32ca09c8bd3297853aae4910525d5a4ea2bed8928587363",
+   "results/est10/products_betanzos_10m/marea_eot20_g0/result.json": "7101a51e83128d2b2dc2d0456c9332a54f923684812da56a47f03fbcf0f1b3a7",
+   "results/est10/products_betanzos_10m/overpass_times.json": "581dc11771e636acb7b64444ff79458ce86812f3546634499fe55f7b418d6542",
+   "results/est10/products_corme_10m/v3_production.json": "52c56964f3f0454ae66224975ee7d3edb27be5a0e06b0b29af9491ab8c8b9fd6",
+   "results/est10/products_corme_10m/marea_eot20_g0/result.json": "072b7f267721e8eb75cb30d87631a4b45f31c3e638d904c3e6f1e24ff41cad2b",
+   "results/est10/products_corme_10m/overpass_times.json": "4075cf130f6054b852326f7bc65aeccc6356aacc81394e2a1c0b43ceb9eb32f6",
+   "results/est10/products_noia_10m/v3_production.json": "db7e4a547d54db684c06034744099c29e5ad4e304d5e1c23a258f83d9bfcf2dd",
+   "results/est10/products_noia_10m/marea_eot20_g0/result.json": "e56d23243b9f68b8f7cdd88a71368b4fdd40c5be7dc8469a19476e45db68d24d",
+   "results/est10/products_noia_10m/overpass_times.json": "4075cf130f6054b852326f7bc65aeccc6356aacc81394e2a1c0b43ceb9eb32f6",
+   "results/est10/products_tina_menor_10m/v3_production.json": "2a7fa1341f92af4699236243301651c6ffd0f886532f16b21bdf78ba78a9d01a",
+   "results/est10/products_tina_menor_10m/marea_eot20_g1/result.json": "78945f3971b5aa47fa5d743a337c7daff624f849a9809efddc3a672772086b85",
+   "results/est10/products_tina_menor_10m/overpass_times.json": "1839c3ebcaef0da16a9d960e981a326fa846b4ebadc505f9b73b2da3053f2b95",
+   "data_v4/gauges/ioc_san2_2023-01-01_2025-12-31.json": "3ee87293dddd7d1849d146deb5e365b674c5a16f9f2a96fff4154bd4f1fbb381",
+   "results/est10/products_san_vicente_10m/v3_production.json": "bb1367413a33a3dbaa3b5e00675b2d12985f99cf0bb9139aeb6c1adde0ded754",
+   "results/est10/products_san_vicente_10m/marea_eot20_g1/result.json": "2d58f7e35aeb1a8469d7efa16be1a24e1081ac9f9890f6daecefb49bf151d12a",
+   "results/est10/products_san_vicente_10m/overpass_times.json": "1839c3ebcaef0da16a9d960e981a326fa846b4ebadc505f9b73b2da3053f2b95",
+   "results/est10/products_santander_10m/v3_production.json": "08caf522a5f0765e16804753f858af62345002d1b1d75b0e40d229bd35055969",
+   "results/est10/products_santander_10m/marea_eot20_g1/result.json": "1f60189c9700efa07738fccc9a50879ae088351b86278faafd50a8fbafbbd4e4",
+   "results/est10/products_santander_10m/overpass_times.json": "a4f75275bc77cdf59aabb8d267a3554b0df3f543a9c05fdb53af0819440f07f4",
+   "results/est10/products_mogro_10m/v3_production.json": "9320f292e68b0951f063d624d866099a274f197d5c41cbe2d885bb1b1e4a8851",
+   "results/est10/products_mogro_10m/marea_eot20_g1/result.json": "91405864bf771589a8c4ba1d8ccb0dd9e449a7ac65ab51d8da7447a031b6a222",
+   "results/est10/products_mogro_10m/overpass_times.json": "a4f75275bc77cdf59aabb8d267a3554b0df3f543a9c05fdb53af0819440f07f4",
+   "results/est10/products_santona_wide_10m/v3_production.json": "ee7424c1b09df95f0b86843577fd14a7298017fd56bf86f21a3335741390c070",
+   "results/est10/products_santona_wide_10m/marea_eot20_g1/result.json": "8f8ff2e871cde040f85ca792575426bb873acfdfdbd5544970e9b853c99cf26d",
+   "results/est10/products_santona_wide_10m/overpass_times.json": "d7c7e7512a926da0c80c3d15480cac5e42cfeb77a1476db9cabe4d2a408d88ea"
+  },
+  "finished_utc": "2026-11-24T10:10:47Z"
+ }
+}

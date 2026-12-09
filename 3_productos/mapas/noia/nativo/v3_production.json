@@ -1,0 +1,112 @@
+{
+ "key": "noia",
+ "pipeline": "est10 production: the production of validation v3, maps only (no truth)",
+ "config": {
+  "key": "noia",
+  "site": "noia",
+  "years": [
+   2021,
+   2026
+  ],
+  "period": [
+   "2021-01-01",
+   "2026-12-31"
+  ],
+  "cube": "results/est10/ndwi_cube_noia_2021-2026_10m.nc",
+  "box": {
+   "west": -8.99,
+   "south": 42.735,
+   "east": -8.85,
+   "north": 42.85
+  },
+  "out": "results/est10/products_noia_10m",
+  "overpass": "results/est10/products_noia_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "vil2",
+  "nearest_gauge": "vil2",
+  "mouth_side": "west",
+  "min_scenes": 40,
+  "maps_only": true,
+  "truth": null,
+  "boxes_file": "logs/v2/claude/est10/est10_boxes.py"
+ },
+ "design": "est10 (2026-11-23): the v3 production pipeline on the ten est10 cubes",
+ "template": "notebooks/validation/v3_production_site.ipynb (sections 0-9); est10 changes: the configuration from est10_boxes.py, the boundary from the cached gauge record only, no network",
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "git_commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "git_dirty": true,
+ "cube": {
+  "path": "results/est10/ndwi_cube_noia_2021-2026_10m.nc",
+  "bytes": 1923647938,
+  "scenes": 482,
+  "shape": [
+   1279,
+   1147
+  ],
+  "first": "2021-01-02",
+  "last": "2026-11-22"
+ },
+ "usable_dates": 143,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "EOT20",
+ "boundary_members": [],
+ "boundary_tag": "eot20_g0",
+ "gauge_record": {
+  "code": "vil2",
+  "cached_files": [],
+  "first": null,
+  "last": null,
+  "reads_at_record_scenes": 0.0
+ },
+ "marea": {
+  "record_scenes": 143,
+  "pixels": 66198,
+  "pixels_with_z": 51521,
+  "band_centres_km": [
+   2.1216652224137054,
+   4.308284271247462,
+   8.05742207411233,
+   10.33708765546355,
+   13.358103166302708
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   1.6251375990704473,
+   9.481003649758051,
+   9.481003649758051
+  ],
+  "tau_used_min": [
+   0.0,
+   0.0,
+   1.6251375990704473,
+   9.481003649758051,
+   9.481003649758051
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   4.07859184653902,
+   4.07859184653902
+  ],
+  "tau_hi_min": [
+   0.0,
+   0.0,
+   5.015486097243231,
+   13.589865826354439,
+   192.77807601709753
+  ]
+ },
+ "extraction": {
+  "path": "results/est10/products_noia_10m/marea_extract.npz",
+  "keep_px": 66198,
+  "dates": 482
+ },
+ "products": "results/est10/products_noia_10m/comparison_eot20_g0/products.npz",
+ "marea_dir": "results/est10/products_noia_10m/marea_eot20_g0",
+ "pyintertidal": "0.1.0"
+}

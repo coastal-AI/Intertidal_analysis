@@ -1,0 +1,99 @@
+{
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "site": "mogro",
+ "started_utc": "2026-11-23T22:56:56Z",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "tracked_changes": true,
+ "code_diff_vs_commit": "",
+ "python": "3.13.3",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "scipy": "1.17.1",
+  "skimage": "0.26.0",
+  "xarray": "2025.1.1",
+  "pyintertidal": "0.1.0"
+ },
+ "mask_rule": {
+  "k": 3,
+  "passes": 1,
+  "edge": "reflect",
+  "ria": {
+   "family": "opening",
+   "param": 10,
+   "base": "M",
+   "gap": 3,
+   "mouth": true
+  }
+ },
+ "inputs": {
+  "logs/v2/claude/est10/est10_boxes.py": "5ab478aaa045dccc425fc0c9164089c11d65c46a4e8fac1e371a79b0634d6e35",
+  "est10_mask.py": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "results/est10/products_mogro_10m/overpass_times.json": "a4f75275bc77cdf59aabb8d267a3554b0df3f543a9c05fdb53af0819440f07f4",
+  "pyintertidal/marea.py": "d26974d6af68b82a25e188384d9a67baa59b16761de4e20fbebca0859dbd80ff",
+  "pyintertidal/boundary.py": "a752d090d6431f0c147506f7d0c409f741f70421c14eb560774ded1fdfdde532",
+  "pyintertidal/geometry.py": "da56e6b5954f74a94498056be66a6279524dbb1fcc9670da2257f90299b26964",
+  "pyintertidal/gauges.py": "2782969c355e223ee91e6498c29397fac690656676daf5146e053a6f5556d370",
+  "experiments/v3/datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3",
+  "results/scene_rule_choice/decision.json": "44c4551ccdab1c65cd43ed6d3e5c00876ea709a2d3403cbdd1b45502769d8713",
+  "data_v4/gauges/ioc_san2_2023-01-01_2025-12-31.json": "3ee87293dddd7d1849d146deb5e365b674c5a16f9f2a96fff4154bd4f1fbb381"
+ },
+ "finished_utc": "2026-11-23T23:14:55Z",
+ "minutes": 18.0,
+ "outputs": {
+  "results/est10/products_mogro_10m/comparison_eot20_g1/marea_effect_by_band.csv": {
+   "bytes": 220,
+   "sha256": "fea81864f5a6f06f445fbf3e42bcdf6090b5586066583c08b09927380dd3549a"
+  },
+  "results/est10/products_mogro_10m/comparison_eot20_g1/products.npz": {
+   "bytes": 129604,
+   "sha256": "a7b51a5d23741b72b40665e3c09f237829f24bfeee0366fffbfc29115085114a"
+  },
+  "results/est10/products_mogro_10m/datum_nmma.json": {
+   "bytes": 5121,
+   "sha256": "bb7dc85627ac2fda5f587d7c61423012c6708a6a8ec0717801b55f67afd61740"
+  },
+  "results/est10/products_mogro_10m/datum_nmma_scenes.csv": {
+   "bytes": 6143,
+   "sha256": "31aa67c14eeecad0ec99d469ad871f5c8ca0f7121d118ee6dcb53d472665f301"
+  },
+  "results/est10/products_mogro_10m/est10_checks.json": {
+   "bytes": 4461,
+   "sha256": "8ef6ff43e40b63b5506947520a0c9a0593a5dbf9ec8d8a44b0e70690db168f1c"
+  },
+  "results/est10/products_mogro_10m/est10_edges.csv": {
+   "bytes": 210,
+   "sha256": "a1b59f05fcadd6ae73e79f082b38598e254bf093b8d5d6ded1fc2c3271ad58fb"
+  },
+  "results/est10/products_mogro_10m/est10_mask_flags.npz": {
+   "bytes": 36791,
+   "sha256": "3167b572bc74206a432d1d6893bead3b439e0f65547a0ebd416564dce2853e58"
+  },
+  "results/est10/products_mogro_10m/marea_eot20_g1/figure.png": {
+   "bytes": 101768,
+   "sha256": "3fe6401ef493d52702176c2a0f688c7c0a7d212ee00762d6bcea0e09c746110c"
+  },
+  "results/est10/products_mogro_10m/marea_eot20_g1/marea.npz": {
+   "bytes": 106820,
+   "sha256": "5edace9041cb67218d96d0b58f59d28d9d506c14893608e65e8d31cb36d5af44"
+  },
+  "results/est10/products_mogro_10m/marea_eot20_g1/result.json": {
+   "bytes": 2675,
+   "sha256": "91405864bf771589a8c4ba1d8ccb0dd9e449a7ac65ab51d8da7447a031b6a222"
+  },
+  "results/est10/products_mogro_10m/marea_extract.npz": {
+   "bytes": 34517007,
+   "sha256": "1b716cb9be538441a65ac1ae3201c45a07c722ad489358814c840d07f58c160d"
+  },
+  "results/est10/products_mogro_10m/quicklook_mogro.png": {
+   "bytes": 165980,
+   "sha256": "327b3407f0d859cf0cb75cd59c689555553b6a7788f73516f27eb2b237b5f22b"
+  },
+  "results/est10/products_mogro_10m/v3_production.json": {
+   "bytes": 2457,
+   "sha256": "9320f292e68b0951f063d624d866099a274f197d5c41cbe2d885bb1b1e4a8851"
+  }
+ },
+ "cube_sha256": "5e8e77952c825cf5f30e6783e34e66079ff48bae42002e4be0343059a87b6f39"
+}

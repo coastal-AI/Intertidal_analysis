@@ -1,0 +1,99 @@
+{
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "site": "santander",
+ "started_utc": "2026-11-23T22:07:45Z",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "tracked_changes": true,
+ "code_diff_vs_commit": "",
+ "python": "3.13.3",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "scipy": "1.17.1",
+  "skimage": "0.26.0",
+  "xarray": "2025.1.1",
+  "pyintertidal": "0.1.0"
+ },
+ "mask_rule": {
+  "k": 3,
+  "passes": 1,
+  "edge": "reflect",
+  "ria": {
+   "family": "opening",
+   "param": 10,
+   "base": "M",
+   "gap": 3,
+   "mouth": true
+  }
+ },
+ "inputs": {
+  "logs/v2/claude/est10/est10_boxes.py": "5ab478aaa045dccc425fc0c9164089c11d65c46a4e8fac1e371a79b0634d6e35",
+  "est10_mask.py": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "results/est10/products_santander_10m/overpass_times.json": "a4f75275bc77cdf59aabb8d267a3554b0df3f543a9c05fdb53af0819440f07f4",
+  "pyintertidal/marea.py": "d26974d6af68b82a25e188384d9a67baa59b16761de4e20fbebca0859dbd80ff",
+  "pyintertidal/boundary.py": "a752d090d6431f0c147506f7d0c409f741f70421c14eb560774ded1fdfdde532",
+  "pyintertidal/geometry.py": "da56e6b5954f74a94498056be66a6279524dbb1fcc9670da2257f90299b26964",
+  "pyintertidal/gauges.py": "2782969c355e223ee91e6498c29397fac690656676daf5146e053a6f5556d370",
+  "experiments/v3/datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3",
+  "results/scene_rule_choice/decision.json": "44c4551ccdab1c65cd43ed6d3e5c00876ea709a2d3403cbdd1b45502769d8713",
+  "data_v4/gauges/ioc_san2_2023-01-01_2025-12-31.json": "3ee87293dddd7d1849d146deb5e365b674c5a16f9f2a96fff4154bd4f1fbb381"
+ },
+ "finished_utc": "2026-11-23T22:42:25Z",
+ "minutes": 34.7,
+ "outputs": {
+  "results/est10/products_santander_10m/comparison_eot20_g1/marea_effect_by_band.csv": {
+   "bytes": 241,
+   "sha256": "471b52f66d4db5ebb6a15c296506744415abae741b315096c588556462892f7f"
+  },
+  "results/est10/products_santander_10m/comparison_eot20_g1/products.npz": {
+   "bytes": 691214,
+   "sha256": "b2392cc1b085945c815919170de25de25cbcb24f90e622ce6349424b826462ca"
+  },
+  "results/est10/products_santander_10m/datum_nmma.json": {
+   "bytes": 4896,
+   "sha256": "f9cd1cedf83385b3c210cb28eff10e493abf957a939d49fa55775ea70a989ab7"
+  },
+  "results/est10/products_santander_10m/datum_nmma_scenes.csv": {
+   "bytes": 5464,
+   "sha256": "b5e7e4ecc7d80558e043fe84a741479e27866e206614dcd4414d215c305a8572"
+  },
+  "results/est10/products_santander_10m/est10_checks.json": {
+   "bytes": 7670,
+   "sha256": "362b5f97cd75c97583b07ad2265d60bb595c59589d4f48d9d928ee80f1c73965"
+  },
+  "results/est10/products_santander_10m/est10_edges.csv": {
+   "bytes": 409,
+   "sha256": "e25e22c7547147c7990c086d53abe51549457fa8953d36a86c779620c77d4635"
+  },
+  "results/est10/products_santander_10m/est10_mask_flags.npz": {
+   "bytes": 199630,
+   "sha256": "fdf63d2cd55eab3fd837499b28eefa1335213173935c2a8cc774b4af405e90fa"
+  },
+  "results/est10/products_santander_10m/marea_eot20_g1/figure.png": {
+   "bytes": 108573,
+   "sha256": "996ed958c264fc43dcf3b0e7f9a6c51fce82989205c5f52edde365b3a16eff40"
+  },
+  "results/est10/products_santander_10m/marea_eot20_g1/marea.npz": {
+   "bytes": 554769,
+   "sha256": "6a08298ed9f7cc7cdd9c7243996523aff0b39e64baee5003fb84bdae7f701e45"
+  },
+  "results/est10/products_santander_10m/marea_eot20_g1/result.json": {
+   "bytes": 2591,
+   "sha256": "1f60189c9700efa07738fccc9a50879ae088351b86278faafd50a8fbafbbd4e4"
+  },
+  "results/est10/products_santander_10m/marea_extract.npz": {
+   "bytes": 190087284,
+   "sha256": "6b4a31ff3e9a200aee113acff55ce5f11f5624046aed61722b2dede66463cd0c"
+  },
+  "results/est10/products_santander_10m/quicklook_santander.png": {
+   "bytes": 236561,
+   "sha256": "7919e30656fd8dd75f9306f76ec8b48f45030bd3db3ef110b5ac92d5f6db8c02"
+  },
+  "results/est10/products_santander_10m/v3_production.json": {
+   "bytes": 2615,
+   "sha256": "08caf522a5f0765e16804753f858af62345002d1b1d75b0e40d229bd35055969"
+  }
+ },
+ "cube_sha256": "03e1db7c4be8b73eb22cb79cd8f3aa698c49ff837959b685cf5d9a4ac7809ca5"
+}

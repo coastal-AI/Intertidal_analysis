@@ -1,0 +1,81 @@
+site,group,cls,px,share,median_wet,median_looks
+ortigueira,holes,under 8 looks,5,0.00020972274652908854,0.25,4.0
+ortigueira,holes,mostly water (>= 0.8 wet),15307,0.6420452162241517,0.9765625,128.0
+ortigueira,holes,mostly dry (<= 0.2 wet),3850,0.16148651482739818,0.12,126.0
+ortigueira,holes,"mixed, fit rejected",4679,0.19625854620192107,0.33076923076923076,127.0
+ortigueira,with z,under 8 looks,0,0.0,,
+ortigueira,with z,mostly water (>= 0.8 wet),11715,0.12666918959831325,0.9076923076923077,128.0
+ortigueira,with z,mostly dry (<= 0.2 wet),6931,0.07494188246742715,0.16129032258064516,127.0
+ortigueira,with z,"mixed, fit rejected",73839,0.7983889279342596,0.3877551020408163,128.0
+ferrol,holes,under 8 looks,0,0.0,,
+ferrol,holes,mostly water (>= 0.8 wet),30502,0.7453328120418337,0.9585798816568047,169.0
+ferrol,holes,mostly dry (<= 0.2 wet),3302,0.0806861499364676,0.1242603550295858,168.0
+ferrol,holes,"mixed, fit rejected",7120,0.17398103802169876,0.4470588235294118,168.0
+ferrol,with z,under 8 looks,0,0.0,,
+ferrol,with z,mostly water (>= 0.8 wet),17072,0.3777994157740993,0.9289940828402367,169.0
+ferrol,with z,mostly dry (<= 0.2 wet),1639,0.036270691333982474,0.15337423312883436,166.0
+ferrol,with z,"mixed, fit rejected",26477,0.5859298928919182,0.5411764705882353,167.0
+betanzos,holes,under 8 looks,0,0.0,,
+betanzos,holes,mostly water (>= 0.8 wet),4086,0.5070737155621743,0.9095744680851063,187.0
+betanzos,holes,mostly dry (<= 0.2 wet),674,0.08364358401588483,0.1366120218579235,186.0
+betanzos,holes,"mixed, fit rejected",3298,0.4092827004219409,0.5668449197860963,187.0
+betanzos,with z,under 8 looks,0,0.0,,
+betanzos,with z,mostly water (>= 0.8 wet),11892,0.2874407812046795,0.898936170212766,186.0
+betanzos,with z,mostly dry (<= 0.2 wet),2290,0.05535144542202456,0.15135135135135136,185.0
+betanzos,with z,"mixed, fit rejected",27190,0.657207773373296,0.5652173913043478,186.0
+corme,holes,under 8 looks,0,0.0,,
+corme,holes,mostly water (>= 0.8 wet),7100,0.8102248088554148,0.9230769230769231,129.0
+corme,holes,mostly dry (<= 0.2 wet),295,0.03366427022709118,0.13445378151260504,119.0
+corme,holes,"mixed, fit rejected",1368,0.156110920917494,0.6115702479338843,122.0
+corme,with z,under 8 looks,0,0.0,,
+corme,with z,mostly water (>= 0.8 wet),17813,0.3796381151296861,0.9140625,126.0
+corme,with z,mostly dry (<= 0.2 wet),3143,0.06698493211994629,0.15126050420168066,120.0
+corme,with z,"mixed, fit rejected",25965,0.5533769527503677,0.5289256198347108,122.0
+noia,holes,under 8 looks,0,0.0,,
+noia,holes,mostly water (>= 0.8 wet),6593,0.4956397534205383,0.9496402877697842,142.0
+noia,holes,mostly dry (<= 0.2 wet),605,0.045481882423695684,0.14285714285714285,140.0
+noia,holes,"mixed, fit rejected",6104,0.45887836415576605,0.5422535211267606,142.0
+noia,with z,under 8 looks,0,0.0,,
+noia,with z,mostly water (>= 0.8 wet),14715,0.29859377853533814,0.9295774647887324,142.0
+noia,with z,mostly dry (<= 0.2 wet),2033,0.041253221322619264,0.1510791366906475,141.0
+noia,with z,"mixed, fit rejected",32533,0.6601530001420426,0.5211267605633803,141.0
+tina_menor,holes,under 8 looks,0,0.0,,
+tina_menor,holes,mostly water (>= 0.8 wet),3544,0.7877306068015114,0.9105691056910569,123.0
+tina_menor,holes,mostly dry (<= 0.2 wet),179,0.03978661924872194,0.16101694915254236,118.0
+tina_menor,holes,"mixed, fit rejected",776,0.1724827739497666,0.5,121.0
+tina_menor,with z,under 8 looks,0,0.0,,
+tina_menor,with z,mostly water (>= 0.8 wet),3260,0.30555815915268536,0.9024390243902439,122.0
+tina_menor,with z,mostly dry (<= 0.2 wet),384,0.0359921267222795,0.1652892561983471,120.0
+tina_menor,with z,"mixed, fit rejected",7025,0.6584497141250352,0.44166666666666665,122.0
+san_vicente,holes,under 8 looks,0,0.0,,
+san_vicente,holes,mostly water (>= 0.8 wet),3526,0.7175417175417176,0.8956521739130435,115.0
+san_vicente,holes,mostly dry (<= 0.2 wet),274,0.05575905575905576,0.15136455525606468,114.5
+san_vicente,holes,"mixed, fit rejected",1114,0.2266992266992267,0.4008547008547009,116.0
+san_vicente,with z,under 8 looks,0,0.0,,
+san_vicente,with z,mostly water (>= 0.8 wet),3912,0.12132113505969917,0.8867924528301887,115.0
+san_vicente,with z,mostly dry (<= 0.2 wet),5771,0.17897348426112575,0.1623931623931624,116.0
+san_vicente,with z,"mixed, fit rejected",22562,0.6997053806791751,0.36323411102172165,115.0
+santander,holes,under 8 looks,0,0.0,,
+santander,holes,mostly water (>= 0.8 wet),4176,0.3874199833008628,0.9270833333333334,97.0
+santander,holes,mostly dry (<= 0.2 wet),1591,0.14760181835049632,0.14285714285714285,98.0
+santander,holes,"mixed, fit rejected",5012,0.4649781983486409,0.46464646464646464,98.0
+santander,with z,under 8 looks,0,0.0,,
+santander,with z,mostly water (>= 0.8 wet),12253,0.1350550007715539,0.8673469387755102,98.0
+santander,with z,mostly dry (<= 0.2 wet),5206,0.05738156647488041,0.16326530612244897,97.0
+santander,with z,"mixed, fit rejected",73267,0.8075634327535657,0.48936170212765956,97.0
+mogro,holes,under 8 looks,0,0.0,,
+mogro,holes,mostly water (>= 0.8 wet),2195,0.49660633484162897,0.9166666666666666,108.0
+mogro,holes,mostly dry (<= 0.2 wet),359,0.08122171945701358,0.14414414414414414,108.0
+mogro,holes,"mixed, fit rejected",1866,0.42217194570135747,0.6116504854368932,105.0
+mogro,with z,under 8 looks,0,0.0,,
+mogro,with z,mostly water (>= 0.8 wet),2651,0.17313218390804597,0.87,110.0
+mogro,with z,mostly dry (<= 0.2 wet),1158,0.07562695924764891,0.17117117117117117,110.0
+mogro,with z,"mixed, fit rejected",11503,0.7512408568443051,0.4594594594594595,111.0
+santona_wide,holes,under 8 looks,0,0.0,,
+santona_wide,holes,mostly water (>= 0.8 wet),2605,0.30304792926942764,0.9207317073170732,166.0
+santona_wide,holes,mostly dry (<= 0.2 wet),1576,0.18334108887854816,0.14373128742514968,166.0
+santona_wide,holes,"mixed, fit rejected",4415,0.5136109818520243,0.4418604651162791,166.0
+santona_wide,with z,under 8 looks,0,0.0,,
+santona_wide,with z,mostly water (>= 0.8 wet),8609,0.07378236388100891,0.8703703703703703,170.0
+santona_wide,with z,mostly dry (<= 0.2 wet),8654,0.0741680307847893,0.1588235294117647,167.0
+santona_wide,with z,"mixed, fit rejected",99418,0.8520496053342018,0.4311377245508982,172.0

@@ -1,0 +1,421 @@
+hypothesis,truth,n,method,quantity,value
+1,villaviciosa_2020,120,MAREA,parte propia del sesgo de MAREA (m),0.0
+1,villaviciosa_2020,120,MAREA,puesto de la parte propia de MAREA entre los cuatro (1 = la mayor),2.0
+1,villaviciosa_2020,120,MAREA,mediana de MAREA − cruce de NDWI = 0 (m),0.14879555330508765
+1,villaviciosa_2020,120,MAREA,parte de píxeles con el punto medio por encima del cruce,0.9406590829130995
+1,villaviciosa_2020,120,MAREA,píxeles comunes con cruce,17054.0
+1,villaviciosa_2020,120,MAREA,tramos de cota donde MAREA tiene la mayor media de p − t,0.0
+1,villaviciosa_2020,120,,tramos de cota,5.0
+2,villaviciosa_2020,120,MAREA,parte de los comunes con meseta sin sentido físico,0.07153711279953244
+2,villaviciosa_2020,120,MAREA,RMSE de MAREA en las mesetas (m),0.719969162910759
+2,villaviciosa_2020,120,MAREA,RMSE de MAREA en el resto (m),0.46543543626479583
+2,villaviciosa_2020,120,E7,RMSE del rival en las mesetas de MAREA (m),0.7814013782558529
+2,villaviciosa_2020,120,E7,RMSE del rival en el resto (m),0.6900997153980647
+2,villaviciosa_2020,120,DEA,RMSE del rival en las mesetas de MAREA (m),0.5301112228863981
+2,villaviciosa_2020,120,DEA,RMSE del rival en el resto (m),0.43970283429837165
+2,villaviciosa_2020,120,NIDEM,RMSE del rival en las mesetas de MAREA (m),0.41574965708817946
+2,villaviciosa_2020,120,NIDEM,RMSE del rival en el resto (m),0.3399592415133138
+2,villaviciosa_2020,120,NIDEM,parte del exceso de MSE de MAREA sobre el mejor rival que cae en las mesetas,0.2084998113609214
+3,villaviciosa_2020,120,E7,correlación por píxel con el error de SE,0.7271829139117197
+3,villaviciosa_2020,120,E7,RMSE − RMSE de SE (m),0.34316916805688735
+3,villaviciosa_2020,120,DEA,correlación por píxel con el error de SE,0.9141639886574309
+3,villaviciosa_2020,120,DEA,RMSE − RMSE de SE (m),0.09291908139552968
+3,villaviciosa_2020,120,NIDEM,correlación por píxel con el error de SE,0.8794095523697089
+3,villaviciosa_2020,120,NIDEM,RMSE − RMSE de SE (m),-0.007926329860120596
+3,villaviciosa_2020,120,MAREA,correlación por píxel con el error de SE,0.6389231382910268
+3,villaviciosa_2020,120,MAREA,RMSE − RMSE de SE (m),0.1342131617473004
+5,villaviciosa_2020,5,E7,destreza en comunes,-2.53048590807273
+5,villaviciosa_2020,5,E7,RMSE en comunes (m),1.0405176106703287
+5,villaviciosa_2020,5,DEA,destreza en comunes,-0.0804037303874996
+5,villaviciosa_2020,5,DEA,RMSE en comunes (m),0.5756058927304856
+5,villaviciosa_2020,5,NIDEM,destreza en comunes,0.2441718443229801
+5,villaviciosa_2020,5,NIDEM,RMSE en comunes (m),0.4814417253844644
+5,villaviciosa_2020,5,MAREA,destreza en comunes,-1.7719272589780557
+5,villaviciosa_2020,5,MAREA,RMSE en comunes (m),0.9219834142065285
+5,villaviciosa_2020,5,MAREA_nodelay,destreza en comunes,-1.7719272589780557
+5,villaviciosa_2020,5,MAREA_nodelay,RMSE en comunes (m),0.9219834142065285
+5,villaviciosa_2020,5,,SD de la verdad en comunes (m),0.55377353115858
+5,villaviciosa_2020,120,E7,destreza en comunes,-0.30742117627503807
+5,villaviciosa_2020,120,E7,RMSE en comunes (m),0.6970284526710515
+5,villaviciosa_2020,120,DEA,destreza en comunes,0.46284605063470263
+5,villaviciosa_2020,120,DEA,RMSE en comunes (m),0.44677836600969384
+5,villaviciosa_2020,120,NIDEM,destreza en comunes,0.6779684851441168
+5,villaviciosa_2020,120,NIDEM,RMSE en comunes (m),0.34593295475404356
+5,villaviciosa_2020,120,MAREA,destreza en comunes,0.35896302012015957
+5,villaviciosa_2020,120,MAREA,RMSE en comunes (m),0.4880724463614646
+5,villaviciosa_2020,120,MAREA_nodelay,destreza en comunes,0.3445538912724697
+5,villaviciosa_2020,120,MAREA_nodelay,RMSE en comunes (m),0.49352737098308175
+5,villaviciosa_2020,120,,SD de la verdad en comunes (m),0.6095968986823163
+6,villaviciosa_2020,0,,ventanas donde el retardo baja el RMSE,6.0
+6,villaviciosa_2020,0,,ventanas donde el retardo sube el RMSE,1.0
+6,villaviciosa_2020,0,,ventanas sin cambio,1.0
+6,villaviciosa_2020,120,,RMSE de MAREA − sin retardo en la ventana mayor (m),-0.005454924621617174
+6,villaviciosa_2020,0,,"el mayor efecto del retardo (m, negativo = mejora)",-0.02388179300825799
+6,villaviciosa_2020,60,,ventana del mayor efecto,60.0
+1,eo_2020,100,MAREA,parte propia del sesgo de MAREA (m),-0.07521786139376047
+1,eo_2020,100,MAREA,puesto de la parte propia de MAREA entre los cuatro (1 = la mayor),3.0
+1,eo_2020,100,MAREA,mediana de MAREA − cruce de NDWI = 0 (m),0.06418070372186047
+1,eo_2020,100,MAREA,parte de píxeles con el punto medio por encima del cruce,0.6936284073805675
+1,eo_2020,100,MAREA,píxeles comunes con cruce,17939.0
+1,eo_2020,100,MAREA,tramos de cota donde MAREA tiene la mayor media de p − t,0.0
+1,eo_2020,100,,tramos de cota,5.0
+2,eo_2020,100,MAREA,parte de los comunes con meseta sin sentido físico,0.1639589686720266
+2,eo_2020,100,MAREA,RMSE de MAREA en las mesetas (m),0.8201301515365816
+2,eo_2020,100,MAREA,RMSE de MAREA en el resto (m),0.5313013778457354
+2,eo_2020,100,E7,RMSE del rival en las mesetas de MAREA (m),0.8159885527979923
+2,eo_2020,100,E7,RMSE del rival en el resto (m),0.8745408196467536
+2,eo_2020,100,DEA,RMSE del rival en las mesetas de MAREA (m),0.5914434048027543
+2,eo_2020,100,DEA,RMSE del rival en el resto (m),0.587332358421332
+2,eo_2020,100,NIDEM,RMSE del rival en las mesetas de MAREA (m),0.5193537088388175
+2,eo_2020,100,NIDEM,RMSE del rival en el resto (m),0.4707397719798785
+2,eo_2020,100,NIDEM,parte del exceso de MSE de MAREA sobre el mejor rival que cae en las mesetas,0.5655922866670626
+3,eo_2020,100,E7,correlación por píxel con el error de SE,0.7486746290277532
+3,eo_2020,100,E7,RMSE − RMSE de SE (m),0.33633053694700954
+3,eo_2020,100,DEA,correlación por píxel con el error de SE,0.9460144545570015
+3,eo_2020,100,DEA,RMSE − RMSE de SE (m),0.05912663540277763
+3,eo_2020,100,NIDEM,correlación por píxel con el error de SE,0.9499519183388669
+3,eo_2020,100,NIDEM,RMSE − RMSE de SE (m),-0.04983303056863908
+3,eo_2020,100,MAREA,correlación por píxel con el error de SE,0.787344185879658
+3,eo_2020,100,MAREA,RMSE − RMSE de SE (m),0.05957356174009942
+5,eo_2020,5,E7,destreza en comunes,-3.01039706547232
+5,eo_2020,5,E7,RMSE en comunes (m),0.7337849595805832
+5,eo_2020,5,DEA,destreza en comunes,-1.2980364472677346
+5,eo_2020,5,DEA,RMSE en comunes (m),0.5554610043013813
+5,eo_2020,5,NIDEM,destreza en comunes,-0.3395210840934513
+5,eo_2020,5,NIDEM,RMSE en comunes (m),0.42408205504080515
+5,eo_2020,5,MAREA,destreza en comunes,-2.061565788074101
+5,eo_2020,5,MAREA,RMSE en comunes (m),0.6411312074243255
+5,eo_2020,5,MAREA_nodelay,destreza en comunes,-2.061565788074101
+5,eo_2020,5,MAREA_nodelay,RMSE en comunes (m),0.6411312074243255
+5,eo_2020,5,,SD de la verdad en comunes (m),0.3664165816873389
+5,eo_2020,100,E7,destreza en comunes,-1.0062141658774122
+5,eo_2020,100,E7,RMSE en comunes (m),0.8652122728383511
+5,eo_2020,100,DEA,destreza en comunes,0.07338576363277394
+5,eo_2020,100,DEA,RMSE en comunes (m),0.5880083712941192
+5,eo_2020,100,NIDEM,destreza en comunes,0.38497709281266135
+5,eo_2020,100,NIDEM,RMSE en comunes (m),0.4790487053227025
+5,eo_2020,100,MAREA,destreza en comunes,0.07197664869554365
+5,eo_2020,100,MAREA,RMSE en comunes (m),0.588455297631441
+5,eo_2020,100,MAREA_nodelay,destreza en comunes,0.07197664869554365
+5,eo_2020,100,MAREA_nodelay,RMSE en comunes (m),0.588455297631441
+5,eo_2020,100,,SD de la verdad en comunes (m),0.6108492216890287
+6,eo_2020,0,,ventanas donde el retardo baja el RMSE,0.0
+6,eo_2020,0,,ventanas donde el retardo sube el RMSE,0.0
+6,eo_2020,0,,ventanas sin cambio,7.0
+6,eo_2020,100,,RMSE de MAREA − sin retardo en la ventana mayor (m),0.0
+6,eo_2020,0,,"el mayor efecto del retardo (m, negativo = mejora)",-0.0010738786984609838
+6,eo_2020,15,,ventana del mayor efecto,15.0
+1,foz_2016,120,MAREA,parte propia del sesgo de MAREA (m),0.0
+1,foz_2016,120,MAREA,puesto de la parte propia de MAREA entre los cuatro (1 = la mayor),2.0
+1,foz_2016,120,MAREA,mediana de MAREA − cruce de NDWI = 0 (m),0.134269029656795
+1,foz_2016,120,MAREA,parte de píxeles con el punto medio por encima del cruce,0.956939368381595
+1,foz_2016,120,MAREA,píxeles comunes con cruce,21342.0
+1,foz_2016,120,MAREA,tramos de cota donde MAREA tiene la mayor media de p − t,0.0
+1,foz_2016,120,,tramos de cota,5.0
+2,foz_2016,120,MAREA,parte de los comunes con meseta sin sentido físico,0.0772450355764312
+2,foz_2016,120,MAREA,RMSE de MAREA en las mesetas (m),0.513018597477784
+2,foz_2016,120,MAREA,RMSE de MAREA en el resto (m),0.3399002784747607
+2,foz_2016,120,E7,RMSE del rival en las mesetas de MAREA (m),0.5353899489863159
+2,foz_2016,120,E7,RMSE del rival en el resto (m),0.49926910786246104
+2,foz_2016,120,DEA,RMSE del rival en las mesetas de MAREA (m),0.34574760110922537
+2,foz_2016,120,DEA,RMSE del rival en el resto (m),0.34876153495297163
+2,foz_2016,120,NIDEM,RMSE del rival en las mesetas de MAREA (m),0.2400763457810899
+2,foz_2016,120,NIDEM,RMSE del rival en el resto (m),0.3219627604980572
+2,foz_2016,120,NIDEM,parte del exceso de MSE de MAREA sobre el mejor rival que cae en las mesetas,0.5917289381072547
+3,foz_2016,120,E7,correlación por píxel con el error de SE,0.8379412371480054
+3,foz_2016,120,E7,RMSE − RMSE de SE (m),0.17792052537166203
+3,foz_2016,120,DEA,correlación por píxel con el error de SE,0.9750722814427192
+3,foz_2016,120,DEA,RMSE − RMSE de SE (m),0.024298306431568883
+3,foz_2016,120,NIDEM,correlación por píxel con el error de SE,0.955832997161762
+3,foz_2016,120,NIDEM,RMSE − RMSE de SE (m),-0.00783769479663815
+3,foz_2016,120,MAREA,correlación por píxel con el error de SE,0.8862542768088075
+3,foz_2016,120,MAREA,RMSE − RMSE de SE (m),0.032052084984640294
+5,foz_2016,5,E7,destreza en comunes,-1.2528125615412358
+5,foz_2016,5,E7,RMSE en comunes (m),0.48383755088203595
+5,foz_2016,5,DEA,destreza en comunes,0.1307421888936986
+5,foz_2016,5,DEA,RMSE en comunes (m),0.30054627010722385
+5,foz_2016,5,NIDEM,destreza en comunes,-0.6405864936913748
+5,foz_2016,5,NIDEM,RMSE en comunes (m),0.41289213240995165
+5,foz_2016,5,MAREA,destreza en comunes,-0.04039085673727549
+5,foz_2016,5,MAREA,RMSE en comunes (m),0.32880264692373024
+5,foz_2016,5,MAREA_nodelay,destreza en comunes,-0.04039085673727549
+5,foz_2016,5,MAREA_nodelay,RMSE en comunes (m),0.32880264692373024
+5,foz_2016,5,,SD de la verdad en comunes (m),0.32235695267454567
+5,foz_2016,120,E7,destreza en comunes,-0.2540038481383382
+5,foz_2016,120,E7,RMSE en comunes (m),0.5021518713367464
+5,foz_2016,120,DEA,destreza en comunes,0.39590093363158896
+5,foz_2016,120,DEA,RMSE en comunes (m),0.3485296523966533
+5,foz_2016,120,NIDEM,destreza en comunes,0.5021663840794062
+5,foz_2016,120,NIDEM,RMSE en comunes (m),0.31639365116844625
+5,foz_2016,120,MAREA,destreza en comunes,0.3687230240837388
+5,foz_2016,120,MAREA,RMSE en comunes (m),0.3562834309497247
+5,foz_2016,120,MAREA_nodelay,destreza en comunes,0.28899320600573175
+5,foz_2016,120,MAREA_nodelay,RMSE en comunes (m),0.3781137983675388
+5,foz_2016,120,,SD de la verdad en comunes (m),0.44842069854766914
+6,foz_2016,0,,ventanas donde el retardo baja el RMSE,6.0
+6,foz_2016,0,,ventanas donde el retardo sube el RMSE,2.0
+6,foz_2016,0,,ventanas sin cambio,0.0
+6,foz_2016,120,,RMSE de MAREA − sin retardo en la ventana mayor (m),-0.02183036741781408
+6,foz_2016,0,,"el mayor efecto del retardo (m, negativo = mejora)",-0.03046150072723841
+6,foz_2016,80,,ventana del mayor efecto,80.0
+1,urdaibai_2017,120,MAREA,parte propia del sesgo de MAREA (m),0.02888081188542769
+1,urdaibai_2017,120,MAREA,puesto de la parte propia de MAREA entre los cuatro (1 = la mayor),2.0
+1,urdaibai_2017,120,MAREA,mediana de MAREA − cruce de NDWI = 0 (m),0.1869100601498717
+1,urdaibai_2017,120,MAREA,parte de píxeles con el punto medio por encima del cruce,0.9935515873015873
+1,urdaibai_2017,120,MAREA,píxeles comunes con cruce,18144.0
+1,urdaibai_2017,120,MAREA,tramos de cota donde MAREA tiene la mayor media de p − t,0.0
+1,urdaibai_2017,120,,tramos de cota,5.0
+2,urdaibai_2017,120,MAREA,parte de los comunes con meseta sin sentido físico,0.020398064658016274
+2,urdaibai_2017,120,MAREA,RMSE de MAREA en las mesetas (m),0.7564458596356397
+2,urdaibai_2017,120,MAREA,RMSE de MAREA en el resto (m),0.3840716893971296
+2,urdaibai_2017,120,E7,RMSE del rival en las mesetas de MAREA (m),0.7123545199944143
+2,urdaibai_2017,120,E7,RMSE del rival en el resto (m),0.48554844851958495
+2,urdaibai_2017,120,DEA,RMSE del rival en las mesetas de MAREA (m),0.4854054905793178
+2,urdaibai_2017,120,DEA,RMSE del rival en el resto (m),0.3664310307934937
+2,urdaibai_2017,120,NIDEM,RMSE del rival en las mesetas de MAREA (m),0.41848823769043114
+2,urdaibai_2017,120,NIDEM,RMSE del rival en el resto (m),0.3995917730169094
+2,urdaibai_2017,120,DEA,parte del exceso de MSE de MAREA sobre el mejor rival que cae en las mesetas,0.3461446060054304
+3,urdaibai_2017,120,E7,correlación por píxel con el error de SE,0.8501519323071497
+3,urdaibai_2017,120,E7,RMSE − RMSE de SE (m),0.1009261091764585
+3,urdaibai_2017,120,DEA,correlación por píxel con el error de SE,0.9551682492289667
+3,urdaibai_2017,120,DEA,RMSE − RMSE de SE (m),-0.021055036829439322
+3,urdaibai_2017,120,NIDEM,correlación por píxel con el error de SE,0.9227039857636535
+3,urdaibai_2017,120,NIDEM,RMSE − RMSE de SE (m),0.00969002197401847
+3,urdaibai_2017,120,MAREA,correlación por píxel con el error de SE,0.8978739208675388
+3,urdaibai_2017,120,MAREA,RMSE − RMSE de SE (m),0.004892574931174676
+4,urdaibai_2017,120,,parte de los comunes en el tramo interior (retardo ≥ 20 min),0.46794589839454587
+4,urdaibai_2017,120,E7,RMSE en interior (m),0.4950201348038088
+4,urdaibai_2017,120,E7,media de p − t en interior (m),0.32357453329908464
+4,urdaibai_2017,120,DEA,RMSE en interior (m),0.35145815220959925
+4,urdaibai_2017,120,DEA,media de p − t en interior (m),0.09387259726479194
+4,urdaibai_2017,120,NIDEM,RMSE en interior (m),0.38493558388455357
+4,urdaibai_2017,120,NIDEM,media de p − t en interior (m),-0.015182304405938693
+4,urdaibai_2017,120,MAREA,RMSE en interior (m),0.3621688247026742
+4,urdaibai_2017,120,MAREA,media de p − t en interior (m),0.07803705060846453
+4,urdaibai_2017,120,MAREA_nodelay,RMSE en interior (m),0.4077264439607153
+4,urdaibai_2017,120,MAREA_nodelay,media de p − t en interior (m),0.19000144265288246
+4,urdaibai_2017,120,,píxeles en interior,8511.0
+4,urdaibai_2017,120,E7,RMSE en exterior (m),0.487857506974966
+4,urdaibai_2017,120,E7,media de p − t en exterior (m),0.268558104758985
+4,urdaibai_2017,120,DEA,RMSE en exterior (m),0.38420161768145344
+4,urdaibai_2017,120,DEA,media de p − t en exterior (m),0.021097802283534972
+4,urdaibai_2017,120,NIDEM,RMSE en exterior (m),0.412769904573481
+4,urdaibai_2017,120,NIDEM,media de p − t en exterior (m),-0.09084178961811937
+4,urdaibai_2017,120,MAREA,RMSE en exterior (m),0.4221003569445039
+4,urdaibai_2017,120,MAREA,media de p − t en exterior (m),0.0893070142463501
+4,urdaibai_2017,120,MAREA_nodelay,RMSE en exterior (m),0.4281192770827675
+4,urdaibai_2017,120,MAREA_nodelay,media de p − t en exterior (m),0.13355852281061692
+4,urdaibai_2017,120,,píxeles en exterior,9677.0
+5,urdaibai_2017,5,E7,destreza en comunes,-0.5163325862528654
+5,urdaibai_2017,5,E7,RMSE en comunes (m),0.7645448225689228
+5,urdaibai_2017,5,DEA,destreza en comunes,0.1407304297654125
+5,urdaibai_2017,5,DEA,RMSE en comunes (m),0.5755332694688495
+5,urdaibai_2017,5,NIDEM,destreza en comunes,0.266532230011012
+5,urdaibai_2017,5,NIDEM,RMSE en comunes (m),0.5317362090680086
+5,urdaibai_2017,5,MAREA,destreza en comunes,0.08700069325391058
+5,urdaibai_2017,5,MAREA,RMSE en comunes (m),0.5932543638336499
+5,urdaibai_2017,5,MAREA_nodelay,destreza en comunes,0.08700069325391058
+5,urdaibai_2017,5,MAREA_nodelay,RMSE en comunes (m),0.5932543638336499
+5,urdaibai_2017,5,,SD de la verdad en comunes (m),0.6208772081589596
+5,urdaibai_2017,120,E7,destreza en comunes,0.35762260534867873
+5,urdaibai_2017,120,E7,RMSE en comunes (m),0.4912222308038799
+5,urdaibai_2017,120,DEA,destreza en comunes,0.6370437660838612
+5,urdaibai_2017,120,DEA,RMSE en comunes (m),0.36924108479798207
+5,urdaibai_2017,120,NIDEM,destreza en comunes,0.574083841350562
+5,urdaibai_2017,120,NIDEM,RMSE en comunes (m),0.39998614360143986
+5,urdaibai_2017,120,MAREA,destreza en comunes,0.5842394754050394
+5,urdaibai_2017,120,MAREA,RMSE en comunes (m),0.39518869655859606
+5,urdaibai_2017,120,MAREA_nodelay,destreza en comunes,0.5332970418154156
+5,urdaibai_2017,120,MAREA_nodelay,RMSE en comunes (m),0.4187001968320264
+5,urdaibai_2017,120,,SD de la verdad en comunes (m),0.6128904979185563
+6,urdaibai_2017,0,,ventanas donde el retardo baja el RMSE,6.0
+6,urdaibai_2017,0,,ventanas donde el retardo sube el RMSE,2.0
+6,urdaibai_2017,0,,ventanas sin cambio,0.0
+6,urdaibai_2017,120,,RMSE de MAREA − sin retardo en la ventana mayor (m),-0.023511500273430352
+6,urdaibai_2017,0,,"el mayor efecto del retardo (m, negativo = mejora)",-0.029705576209071605
+6,urdaibai_2017,40,,ventana del mayor efecto,40.0
+1,urdaibai_2024,120,MAREA,parte propia del sesgo de MAREA (m),0.041581180126947614
+1,urdaibai_2024,120,MAREA,puesto de la parte propia de MAREA entre los cuatro (1 = la mayor),2.0
+1,urdaibai_2024,120,MAREA,mediana de MAREA − cruce de NDWI = 0 (m),0.19486828390260857
+1,urdaibai_2024,120,MAREA,parte de píxeles con el punto medio por encima del cruce,0.9758495405001069
+1,urdaibai_2024,120,MAREA,píxeles comunes con cruce,18716.0
+1,urdaibai_2024,120,MAREA,tramos de cota donde MAREA tiene la mayor media de p − t,0.0
+1,urdaibai_2024,120,,tramos de cota,5.0
+2,urdaibai_2024,120,MAREA,parte de los comunes con meseta sin sentido físico,0.008787346221441126
+2,urdaibai_2024,120,MAREA,RMSE de MAREA en las mesetas (m),0.6520314157373465
+2,urdaibai_2024,120,MAREA,RMSE de MAREA en el resto (m),0.41359565575485974
+2,urdaibai_2024,120,E7,RMSE del rival en las mesetas de MAREA (m),0.38842944026561504
+2,urdaibai_2024,120,E7,RMSE del rival en el resto (m),0.4581714162185545
+2,urdaibai_2024,120,DEA,RMSE del rival en las mesetas de MAREA (m),0.28020214386722375
+2,urdaibai_2024,120,DEA,RMSE del rival en el resto (m),0.49115846646028627
+2,urdaibai_2024,120,NIDEM,RMSE del rival en las mesetas de MAREA (m),0.4066044074120982
+2,urdaibai_2024,120,NIDEM,RMSE del rival en el resto (m),0.5522977169642256
+2,urdaibai_2024,120,E7,parte del exceso de MSE de MAREA sobre el mejor rival que cae en las mesetas,
+3,urdaibai_2024,120,E7,correlación por píxel con el error de SE,0.88176107520521
+3,urdaibai_2024,120,E7,RMSE − RMSE de SE (m),-0.10500404749457692
+3,urdaibai_2024,120,DEA,correlación por píxel con el error de SE,0.9724866146261971
+3,urdaibai_2024,120,DEA,RMSE − RMSE de SE (m),-0.07290825387555994
+3,urdaibai_2024,120,NIDEM,correlación por píxel con el error de SE,0.9496581782863578
+3,urdaibai_2024,120,NIDEM,RMSE − RMSE de SE (m),-0.011423708114640996
+3,urdaibai_2024,120,MAREA,correlación por píxel con el error de SE,0.9111530254172746
+3,urdaibai_2024,120,MAREA,RMSE − RMSE de SE (m),-0.14632284579087768
+4,urdaibai_2024,120,,parte de los comunes en el tramo interior (retardo ≥ 20 min),0.397560845715503
+4,urdaibai_2024,120,,"parte de los comunes con verdad ≤ +0,05 m",0.6130904830377589
+4,urdaibai_2024,120,E7,RMSE en interior (m),0.44688597413286973
+4,urdaibai_2024,120,E7,media de p − t en interior (m),0.35445102096680625
+4,urdaibai_2024,120,DEA,RMSE en interior (m),0.30972284393387395
+4,urdaibai_2024,120,DEA,media de p − t en interior (m),0.14438746335215366
+4,urdaibai_2024,120,NIDEM,RMSE en interior (m),0.33583755287759426
+4,urdaibai_2024,120,NIDEM,media de p − t en interior (m),0.009733127587091708
+4,urdaibai_2024,120,MAREA,RMSE en interior (m),0.22173422656770236
+4,urdaibai_2024,120,MAREA,media de p − t en interior (m),0.10294255771420043
+4,urdaibai_2024,120,MAREA_nodelay,RMSE en interior (m),0.42091720995002296
+4,urdaibai_2024,120,MAREA_nodelay,media de p − t en interior (m),0.3249872229894868
+4,urdaibai_2024,120,,píxeles en interior,7465.0
+4,urdaibai_2024,120,E7,RMSE en exterior (m),0.4645430133351266
+4,urdaibai_2024,120,E7,media de p − t en exterior (m),-0.10558863469498027
+4,urdaibai_2024,120,DEA,RMSE en exterior (m),0.5785800166579155
+4,urdaibai_2024,120,DEA,media de p − t en exterior (m),-0.3832546454065988
+4,urdaibai_2024,120,NIDEM,RMSE en exterior (m),0.6556383497402131
+4,urdaibai_2024,120,NIDEM,media de p − t en exterior (m),-0.48989242899836455
+4,urdaibai_2024,120,MAREA,RMSE en exterior (m),0.5051816354690638
+4,urdaibai_2024,120,MAREA,media de p − t en exterior (m),-0.2868830011499672
+4,urdaibai_2024,120,MAREA_nodelay,RMSE en exterior (m),0.5109189926575823
+4,urdaibai_2024,120,MAREA_nodelay,media de p − t en exterior (m),-0.2465479203635252
+4,urdaibai_2024,120,,píxeles en exterior,11312.0
+4,urdaibai_2024,120,E7,"RMSE en verdad ≤ +0,05 m (m)",0.4662096273441399
+4,urdaibai_2024,120,E7,"media de p − t en verdad ≤ +0,05 m (m)",-0.06873479251832931
+4,urdaibai_2024,120,DEA,"RMSE en verdad ≤ +0,05 m (m)",0.5603254697714886
+4,urdaibai_2024,120,DEA,"media de p − t en verdad ≤ +0,05 m (m)",-0.3229520452719492
+4,urdaibai_2024,120,NIDEM,"RMSE en verdad ≤ +0,05 m (m)",0.6332180557349067
+4,urdaibai_2024,120,NIDEM,"media de p − t en verdad ≤ +0,05 m (m)",-0.42609224669424195
+4,urdaibai_2024,120,MAREA,"RMSE en verdad ≤ +0,05 m (m)",0.4674110110554653
+4,urdaibai_2024,120,MAREA,"media de p − t en verdad ≤ +0,05 m (m)",-0.24104968907511276
+4,urdaibai_2024,120,MAREA_nodelay,"RMSE en verdad ≤ +0,05 m (m)",0.507226050978961
+4,urdaibai_2024,120,MAREA_nodelay,"media de p − t en verdad ≤ +0,05 m (m)",-0.15769194919304072
+4,urdaibai_2024,120,,"píxeles en verdad ≤ +0,05 m",11512.0
+4,urdaibai_2024,120,E7,"RMSE en verdad > +0,05 m (m)",0.44362825341215945
+4,urdaibai_2024,120,E7,"media de p − t en verdad > +0,05 m (m)",0.3087175729275428
+4,urdaibai_2024,120,DEA,"RMSE en verdad > +0,05 m (m)",0.3497103646205713
+4,urdaibai_2024,120,DEA,"media de p − t en verdad > +0,05 m (m)",0.0633585423613298
+4,urdaibai_2024,120,NIDEM,"RMSE en verdad > +0,05 m (m)",0.3871007804463474
+4,urdaibai_2024,120,NIDEM,"media de p − t en verdad > +0,05 m (m)",-0.07760927948351633
+4,urdaibai_2024,120,MAREA,"RMSE en verdad > +0,05 m (m)",0.3189110176347174
+4,urdaibai_2024,120,MAREA,"media de p − t en verdad > +0,05 m (m)",0.041047447344910636
+4,urdaibai_2024,120,MAREA_nodelay,"RMSE en verdad > +0,05 m (m)",0.4252298905999504
+4,urdaibai_2024,120,MAREA_nodelay,"media de p − t en verdad > +0,05 m (m)",0.19992144027179723
+4,urdaibai_2024,120,,"píxeles en verdad > +0,05 m",7265.0
+4,urdaibai_2024,120,E7,"RMSE en interior y verdad > +0,05 m (m)",0.45801401820947113
+4,urdaibai_2024,120,E7,"media de p − t en interior y verdad > +0,05 m (m)",0.435688647662883
+4,urdaibai_2024,120,DEA,"RMSE en interior y verdad > +0,05 m (m)",0.25698483520803644
+4,urdaibai_2024,120,DEA,"media de p − t en interior y verdad > +0,05 m (m)",0.23109840038841964
+4,urdaibai_2024,120,NIDEM,"RMSE en interior y verdad > +0,05 m (m)",0.23859949644376707
+4,urdaibai_2024,120,NIDEM,"media de p − t en interior y verdad > +0,05 m (m)",0.09152116143628956
+4,urdaibai_2024,120,MAREA,"RMSE en interior y verdad > +0,05 m (m)",0.17598811586737023
+4,urdaibai_2024,120,MAREA,"media de p − t en interior y verdad > +0,05 m (m)",0.15788351815591178
+4,urdaibai_2024,120,MAREA_nodelay,"RMSE en interior y verdad > +0,05 m (m)",0.396148753962923
+4,urdaibai_2024,120,MAREA_nodelay,"media de p − t en interior y verdad > +0,05 m (m)",0.37223624277185957
+4,urdaibai_2024,120,,"píxeles en interior y verdad > +0,05 m",4390.0
+5,urdaibai_2024,5,E7,destreza en comunes,-4.686270456447364
+5,urdaibai_2024,5,E7,RMSE en comunes (m),0.5695720827018671
+5,urdaibai_2024,5,DEA,destreza en comunes,-5.805020900628353
+5,urdaibai_2024,5,DEA,RMSE en comunes (m),0.6230884056219155
+5,urdaibai_2024,5,NIDEM,destreza en comunes,-6.414668551393849
+5,urdaibai_2024,5,NIDEM,RMSE en comunes (m),0.650400414476333
+5,urdaibai_2024,5,MAREA,destreza en comunes,-10.322010601107335
+5,urdaibai_2024,5,MAREA,RMSE en comunes (m),0.8037050864938979
+5,urdaibai_2024,5,MAREA_nodelay,destreza en comunes,-10.322010601107335
+5,urdaibai_2024,5,MAREA_nodelay,RMSE en comunes (m),0.8037050864938979
+5,urdaibai_2024,5,,SD de la verdad en comunes (m),0.23885533077064272
+5,urdaibai_2024,120,E7,destreza en comunes,-3.5237509432771565
+5,urdaibai_2024,120,E7,RMSE en comunes (m),0.4576048622323722
+5,urdaibai_2024,120,DEA,destreza en comunes,-4.180584922912741
+5,urdaibai_2024,120,DEA,RMSE en comunes (m),0.48970065585138917
+5,urdaibai_2024,120,NIDEM,destreza en comunes,-5.563152928865077
+5,urdaibai_2024,120,NIDEM,RMSE en comunes (m),0.5511852016123081
+5,urdaibai_2024,120,MAREA,destreza en comunes,-2.743701128483568
+5,urdaibai_2024,120,MAREA,RMSE en comunes (m),0.4162860639360714
+5,urdaibai_2024,120,MAREA_nodelay,destreza en comunes,-3.9189550425581814
+5,urdaibai_2024,120,MAREA_nodelay,RMSE en comunes (m),0.4771750345980327
+5,urdaibai_2024,120,,SD de la verdad en comunes (m),0.21514996859372162
+6,urdaibai_2024,0,,ventanas donde el retardo baja el RMSE,8.0
+6,urdaibai_2024,0,,ventanas donde el retardo sube el RMSE,0.0
+6,urdaibai_2024,0,,ventanas sin cambio,0.0
+6,urdaibai_2024,120,,RMSE de MAREA − sin retardo en la ventana mayor (m),-0.06088897066196125
+6,urdaibai_2024,0,,"el mayor efecto del retardo (m, negativo = mejora)",-0.0879581046280748
+6,urdaibai_2024,80,,ventana del mayor efecto,80.0
+2,villaviciosa_2020,40,E7,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.7565390839720122
+2,villaviciosa_2020,120,E7,"RMSE en el conjunto fijo, ventana mayor (m)",0.671514825155818
+2,villaviciosa_2020,120,E7,cambio del RMSE en el conjunto fijo (m),-0.08502425881619424
+2,villaviciosa_2020,40,DEA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4326712495887533
+2,villaviciosa_2020,120,DEA,"RMSE en el conjunto fijo, ventana mayor (m)",0.4318547314883632
+2,villaviciosa_2020,120,DEA,cambio del RMSE en el conjunto fijo (m),-0.000816518100390129
+2,villaviciosa_2020,40,NIDEM,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.3101256881884403
+2,villaviciosa_2020,120,NIDEM,"RMSE en el conjunto fijo, ventana mayor (m)",0.337590618491626
+2,villaviciosa_2020,120,NIDEM,cambio del RMSE en el conjunto fijo (m),0.027464930303185753
+2,villaviciosa_2020,40,MAREA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.523760976525684
+2,villaviciosa_2020,120,MAREA,"RMSE en el conjunto fijo, ventana mayor (m)",0.4814694495678859
+2,villaviciosa_2020,120,MAREA,cambio del RMSE en el conjunto fijo (m),-0.04229152695779809
+2,villaviciosa_2020,40,MAREA_nodelay,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5272608002447406
+2,villaviciosa_2020,120,MAREA_nodelay,"RMSE en el conjunto fijo, ventana mayor (m)",0.4868236465851169
+2,villaviciosa_2020,120,MAREA_nodelay,cambio del RMSE en el conjunto fijo (m),-0.04043715365962375
+2,eo_2020,40,E7,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.8929646101156519
+2,eo_2020,100,E7,"RMSE en el conjunto fijo, ventana mayor (m)",0.8356726923853124
+2,eo_2020,100,E7,cambio del RMSE en el conjunto fijo (m),-0.05729191773033948
+2,eo_2020,40,DEA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5900668810887125
+2,eo_2020,100,DEA,"RMSE en el conjunto fijo, ventana mayor (m)",0.5720707332934054
+2,eo_2020,100,DEA,cambio del RMSE en el conjunto fijo (m),-0.017996147795307116
+2,eo_2020,40,NIDEM,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.46073099323265243
+2,eo_2020,100,NIDEM,"RMSE en el conjunto fijo, ventana mayor (m)",0.4648804261319549
+2,eo_2020,100,NIDEM,cambio del RMSE en el conjunto fijo (m),0.004149432899302474
+2,eo_2020,40,MAREA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5704528714060813
+2,eo_2020,100,MAREA,"RMSE en el conjunto fijo, ventana mayor (m)",0.560457783103061
+2,eo_2020,100,MAREA,cambio del RMSE en el conjunto fijo (m),-0.009995088303020205
+2,eo_2020,40,MAREA_nodelay,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5698245550231941
+2,eo_2020,100,MAREA_nodelay,"RMSE en el conjunto fijo, ventana mayor (m)",0.560457783103061
+2,eo_2020,100,MAREA_nodelay,cambio del RMSE en el conjunto fijo (m),-0.009366771920133021
+2,foz_2016,40,E7,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5866316649615327
+2,foz_2016,120,E7,"RMSE en el conjunto fijo, ventana mayor (m)",0.4912404463779313
+2,foz_2016,120,E7,cambio del RMSE en el conjunto fijo (m),-0.09539121858360144
+2,foz_2016,40,DEA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.3329502557676976
+2,foz_2016,120,DEA,"RMSE en el conjunto fijo, ventana mayor (m)",0.3362391969078351
+2,foz_2016,120,DEA,cambio del RMSE en el conjunto fijo (m),0.0032889411401375024
+2,foz_2016,60,NIDEM,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.3067038319686886
+2,foz_2016,120,NIDEM,"RMSE en el conjunto fijo, ventana mayor (m)",0.30359001867728846
+2,foz_2016,120,NIDEM,cambio del RMSE en el conjunto fijo (m),-0.003113813291400147
+2,foz_2016,40,MAREA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4377948735771652
+2,foz_2016,120,MAREA,"RMSE en el conjunto fijo, ventana mayor (m)",0.3401252651977173
+2,foz_2016,120,MAREA,cambio del RMSE en el conjunto fijo (m),-0.09766960837944788
+2,foz_2016,40,MAREA_nodelay,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4610458777333806
+2,foz_2016,120,MAREA_nodelay,"RMSE en el conjunto fijo, ventana mayor (m)",0.3618252458404071
+2,foz_2016,120,MAREA_nodelay,cambio del RMSE en el conjunto fijo (m),-0.09922063189297353
+2,urdaibai_2017,40,E7,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5255795214862703
+2,urdaibai_2017,120,E7,"RMSE en el conjunto fijo, ventana mayor (m)",0.48877308815887016
+2,urdaibai_2017,120,E7,cambio del RMSE en el conjunto fijo (m),-0.036806433327400134
+2,urdaibai_2017,40,DEA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.408915576726073
+2,urdaibai_2017,120,DEA,"RMSE en el conjunto fijo, ventana mayor (m)",0.356867934758044
+2,urdaibai_2017,120,DEA,cambio del RMSE en el conjunto fijo (m),-0.05204764196802897
+2,urdaibai_2017,60,NIDEM,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.3953285143306119
+2,urdaibai_2017,120,NIDEM,"RMSE en el conjunto fijo, ventana mayor (m)",0.3774225164605763
+2,urdaibai_2017,120,NIDEM,cambio del RMSE en el conjunto fijo (m),-0.017905997870035606
+2,urdaibai_2017,40,MAREA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4123443926197027
+2,urdaibai_2017,120,MAREA,"RMSE en el conjunto fijo, ventana mayor (m)",0.38066669801881686
+2,urdaibai_2017,120,MAREA,cambio del RMSE en el conjunto fijo (m),-0.03167769460088582
+2,urdaibai_2017,40,MAREA_nodelay,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4331762045330988
+2,urdaibai_2017,120,MAREA_nodelay,"RMSE en el conjunto fijo, ventana mayor (m)",0.4067820431446425
+2,urdaibai_2017,120,MAREA_nodelay,cambio del RMSE en el conjunto fijo (m),-0.026394161388456294
+2,urdaibai_2024,40,E7,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5070446387644832
+2,urdaibai_2024,120,E7,"RMSE en el conjunto fijo, ventana mayor (m)",0.4446541809202725
+2,urdaibai_2024,120,E7,cambio del RMSE en el conjunto fijo (m),-0.06239045784421077
+2,urdaibai_2024,40,DEA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5156724575467024
+2,urdaibai_2024,120,DEA,"RMSE en el conjunto fijo, ventana mayor (m)",0.5111252355978502
+2,urdaibai_2024,120,DEA,cambio del RMSE en el conjunto fijo (m),-0.004547221948852265
+2,urdaibai_2024,40,NIDEM,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.5595466179154215
+2,urdaibai_2024,120,NIDEM,"RMSE en el conjunto fijo, ventana mayor (m)",0.5667687476212299
+2,urdaibai_2024,120,NIDEM,cambio del RMSE en el conjunto fijo (m),0.007222129705808378
+2,urdaibai_2024,40,MAREA,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4176721438008263
+2,urdaibai_2024,120,MAREA,"RMSE en el conjunto fijo, ventana mayor (m)",0.4293092711150965
+2,urdaibai_2024,120,MAREA,cambio del RMSE en el conjunto fijo (m),0.01163712731427019
+2,urdaibai_2024,40,MAREA_nodelay,"RMSE en el conjunto fijo, primera ventana con valor (m)",0.4827869971980659
+2,urdaibai_2024,120,MAREA_nodelay,"RMSE en el conjunto fijo, ventana mayor (m)",0.4714794161455997
+2,urdaibai_2024,120,MAREA_nodelay,cambio del RMSE en el conjunto fijo (m),-0.011307581052466209

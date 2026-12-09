@@ -1,0 +1,2297 @@
+{
+ "written_utc": "2026-11-23T23:22:49Z",
+ "notebook": "notebooks/validation/est10_production_summary.ipynb",
+ "sites": [
+  "ortigueira",
+  "ferrol",
+  "betanzos",
+  "corme",
+  "noia",
+  "tina_menor",
+  "san_vicente",
+  "santander",
+  "mogro",
+  "santona_wide"
+ ],
+ "missing": [],
+ "table": [
+  {
+   "site": "ortigueira",
+   "boundary": "consensus EOT20 + fer2",
+   "product": "results/est10/products_ortigueira_10m/marea_eot20_g1",
+   "record_scenes": 130,
+   "record": "2022-01-12 to 2026-11-06",
+   "cube_scenes": 761,
+   "usable_dates": 130,
+   "mask_px": 119092,
+   "px_with_z": 93149,
+   "coverage_pct": 78.2,
+   "cleaned_px": 116326,
+   "cleaned_pct": 97.7,
+   "coverage_in_cleaned_pct": 79.5,
+   "no_mouth_path_pct": 3.9,
+   "s_max_km": 13.0,
+   "sections": 5,
+   "delays_min_by_section": "1.8 km: 0 [0, 0]; 5.1 km: 4 [0, 8]; 7.4 km: 16 [13, 18]; 10.0 km: 22 [19, 25]; 12.4 km: 29 [24, 32]",
+   "delay_px_min": "0 to 25",
+   "px_delayed": 114430,
+   "C_m": 0.3436,
+   "C_minus_Z0_m": 2.2236,
+   "C_scenes": 92,
+   "C_gauge": "fer2",
+   "C_sigma_m": 0.047,
+   "gauge_planned": "fer2",
+   "gauge_nearest": "fer2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 73.1,
+   "holes_px": 23841,
+   "holes_largest_px": 3958,
+   "flags": "C_partial, c_holes, gauge_partial, mask_open_sea_landward"
+  },
+  {
+   "site": "ferrol",
+   "boundary": "consensus EOT20 + fer2",
+   "product": "results/est10/products_ferrol_10m/marea_eot20_g1",
+   "record_scenes": 171,
+   "record": "2022-01-14 to 2026-09-28",
+   "cube_scenes": 762,
+   "usable_dates": 171,
+   "mask_px": 112189,
+   "px_with_z": 53200,
+   "coverage_pct": 47.4,
+   "cleaned_px": 86112,
+   "cleaned_pct": 76.8,
+   "coverage_in_cleaned_pct": 52.5,
+   "no_mouth_path_pct": 13.7,
+   "s_max_km": 17.7,
+   "sections": 6,
+   "delays_min_by_section": "1.7 km: 0 [0, 0]; 4.6 km: 0 [0, 4]; 7.6 km: 0 [0, 4]; 9.9 km: 0 [0, 4]; 14.0 km: 0 [0, 4]; 15.9 km: 0 [0, 4]",
+   "delay_px_min": "0 to 0",
+   "px_delayed": 0,
+   "C_m": 0.3359,
+   "C_minus_Z0_m": 2.2159,
+   "C_scenes": 130,
+   "C_gauge": "fer2",
+   "C_sigma_m": 0.047,
+   "gauge_planned": "fer2",
+   "gauge_nearest": "fer2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 77.8,
+   "holes_px": 40924,
+   "holes_largest_px": 5468,
+   "flags": "C_partial, b_cut_mask, b_false_mouth, b_landward_water, c_holes, gauge_partial, mask_open_sea_landward, mask_ria_removed"
+  },
+  {
+   "site": "betanzos",
+   "boundary": "EOT20",
+   "product": "results/est10/products_betanzos_10m/marea_eot20_g0",
+   "record_scenes": 189,
+   "record": "2022-01-12 to 2026-11-06",
+   "cube_scenes": 762,
+   "usable_dates": 189,
+   "mask_px": 77551,
+   "px_with_z": 48009,
+   "coverage_pct": 61.9,
+   "cleaned_px": 49430,
+   "cleaned_pct": 63.7,
+   "coverage_in_cleaned_pct": 83.7,
+   "no_mouth_path_pct": 34.7,
+   "s_max_km": 14.0,
+   "sections": 5,
+   "delays_min_by_section": "1.3 km: 0 [0, 0]; 5.1 km: 0 [0, 0]; 7.3 km: 0 [0, 0]; 10.3 km: 9 [4, 14]; 12.4 km: 13 [6, 23]",
+   "delay_px_min": "0 to 11",
+   "px_delayed": 36329,
+   "C_m": 0.3258,
+   "C_minus_Z0_m": NaN,
+   "C_scenes": 143,
+   "C_gauge": "fer2",
+   "C_sigma_m": 0.055,
+   "gauge_planned": "coru",
+   "gauge_nearest": "cor2",
+   "gauge_in_boundary": false,
+   "gauge_reads_pct": 0.0,
+   "holes_px": 8058,
+   "holes_largest_px": 655,
+   "flags": "C_eot20_rule, a_published_delay, b_cut_mask, b_landward_water, c_holes, gauge_missing, gauge_not_nearest, mask_ria_removed"
+  },
+  {
+   "site": "corme",
+   "boundary": "EOT20",
+   "product": "results/est10/products_corme_10m/marea_eot20_g0",
+   "record_scenes": 131,
+   "record": "2021-01-02 to 2026-10-13",
+   "cube_scenes": 482,
+   "usable_dates": 131,
+   "mask_px": 59291,
+   "px_with_z": 48929,
+   "coverage_pct": 82.5,
+   "cleaned_px": 55684,
+   "cleaned_pct": 93.9,
+   "coverage_in_cleaned_pct": 84.3,
+   "no_mouth_path_pct": 0.4,
+   "s_max_km": 12.7,
+   "sections": 4,
+   "delays_min_by_section": "1.2 km: 0 [0, 0]; 4.1 km: 1 [0, 37]; 7.8 km: 21 [15, 37]; 10.0 km: 46 [39, 55]",
+   "delay_px_min": "0 to 38",
+   "px_delayed": 59034,
+   "C_m": 0.3205,
+   "C_minus_Z0_m": NaN,
+   "C_scenes": 106,
+   "C_gauge": "fer2",
+   "C_sigma_m": 0.055,
+   "gauge_planned": "coru",
+   "gauge_nearest": "lang",
+   "gauge_in_boundary": false,
+   "gauge_reads_pct": 0.0,
+   "holes_px": 8763,
+   "holes_largest_px": 853,
+   "flags": "C_eot20_rule, c_holes, gauge_missing, gauge_not_nearest"
+  },
+  {
+   "site": "noia",
+   "boundary": "EOT20",
+   "product": "results/est10/products_noia_10m/marea_eot20_g0",
+   "record_scenes": 143,
+   "record": "2021-01-02 to 2026-11-02",
+   "cube_scenes": 482,
+   "usable_dates": 143,
+   "mask_px": 66198,
+   "px_with_z": 51521,
+   "coverage_pct": 77.8,
+   "cleaned_px": 62583,
+   "cleaned_pct": 94.5,
+   "coverage_in_cleaned_pct": 78.7,
+   "no_mouth_path_pct": 1.8,
+   "s_max_km": 15.3,
+   "sections": 5,
+   "delays_min_by_section": "2.1 km: 0 [0, 0]; 4.3 km: 0 [0, 0]; 8.1 km: 2 [0, 5]; 10.3 km: 9 [4, 14]; 13.4 km: 9 [4, 193]",
+   "delay_px_min": "0 to 9",
+   "px_delayed": 52961,
+   "C_m": 0.3112,
+   "C_minus_Z0_m": NaN,
+   "C_scenes": 113,
+   "C_gauge": "fer2",
+   "C_sigma_m": 0.055,
+   "gauge_planned": "vil2",
+   "gauge_nearest": "vil2",
+   "gauge_in_boundary": false,
+   "gauge_reads_pct": 0.0,
+   "holes_px": 13302,
+   "holes_largest_px": 1889,
+   "flags": "C_eot20_rule, b_inner_ria_only, c_holes, gauge_missing"
+  },
+  {
+   "site": "tina_menor",
+   "boundary": "consensus EOT20 + san2",
+   "product": "results/est10/products_tina_menor_10m/marea_eot20_g1",
+   "record_scenes": 123,
+   "record": "2021-01-06 to 2026-11-06",
+   "cube_scenes": 484,
+   "usable_dates": 123,
+   "mask_px": 18298,
+   "px_with_z": 11905,
+   "coverage_pct": 65.1,
+   "cleaned_px": 15168,
+   "cleaned_pct": 82.9,
+   "coverage_in_cleaned_pct": 70.3,
+   "no_mouth_path_pct": 12.9,
+   "s_max_km": 4.0,
+   "sections": 2,
+   "delays_min_by_section": "1.0 km: 0 [0, 0]; 3.3 km: 0 [0, 1]",
+   "delay_px_min": "0 to 0",
+   "px_delayed": 0,
+   "C_m": NaN,
+   "C_minus_Z0_m": 2.9319,
+   "C_scenes": 56,
+   "C_gauge": "san2",
+   "C_sigma_m": NaN,
+   "gauge_planned": "san2",
+   "gauge_nearest": "san2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 46.3,
+   "holes_px": 4499,
+   "holes_largest_px": 658,
+   "flags": "b_cut_mask, c_holes, gauge_partial, no_C"
+  },
+  {
+   "site": "san_vicente",
+   "boundary": "consensus EOT20 + san2",
+   "product": "results/est10/products_san_vicente_10m/marea_eot20_g1",
+   "record_scenes": 117,
+   "record": "2021-01-06 to 2026-11-06",
+   "cube_scenes": 484,
+   "usable_dates": 117,
+   "mask_px": 39764,
+   "px_with_z": 33381,
+   "coverage_pct": 83.9,
+   "cleaned_px": 37159,
+   "cleaned_pct": 93.4,
+   "coverage_in_cleaned_pct": 86.8,
+   "no_mouth_path_pct": 1.0,
+   "s_max_km": 6.7,
+   "sections": 3,
+   "delays_min_by_section": "1.2 km: 0 [0, 0]; 3.9 km: 0 [0, 4]; 6.4 km: 25 [15, 29]",
+   "delay_px_min": "0 to 13",
+   "px_delayed": 39350,
+   "C_m": NaN,
+   "C_minus_Z0_m": 2.9317,
+   "C_scenes": 51,
+   "C_gauge": "san2",
+   "C_sigma_m": NaN,
+   "gauge_planned": "san2",
+   "gauge_nearest": "san2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 45.3,
+   "holes_px": 4914,
+   "holes_largest_px": 2175,
+   "flags": "c_holes, gauge_partial, mask_open_sea_landward, no_C"
+  },
+  {
+   "site": "santander",
+   "boundary": "consensus EOT20 + san2",
+   "product": "results/est10/products_santander_10m/marea_eot20_g1",
+   "record_scenes": 99,
+   "record": "2021-03-02 to 2026-10-14",
+   "cube_scenes": 483,
+   "usable_dates": 99,
+   "mask_px": 120381,
+   "px_with_z": 93965,
+   "coverage_pct": 78.1,
+   "cleaned_px": 101505,
+   "cleaned_pct": 84.3,
+   "coverage_in_cleaned_pct": 89.4,
+   "no_mouth_path_pct": 17.1,
+   "s_max_km": 14.4,
+   "sections": 5,
+   "delays_min_by_section": "1.0 km: 0 [0, 0]; 5.0 km: 0 [0, 0]; 7.4 km: 0 [0, 0]; 9.9 km: 0 [0, 0]; 12.9 km: 0 [0, 2]",
+   "delay_px_min": "0 to 0",
+   "px_delayed": 0,
+   "C_m": NaN,
+   "C_minus_Z0_m": 2.9269,
+   "C_scenes": 50,
+   "C_gauge": "san2",
+   "C_sigma_m": NaN,
+   "gauge_planned": "san2",
+   "gauge_nearest": "san2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 51.5,
+   "holes_px": 10779,
+   "holes_largest_px": 928,
+   "flags": "a_published_delay, b_cut_mask, b_false_mouth, b_landward_water, c_holes, gauge_partial, mask_open_sea_landward, mask_ria_removed, no_C"
+  },
+  {
+   "site": "mogro",
+   "boundary": "consensus EOT20 + san2",
+   "product": "results/est10/products_mogro_10m/marea_eot20_g1",
+   "record_scenes": 111,
+   "record": "2021-01-16 to 2026-10-14",
+   "cube_scenes": 483,
+   "usable_dates": 111,
+   "mask_px": 21596,
+   "px_with_z": 16288,
+   "coverage_pct": 75.4,
+   "cleaned_px": 19732,
+   "cleaned_pct": 91.4,
+   "coverage_in_cleaned_pct": 77.6,
+   "no_mouth_path_pct": 12.6,
+   "s_max_km": 6.3,
+   "sections": 2,
+   "delays_min_by_section": "2.1 km: 0 [0, 0]; 4.6 km: 54 [36, 85]",
+   "delay_px_min": "0 to 35",
+   "px_delayed": 18865,
+   "C_m": NaN,
+   "C_minus_Z0_m": 2.9351,
+   "C_scenes": 58,
+   "C_gauge": "san2",
+   "C_sigma_m": NaN,
+   "gauge_planned": "san2",
+   "gauge_nearest": "san2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 54.1,
+   "holes_px": 4420,
+   "holes_largest_px": 1702,
+   "flags": "b_cut_mask, b_false_mouth, c_holes, gauge_partial, no_C"
+  },
+  {
+   "site": "santona_wide",
+   "boundary": "consensus EOT20 + san2",
+   "product": "results/est10/products_santona_wide_10m/marea_eot20_g1",
+   "record_scenes": 176,
+   "record": "2022-01-06 to 2026-10-31",
+   "cube_scenes": 764,
+   "usable_dates": 176,
+   "mask_px": 131519,
+   "px_with_z": 118843,
+   "coverage_pct": 90.4,
+   "cleaned_px": 125277,
+   "cleaned_pct": 95.3,
+   "coverage_in_cleaned_pct": 93.1,
+   "no_mouth_path_pct": 18.2,
+   "s_max_km": 11.0,
+   "sections": 4,
+   "delays_min_by_section": "1.7 km: 0 [0, 0]; 5.5 km: 0 [0, 0]; 7.0 km: 0 [0, 0]; 9.9 km: 0 [0, 0]",
+   "delay_px_min": "0 to 0",
+   "px_delayed": 0,
+   "C_m": NaN,
+   "C_minus_Z0_m": 2.933,
+   "C_scenes": 104,
+   "C_gauge": "san2",
+   "C_sigma_m": NaN,
+   "gauge_planned": "san2",
+   "gauge_nearest": "san2",
+   "gauge_in_boundary": true,
+   "gauge_reads_pct": 60.2,
+   "holes_px": 8596,
+   "holes_largest_px": 879,
+   "flags": "b_cut_mask, c_holes, gauge_partial, no_C"
+  }
+ ],
+ "details": {
+  "ortigueira": {
+   "published": {
+    "published_min": 40,
+    "lines": {
+     "inner ría (Santa María +50) minus mouth (Cariño +10), after A Coruña": 40
+    },
+    "note": "Santa María de Ortigueira +50 min and Cariño +10 min after A Coruña: about +40 min inside",
+    "inner_sections_km": [
+     7.400782104868031,
+     9.961858582251288,
+     12.385290039756365
+    ],
+    "inner_applied_min": [
+     15.863750890952035,
+     22.1717449086166,
+     29.02205705340026
+    ],
+    "inner_fitted_min": [
+     15.863750890952035,
+     22.1717449086166,
+     29.02205705340026
+    ],
+    "inner_boot_range_min": [
+     13.183911641952365,
+     31.825456482907487
+    ],
+    "max_applied_min": 29.02205705340026,
+    "max_px_min": 25.0,
+    "within_pm10": true
+   },
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 363,
+     "length_px": 622,
+     "sea_px": 580,
+     "intertidal_px": 42,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "east",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 184,
+     "sea_px": 179,
+     "intertidal_px": 5,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 119092,
+    "median_px": 116501,
+    "kept_px": 116326,
+    "removed_by_median_px": 2591,
+    "removed_by_ria_px": 175,
+    "kept_share": 0.9767742585564102,
+    "kept_with_z": 92485,
+    "coverage_in_kept": 0.795050117772467,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "west": 0,
+     "east": 169
+    }
+   },
+   "holes": {
+    "px": 23841,
+    "share_of_kept": 0.20494988222753296,
+    "patches": 1207,
+    "largest_px": [
+     3958,
+     3007,
+     2045,
+     1415,
+     978
+    ],
+    "patches_ge_1ha": 30,
+    "few_looks_share": 0.00020972274652908854
+   },
+   "gauge": {
+    "planned": "fer2",
+    "nearest": "fer2",
+    "distance_km": 40.27737200428131,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_fer2_2015-01-01_2019-12-31.json",
+     "ioc_fer2_2017-01-01_2023-12-31.json",
+     "ioc_fer2_2023-01-01_2025-12-31.json",
+     "ioc_fer2_2025-09-27_2025-12-31.json"
+    ],
+    "first": "2015-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.7307692307692307,
+    "reads_by_year": {
+     "2022": 0.8095238095238095,
+     "2023": 1.0,
+     "2024": 0.96875,
+     "2025": 0.9130434782608695,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": 0.34357030134521993,
+    "C_minus_Z0_m": 2.22357030134522,
+    "status": "ok",
+    "gauge": "fer2",
+    "gauge_role": "boundary member",
+    "Z0_m": -1.88,
+    "n_scenes_used": 92,
+    "D_missing": 38,
+    "uncertainty_1sigma_m": 0.047,
+    "uncertainty_by_analogy_with": "foz_2016 and eo_2020 (EOT20 + Ferrol2 consensus)"
+   }
+  },
+  "ferrol": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 277,
+     "sea_px": 258,
+     "intertidal_px": 19,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": false,
+     "first_px": 1026,
+     "length_px": 10,
+     "sea_px": 3,
+     "intertidal_px": 7,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": false,
+     "first_px": 1115,
+     "length_px": 4,
+     "sea_px": 0,
+     "intertidal_px": 4,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": false,
+     "first_px": 1120,
+     "length_px": 7,
+     "sea_px": 0,
+     "intertidal_px": 7,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "south",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 264,
+     "sea_px": 178,
+     "intertidal_px": 86,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 262,
+     "sea_px": 243,
+     "intertidal_px": 19,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 277,
+     "length_px": 29,
+     "sea_px": 2,
+     "intertidal_px": 27,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 311,
+     "length_px": 4,
+     "sea_px": 0,
+     "intertidal_px": 4,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 322,
+     "length_px": 296,
+     "sea_px": 254,
+     "intertidal_px": 42,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 793,
+     "length_px": 3,
+     "sea_px": 0,
+     "intertidal_px": 3,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 819,
+     "length_px": 7,
+     "sea_px": 0,
+     "intertidal_px": 7,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 845,
+     "length_px": 60,
+     "sea_px": 51,
+     "intertidal_px": 9,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 916,
+     "length_px": 155,
+     "sea_px": 150,
+     "intertidal_px": 5,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 112189,
+    "median_px": 102355,
+    "kept_px": 86112,
+    "removed_by_median_px": 9834,
+    "removed_by_ria_px": 16243,
+    "kept_share": 0.7675618821809624,
+    "kept_with_z": 45188,
+    "coverage_in_kept": 0.5247584541062802,
+    "open_sea_on_landward_edges_px": {
+     "north": 173,
+     "south": 159,
+     "east": 0
+    }
+   },
+   "holes": {
+    "px": 40924,
+    "share_of_kept": 0.4752415458937198,
+    "patches": 1295,
+    "largest_px": [
+     5468,
+     4966,
+     3572,
+     1857,
+     1500
+    ],
+    "patches_ge_1ha": 52,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "fer2",
+    "nearest": "fer2",
+    "distance_km": 1.953130469450452,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_fer2_2015-01-01_2019-12-31.json",
+     "ioc_fer2_2017-01-01_2023-12-31.json",
+     "ioc_fer2_2023-01-01_2025-12-31.json",
+     "ioc_fer2_2025-09-27_2025-12-31.json"
+    ],
+    "first": "2015-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.7777777777777778,
+    "reads_by_year": {
+     "2022": 0.9375,
+     "2023": 1.0,
+     "2024": 0.9722222222222222,
+     "2025": 0.9444444444444444,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": 0.33589321791231136,
+    "C_minus_Z0_m": 2.215893217912311,
+    "status": "ok",
+    "gauge": "fer2",
+    "gauge_role": "boundary member",
+    "Z0_m": -1.88,
+    "n_scenes_used": 130,
+    "D_missing": 41,
+    "uncertainty_1sigma_m": 0.047,
+    "uncertainty_by_analogy_with": "foz_2016 and eo_2020 (EOT20 + Ferrol2 consensus)"
+   }
+  },
+  "betanzos": {
+   "published": {
+    "published_min": 45,
+    "lines": {
+     "inner ría (Ponte +55) minus mouth (Ares +10), after A Coruña": 45
+    },
+    "note": "Ponte +55 min and Ares +10 min after A Coruña (IHM table): about +45 min inside",
+    "inner_sections_km": [
+     7.255304832720502,
+     10.265437226013978,
+     12.434406922210682
+    ],
+    "inner_applied_min": [
+     0.0,
+     9.26738047505775,
+     13.313130828226518
+    ],
+    "inner_fitted_min": [
+     0.0,
+     9.26738047505775,
+     13.313130828226518
+    ],
+    "inner_boot_range_min": [
+     0.0,
+     23.450904315558667
+    ],
+    "max_applied_min": 13.313130828226518,
+    "max_px_min": 11.0,
+    "within_pm10": false
+   },
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 710,
+     "sea_px": 699,
+     "intertidal_px": 11,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "south",
+     "sea_edge": false,
+     "first_px": 130,
+     "length_px": 28,
+     "sea_px": 0,
+     "intertidal_px": 28,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 13,
+     "sea_px": 1,
+     "intertidal_px": 12,
+     "reaches_mouth": true,
+     "open_sea": false
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 77551,
+    "median_px": 74312,
+    "kept_px": 49430,
+    "removed_by_median_px": 3239,
+    "removed_by_ria_px": 24882,
+    "kept_share": 0.6373870098386868,
+    "kept_with_z": 41372,
+    "coverage_in_kept": 0.836981590127453,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "west": 0,
+     "east": 0
+    }
+   },
+   "holes": {
+    "px": 8058,
+    "share_of_kept": 0.16301840987254704,
+    "patches": 1056,
+    "largest_px": [
+     655,
+     515,
+     353,
+     342,
+     135
+    ],
+    "patches_ge_1ha": 8,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "coru",
+    "nearest": "cor2",
+    "distance_km": 13.870027236814629,
+    "in_boundary": false,
+    "cached_files": [
+     "ioc_coru_2025-09-27_2025-12-31.json"
+    ],
+    "first": null,
+    "last": null,
+    "reads_at_record_scenes": 0.0,
+    "reads_by_year": null
+   },
+   "datum": {
+    "C_m": 0.32576240468089834,
+    "C_minus_Z0_m": null,
+    "status": "ok",
+    "gauge": "fer2",
+    "gauge_role": "non-tidal level only (EOT20-alone rule)",
+    "Z0_m": -1.88,
+    "n_scenes_used": 143,
+    "D_missing": 46,
+    "uncertainty_1sigma_m": 0.055,
+    "uncertainty_by_analogy_with": "villaviciosa_2020 (EOT20 alone, Ferrol2 non-tidal level)"
+   }
+  },
+  "corme": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 972,
+     "sea_px": 941,
+     "intertidal_px": 31,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 944,
+     "sea_px": 932,
+     "intertidal_px": 12,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 59291,
+    "median_px": 55891,
+    "kept_px": 55684,
+    "removed_by_median_px": 3400,
+    "removed_by_ria_px": 207,
+    "kept_share": 0.9391644600360932,
+    "kept_with_z": 46921,
+    "coverage_in_kept": 0.8426298398103584,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "east": 0
+    }
+   },
+   "holes": {
+    "px": 8763,
+    "share_of_kept": 0.15737016018964156,
+    "patches": 1543,
+    "largest_px": [
+     853,
+     808,
+     290,
+     223,
+     197
+    ],
+    "patches_ge_1ha": 13,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "coru",
+    "nearest": "lang",
+    "distance_km": 46.35256560659601,
+    "in_boundary": false,
+    "cached_files": [
+     "ioc_coru_2025-09-27_2025-12-31.json"
+    ],
+    "first": null,
+    "last": null,
+    "reads_at_record_scenes": 0.0,
+    "reads_by_year": null
+   },
+   "datum": {
+    "C_m": 0.3204721630138413,
+    "C_minus_Z0_m": null,
+    "status": "ok",
+    "gauge": "fer2",
+    "gauge_role": "non-tidal level only (EOT20-alone rule)",
+    "Z0_m": -1.88,
+    "n_scenes_used": 106,
+    "D_missing": 25,
+    "uncertainty_1sigma_m": 0.055,
+    "uncertainty_by_analogy_with": "villaviciosa_2020 (EOT20 alone, Ferrol2 non-tidal level)"
+   }
+  },
+  "noia": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 789,
+     "length_px": 422,
+     "sea_px": 396,
+     "intertidal_px": 26,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "east",
+     "sea_edge": false,
+     "first_px": 156,
+     "length_px": 3,
+     "sea_px": 0,
+     "intertidal_px": 3,
+     "reaches_mouth": false,
+     "open_sea": false
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 66198,
+    "median_px": 63131,
+    "kept_px": 62583,
+    "removed_by_median_px": 3067,
+    "removed_by_ria_px": 548,
+    "kept_share": 0.9453910994289858,
+    "kept_with_z": 49281,
+    "coverage_in_kept": 0.78745026604669,
+    "open_sea_on_landward_edges_px": {
+     "north": 0,
+     "south": 0,
+     "east": 0
+    }
+   },
+   "holes": {
+    "px": 13302,
+    "share_of_kept": 0.21254973395331,
+    "patches": 1435,
+    "largest_px": [
+     1889,
+     1104,
+     830,
+     828,
+     496
+    ],
+    "patches_ge_1ha": 14,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "vil2",
+    "nearest": "vil2",
+    "distance_km": 24.59697791353337,
+    "in_boundary": false,
+    "cached_files": [],
+    "first": null,
+    "last": null,
+    "reads_at_record_scenes": 0.0,
+    "reads_by_year": null
+   },
+   "datum": {
+    "C_m": 0.3111530313224929,
+    "C_minus_Z0_m": null,
+    "status": "ok",
+    "gauge": "fer2",
+    "gauge_role": "non-tidal level only (EOT20-alone rule)",
+    "Z0_m": -1.88,
+    "n_scenes_used": 113,
+    "D_missing": 30,
+    "uncertainty_1sigma_m": 0.055,
+    "uncertainty_by_analogy_with": "villaviciosa_2020 (EOT20 alone, Ferrol2 non-tidal level)"
+   }
+  },
+  "tina_menor": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 400,
+     "sea_px": 274,
+     "intertidal_px": 126,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 88,
+     "sea_px": 40,
+     "intertidal_px": 48,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "east",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 112,
+     "sea_px": 71,
+     "intertidal_px": 41,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 18298,
+    "median_px": 15422,
+    "kept_px": 15168,
+    "removed_by_median_px": 2876,
+    "removed_by_ria_px": 254,
+    "kept_share": 0.8289430538856706,
+    "kept_with_z": 10669,
+    "coverage_in_kept": 0.7033887130801688,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "west": 0,
+     "east": 0
+    }
+   },
+   "holes": {
+    "px": 4499,
+    "share_of_kept": 0.29661128691983124,
+    "patches": 527,
+    "largest_px": [
+     658,
+     430,
+     380,
+     154,
+     125
+    ],
+    "patches_ge_1ha": 5,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "san2",
+    "nearest": "san2",
+    "distance_km": 55.677459663917,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_san2_2023-01-01_2025-12-31.json"
+    ],
+    "first": "2023-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.4634146341463415,
+    "reads_by_year": {
+     "2021": 0.0,
+     "2022": 0.0,
+     "2023": 1.0,
+     "2024": 1.0,
+     "2025": 1.0,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": null,
+    "C_minus_Z0_m": 2.93185494875513,
+    "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+    "gauge": "san2",
+    "gauge_role": "boundary member",
+    "Z0_m": null,
+    "n_scenes_used": 56,
+    "D_missing": 67,
+    "uncertainty_1sigma_m": null,
+    "uncertainty_by_analogy_with": null
+   }
+  },
+  "san_vicente": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 661,
+     "sea_px": 581,
+     "intertidal_px": 80,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 89,
+     "sea_px": 67,
+     "intertidal_px": 22,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": false,
+     "first_px": 123,
+     "length_px": 3,
+     "sea_px": 0,
+     "intertidal_px": 3,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "east",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 97,
+     "sea_px": 80,
+     "intertidal_px": 17,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 39764,
+    "median_px": 37287,
+    "kept_px": 37159,
+    "removed_by_median_px": 2477,
+    "removed_by_ria_px": 128,
+    "kept_share": 0.93448848204406,
+    "kept_with_z": 32245,
+    "coverage_in_kept": 0.8677574746360236,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "west": 0,
+     "east": 80
+    }
+   },
+   "holes": {
+    "px": 4914,
+    "share_of_kept": 0.13224252536397643,
+    "patches": 488,
+    "largest_px": [
+     2175,
+     206,
+     169,
+     154,
+     115
+    ],
+    "patches_ge_1ha": 5,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "san2",
+    "nearest": "san2",
+    "distance_km": 50.188409800705934,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_san2_2023-01-01_2025-12-31.json"
+    ],
+    "first": "2023-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.452991452991453,
+    "reads_by_year": {
+     "2021": 0.0,
+     "2022": 0.0,
+     "2023": 1.0,
+     "2024": 1.0,
+     "2025": 1.0,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": null,
+    "C_minus_Z0_m": 2.931736783416315,
+    "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+    "gauge": "san2",
+    "gauge_role": "boundary member",
+    "Z0_m": null,
+    "n_scenes_used": 51,
+    "D_missing": 66,
+    "uncertainty_1sigma_m": null,
+    "uncertainty_by_analogy_with": null
+   }
+  },
+  "santander": {
+   "published": {
+    "published_min": 20,
+    "lines": {
+     "Maura +9 after Promontorio": 9,
+     "Astillero +20 after Promontorio": 20
+    },
+    "note": "Maura +9 min and Astillero +20 min after Promontorio, the gauge of the boundary (Derrotero); the v3 production (2023-2025, 51 scenes) fitted 0 there",
+    "inner_sections_km": [
+     7.420163773909301,
+     9.921646096690711,
+     12.862367235014643
+    ],
+    "inner_applied_min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "inner_fitted_min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "inner_boot_range_min": [
+     0.0,
+     2.3066587996612524
+    ],
+    "max_applied_min": 0.0,
+    "max_px_min": 0.0,
+    "within_pm10": false
+   },
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 19,
+     "sea_px": 13,
+     "intertidal_px": 6,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 28,
+     "length_px": 5,
+     "sea_px": 0,
+     "intertidal_px": 5,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 51,
+     "length_px": 212,
+     "sea_px": 204,
+     "intertidal_px": 8,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 350,
+     "length_px": 23,
+     "sea_px": 2,
+     "intertidal_px": 21,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 495,
+     "length_px": 3,
+     "sea_px": 0,
+     "intertidal_px": 3,
+     "reaches_mouth": false,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 762,
+     "length_px": 870,
+     "sea_px": 847,
+     "intertidal_px": 23,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "west",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 41,
+     "sea_px": 36,
+     "intertidal_px": 5,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "east",
+     "sea_edge": false,
+     "first_px": 0,
+     "length_px": 23,
+     "sea_px": 19,
+     "intertidal_px": 4,
+     "reaches_mouth": true,
+     "open_sea": false
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 120381,
+    "median_px": 114358,
+    "kept_px": 101505,
+    "removed_by_median_px": 6023,
+    "removed_by_ria_px": 12853,
+    "kept_share": 0.8431978468362947,
+    "kept_with_z": 90726,
+    "coverage_in_kept": 0.8938081867888281,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "west": 34,
+     "east": 19
+    }
+   },
+   "holes": {
+    "px": 10779,
+    "share_of_kept": 0.10619181321117187,
+    "patches": 596,
+    "largest_px": [
+     928,
+     805,
+     695,
+     653,
+     461
+    ],
+    "patches_ge_1ha": 22,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "san2",
+    "nearest": "san2",
+    "distance_km": 4.673796993987122,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_san2_2023-01-01_2025-12-31.json"
+    ],
+    "first": "2023-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.5151515151515151,
+    "reads_by_year": {
+     "2021": 0.0,
+     "2022": 0.0,
+     "2023": 1.0,
+     "2024": 1.0,
+     "2025": 1.0,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": null,
+    "C_minus_Z0_m": 2.9269025080817217,
+    "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+    "gauge": "san2",
+    "gauge_role": "boundary member",
+    "Z0_m": null,
+    "n_scenes_used": 50,
+    "D_missing": 49,
+    "uncertainty_1sigma_m": null,
+    "uncertainty_by_analogy_with": null
+   }
+  },
+  "mogro": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 425,
+     "sea_px": 413,
+     "intertidal_px": 12,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 436,
+     "length_px": 4,
+     "sea_px": 0,
+     "intertidal_px": 4,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 445,
+     "length_px": 96,
+     "sea_px": 77,
+     "intertidal_px": 19,
+     "reaches_mouth": true,
+     "open_sea": false
+    },
+    {
+     "edge": "west",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 322,
+     "sea_px": 319,
+     "intertidal_px": 3,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 21596,
+    "median_px": 20993,
+    "kept_px": 19732,
+    "removed_by_median_px": 603,
+    "removed_by_ria_px": 1261,
+    "kept_share": 0.9136877199481386,
+    "kept_with_z": 15312,
+    "coverage_in_kept": 0.7759983782688019,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "east": 0
+    }
+   },
+   "holes": {
+    "px": 4420,
+    "share_of_kept": 0.22400162173119806,
+    "patches": 147,
+    "largest_px": [
+     1702,
+     1386,
+     513,
+     136,
+     98
+    ],
+    "patches_ge_1ha": 4,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "san2",
+    "nearest": "san2",
+    "distance_km": 13.162540248267481,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_san2_2023-01-01_2025-12-31.json"
+    ],
+    "first": "2023-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.5405405405405406,
+    "reads_by_year": {
+     "2021": 0.0,
+     "2022": 0.0,
+     "2023": 1.0,
+     "2024": 1.0,
+     "2025": 0.9629629629629629,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": null,
+    "C_minus_Z0_m": 2.935130263883781,
+    "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+    "gauge": "san2",
+    "gauge_role": "boundary member",
+    "Z0_m": null,
+    "n_scenes_used": 58,
+    "D_missing": 53,
+    "uncertainty_1sigma_m": null,
+    "uncertainty_by_analogy_with": null
+   }
+  },
+  "santona_wide": {
+   "published": null,
+   "edges": [
+    {
+     "edge": "north",
+     "sea_edge": true,
+     "first_px": 362,
+     "length_px": 944,
+     "sea_px": 926,
+     "intertidal_px": 18,
+     "reaches_mouth": true,
+     "open_sea": true
+    },
+    {
+     "edge": "east",
+     "sea_edge": true,
+     "first_px": 0,
+     "length_px": 728,
+     "sea_px": 719,
+     "intertidal_px": 9,
+     "reaches_mouth": true,
+     "open_sea": true
+    }
+   ],
+   "cleaned": {
+    "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+    "module": "est10_mask.py",
+    "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+    "mask_px": 131519,
+    "median_px": 127365,
+    "kept_px": 125277,
+    "removed_by_median_px": 4154,
+    "removed_by_ria_px": 2088,
+    "kept_share": 0.9525391768489724,
+    "kept_with_z": 116681,
+    "coverage_in_kept": 0.9313840529386879,
+    "open_sea_on_landward_edges_px": {
+     "south": 0,
+     "west": 0
+    }
+   },
+   "holes": {
+    "px": 8596,
+    "share_of_kept": 0.06861594706131213,
+    "patches": 951,
+    "largest_px": [
+     879,
+     519,
+     344,
+     337,
+     328
+    ],
+    "patches_ge_1ha": 14,
+    "few_looks_share": 0.0
+   },
+   "gauge": {
+    "planned": "san2",
+    "nearest": "san2",
+    "distance_km": 25.84860816586529,
+    "in_boundary": true,
+    "cached_files": [
+     "ioc_san2_2023-01-01_2025-12-31.json"
+    ],
+    "first": "2023-01-01T00:01:00",
+    "last": "2026-01-01T00:00:00",
+    "reads_at_record_scenes": 0.6022727272727273,
+    "reads_by_year": {
+     "2022": 0.0,
+     "2023": 1.0,
+     "2024": 1.0,
+     "2025": 0.9782608695652174,
+     "2026": 0.0
+    }
+   },
+   "datum": {
+    "C_m": null,
+    "C_minus_Z0_m": 2.932990753174534,
+    "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+    "gauge": "san2",
+    "gauge_role": "boundary member",
+    "Z0_m": null,
+    "n_scenes_used": 104,
+    "D_missing": 72,
+    "uncertainty_1sigma_m": null,
+    "uncertainty_by_analogy_with": null
+   }
+  }
+ },
+ "holes": [
+  {
+   "site": "ortigueira",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 5,
+   "share": 0.00020972274652908854,
+   "median_wet": 0.25,
+   "median_looks": 4.0
+  },
+  {
+   "site": "ortigueira",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 15307,
+   "share": 0.6420452162241517,
+   "median_wet": 0.9765625,
+   "median_looks": 128.0
+  },
+  {
+   "site": "ortigueira",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 3850,
+   "share": 0.16148651482739818,
+   "median_wet": 0.12,
+   "median_looks": 126.0
+  },
+  {
+   "site": "ortigueira",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 4679,
+   "share": 0.19625854620192107,
+   "median_wet": 0.33076923076923076,
+   "median_looks": 127.0
+  },
+  {
+   "site": "ortigueira",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "ortigueira",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 11715,
+   "share": 0.12666918959831325,
+   "median_wet": 0.9076923076923077,
+   "median_looks": 128.0
+  },
+  {
+   "site": "ortigueira",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 6931,
+   "share": 0.07494188246742715,
+   "median_wet": 0.16129032258064516,
+   "median_looks": 127.0
+  },
+  {
+   "site": "ortigueira",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 73839,
+   "share": 0.7983889279342596,
+   "median_wet": 0.3877551020408163,
+   "median_looks": 128.0
+  },
+  {
+   "site": "ferrol",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "ferrol",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 30502,
+   "share": 0.7453328120418337,
+   "median_wet": 0.9585798816568047,
+   "median_looks": 169.0
+  },
+  {
+   "site": "ferrol",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 3302,
+   "share": 0.0806861499364676,
+   "median_wet": 0.1242603550295858,
+   "median_looks": 168.0
+  },
+  {
+   "site": "ferrol",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 7120,
+   "share": 0.17398103802169876,
+   "median_wet": 0.4470588235294118,
+   "median_looks": 168.0
+  },
+  {
+   "site": "ferrol",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "ferrol",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 17072,
+   "share": 0.3777994157740993,
+   "median_wet": 0.9289940828402367,
+   "median_looks": 169.0
+  },
+  {
+   "site": "ferrol",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 1639,
+   "share": 0.036270691333982474,
+   "median_wet": 0.15337423312883436,
+   "median_looks": 166.0
+  },
+  {
+   "site": "ferrol",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 26477,
+   "share": 0.5859298928919182,
+   "median_wet": 0.5411764705882353,
+   "median_looks": 167.0
+  },
+  {
+   "site": "betanzos",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "betanzos",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 4086,
+   "share": 0.5070737155621743,
+   "median_wet": 0.9095744680851063,
+   "median_looks": 187.0
+  },
+  {
+   "site": "betanzos",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 674,
+   "share": 0.08364358401588483,
+   "median_wet": 0.1366120218579235,
+   "median_looks": 186.0
+  },
+  {
+   "site": "betanzos",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 3298,
+   "share": 0.4092827004219409,
+   "median_wet": 0.5668449197860963,
+   "median_looks": 187.0
+  },
+  {
+   "site": "betanzos",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "betanzos",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 11892,
+   "share": 0.2874407812046795,
+   "median_wet": 0.898936170212766,
+   "median_looks": 186.0
+  },
+  {
+   "site": "betanzos",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 2290,
+   "share": 0.05535144542202456,
+   "median_wet": 0.15135135135135136,
+   "median_looks": 185.0
+  },
+  {
+   "site": "betanzos",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 27190,
+   "share": 0.657207773373296,
+   "median_wet": 0.5652173913043478,
+   "median_looks": 186.0
+  },
+  {
+   "site": "corme",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "corme",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 7100,
+   "share": 0.8102248088554148,
+   "median_wet": 0.9230769230769231,
+   "median_looks": 129.0
+  },
+  {
+   "site": "corme",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 295,
+   "share": 0.03366427022709118,
+   "median_wet": 0.13445378151260504,
+   "median_looks": 119.0
+  },
+  {
+   "site": "corme",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 1368,
+   "share": 0.156110920917494,
+   "median_wet": 0.6115702479338843,
+   "median_looks": 122.0
+  },
+  {
+   "site": "corme",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "corme",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 17813,
+   "share": 0.3796381151296861,
+   "median_wet": 0.9140625,
+   "median_looks": 126.0
+  },
+  {
+   "site": "corme",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 3143,
+   "share": 0.06698493211994629,
+   "median_wet": 0.15126050420168066,
+   "median_looks": 120.0
+  },
+  {
+   "site": "corme",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 25965,
+   "share": 0.5533769527503677,
+   "median_wet": 0.5289256198347108,
+   "median_looks": 122.0
+  },
+  {
+   "site": "noia",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "noia",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 6593,
+   "share": 0.4956397534205383,
+   "median_wet": 0.9496402877697842,
+   "median_looks": 142.0
+  },
+  {
+   "site": "noia",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 605,
+   "share": 0.045481882423695684,
+   "median_wet": 0.14285714285714285,
+   "median_looks": 140.0
+  },
+  {
+   "site": "noia",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 6104,
+   "share": 0.45887836415576605,
+   "median_wet": 0.5422535211267606,
+   "median_looks": 142.0
+  },
+  {
+   "site": "noia",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "noia",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 14715,
+   "share": 0.29859377853533814,
+   "median_wet": 0.9295774647887324,
+   "median_looks": 142.0
+  },
+  {
+   "site": "noia",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 2033,
+   "share": 0.041253221322619264,
+   "median_wet": 0.1510791366906475,
+   "median_looks": 141.0
+  },
+  {
+   "site": "noia",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 32533,
+   "share": 0.6601530001420426,
+   "median_wet": 0.5211267605633803,
+   "median_looks": 141.0
+  },
+  {
+   "site": "tina_menor",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "tina_menor",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 3544,
+   "share": 0.7877306068015114,
+   "median_wet": 0.9105691056910569,
+   "median_looks": 123.0
+  },
+  {
+   "site": "tina_menor",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 179,
+   "share": 0.03978661924872194,
+   "median_wet": 0.16101694915254236,
+   "median_looks": 118.0
+  },
+  {
+   "site": "tina_menor",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 776,
+   "share": 0.1724827739497666,
+   "median_wet": 0.5,
+   "median_looks": 121.0
+  },
+  {
+   "site": "tina_menor",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "tina_menor",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 3260,
+   "share": 0.30555815915268536,
+   "median_wet": 0.9024390243902439,
+   "median_looks": 122.0
+  },
+  {
+   "site": "tina_menor",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 384,
+   "share": 0.0359921267222795,
+   "median_wet": 0.1652892561983471,
+   "median_looks": 120.0
+  },
+  {
+   "site": "tina_menor",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 7025,
+   "share": 0.6584497141250352,
+   "median_wet": 0.44166666666666665,
+   "median_looks": 122.0
+  },
+  {
+   "site": "san_vicente",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "san_vicente",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 3526,
+   "share": 0.7175417175417176,
+   "median_wet": 0.8956521739130435,
+   "median_looks": 115.0
+  },
+  {
+   "site": "san_vicente",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 274,
+   "share": 0.05575905575905576,
+   "median_wet": 0.15136455525606468,
+   "median_looks": 114.5
+  },
+  {
+   "site": "san_vicente",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 1114,
+   "share": 0.2266992266992267,
+   "median_wet": 0.4008547008547009,
+   "median_looks": 116.0
+  },
+  {
+   "site": "san_vicente",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "san_vicente",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 3912,
+   "share": 0.12132113505969917,
+   "median_wet": 0.8867924528301887,
+   "median_looks": 115.0
+  },
+  {
+   "site": "san_vicente",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 5771,
+   "share": 0.17897348426112575,
+   "median_wet": 0.1623931623931624,
+   "median_looks": 116.0
+  },
+  {
+   "site": "san_vicente",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 22562,
+   "share": 0.6997053806791751,
+   "median_wet": 0.36323411102172165,
+   "median_looks": 115.0
+  },
+  {
+   "site": "santander",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "santander",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 4176,
+   "share": 0.3874199833008628,
+   "median_wet": 0.9270833333333334,
+   "median_looks": 97.0
+  },
+  {
+   "site": "santander",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 1591,
+   "share": 0.14760181835049632,
+   "median_wet": 0.14285714285714285,
+   "median_looks": 98.0
+  },
+  {
+   "site": "santander",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 5012,
+   "share": 0.4649781983486409,
+   "median_wet": 0.46464646464646464,
+   "median_looks": 98.0
+  },
+  {
+   "site": "santander",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "santander",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 12253,
+   "share": 0.1350550007715539,
+   "median_wet": 0.8673469387755102,
+   "median_looks": 98.0
+  },
+  {
+   "site": "santander",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 5206,
+   "share": 0.05738156647488041,
+   "median_wet": 0.16326530612244897,
+   "median_looks": 97.0
+  },
+  {
+   "site": "santander",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 73267,
+   "share": 0.8075634327535657,
+   "median_wet": 0.48936170212765956,
+   "median_looks": 97.0
+  },
+  {
+   "site": "mogro",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "mogro",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 2195,
+   "share": 0.49660633484162897,
+   "median_wet": 0.9166666666666666,
+   "median_looks": 108.0
+  },
+  {
+   "site": "mogro",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 359,
+   "share": 0.08122171945701358,
+   "median_wet": 0.14414414414414414,
+   "median_looks": 108.0
+  },
+  {
+   "site": "mogro",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 1866,
+   "share": 0.42217194570135747,
+   "median_wet": 0.6116504854368932,
+   "median_looks": 105.0
+  },
+  {
+   "site": "mogro",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "mogro",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 2651,
+   "share": 0.17313218390804597,
+   "median_wet": 0.87,
+   "median_looks": 110.0
+  },
+  {
+   "site": "mogro",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 1158,
+   "share": 0.07562695924764891,
+   "median_wet": 0.17117117117117117,
+   "median_looks": 110.0
+  },
+  {
+   "site": "mogro",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 11503,
+   "share": 0.7512408568443051,
+   "median_wet": 0.4594594594594595,
+   "median_looks": 111.0
+  },
+  {
+   "site": "santona_wide",
+   "group": "holes",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "santona_wide",
+   "group": "holes",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 2605,
+   "share": 0.30304792926942764,
+   "median_wet": 0.9207317073170732,
+   "median_looks": 166.0
+  },
+  {
+   "site": "santona_wide",
+   "group": "holes",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 1576,
+   "share": 0.18334108887854816,
+   "median_wet": 0.14373128742514968,
+   "median_looks": 166.0
+  },
+  {
+   "site": "santona_wide",
+   "group": "holes",
+   "cls": "mixed, fit rejected",
+   "px": 4415,
+   "share": 0.5136109818520243,
+   "median_wet": 0.4418604651162791,
+   "median_looks": 166.0
+  },
+  {
+   "site": "santona_wide",
+   "group": "with z",
+   "cls": "under 8 looks",
+   "px": 0,
+   "share": 0.0,
+   "median_wet": NaN,
+   "median_looks": NaN
+  },
+  {
+   "site": "santona_wide",
+   "group": "with z",
+   "cls": "mostly water (>= 0.8 wet)",
+   "px": 8609,
+   "share": 0.07378236388100891,
+   "median_wet": 0.8703703703703703,
+   "median_looks": 170.0
+  },
+  {
+   "site": "santona_wide",
+   "group": "with z",
+   "cls": "mostly dry (<= 0.2 wet)",
+   "px": 8654,
+   "share": 0.0741680307847893,
+   "median_wet": 0.1588235294117647,
+   "median_looks": 167.0
+  },
+  {
+   "site": "santona_wide",
+   "group": "with z",
+   "cls": "mixed, fit rejected",
+   "px": 99418,
+   "share": 0.8520496053342018,
+   "median_wet": 0.4311377245508982,
+   "median_looks": 172.0
+  }
+ ],
+ "inputs": {
+  "results/est10/products_ortigueira_10m/v3_production.json": "ec945fe3121acab4ae5090c2764cb86435df15738b82cb445d4901e978687be2",
+  "results/est10/products_ortigueira_10m/est10_checks.json": "610b47c32c41e1c3e170e60915812fe0bf9acfd6b6d5d56349d2649a8ae775cf",
+  "results/est10/products_ortigueira_10m/datum_nmma.json": "35645bdcbf758bed0044381d7651f5a54c986a33375f4d88bb21fa9391cd9cb3",
+  "results/est10/products_ortigueira_10m/marea_eot20_g1/result.json": "facc650283e421ea29f99e8d53099693afea356b2332634b8eaa7c3e25d2c13a",
+  "results/est10/products_ferrol_10m/v3_production.json": "842fe9dabe9bf1134c38d5076278823d8ac8d75d942ec72422c8a94d6d136793",
+  "results/est10/products_ferrol_10m/est10_checks.json": "b59d89525f7d3b77d6d601b022aee7646fb32945e4174006d82511e6d0f83998",
+  "results/est10/products_ferrol_10m/datum_nmma.json": "8ab443133eb0bec26355507638151f63bbb233b4a7f9c9d8a696a35d5b6ce23a",
+  "results/est10/products_ferrol_10m/marea_eot20_g1/result.json": "31a8971e7458e68e4b30ca821a9ad4de2c5a561d989cfc4dad3fcb1d46d8c41d",
+  "results/est10/products_betanzos_10m/v3_production.json": "c39f29963fed6ff1d32ca09c8bd3297853aae4910525d5a4ea2bed8928587363",
+  "results/est10/products_betanzos_10m/est10_checks.json": "d6ebb361d1bbff3e160ffd199d72a66586cfb1f82cd6dd6b611c1249902847dc",
+  "results/est10/products_betanzos_10m/datum_nmma.json": "7c1650062dd56a556168c80a250f9b7cd310311ec7a169a75e5ec92bc48eacb9",
+  "results/est10/products_betanzos_10m/marea_eot20_g0/result.json": "7101a51e83128d2b2dc2d0456c9332a54f923684812da56a47f03fbcf0f1b3a7",
+  "results/est10/products_corme_10m/v3_production.json": "52c56964f3f0454ae66224975ee7d3edb27be5a0e06b0b29af9491ab8c8b9fd6",
+  "results/est10/products_corme_10m/est10_checks.json": "1ef6ae54068f95f76b67745e66a825f88e0ba01bbfb2d3396a7886934e577204",
+  "results/est10/products_corme_10m/datum_nmma.json": "e4a726e0d83c8ca9c9e14eefae3cccfc92b32bd5ac7c486d4881d9b09dc89ae0",
+  "results/est10/products_corme_10m/marea_eot20_g0/result.json": "072b7f267721e8eb75cb30d87631a4b45f31c3e638d904c3e6f1e24ff41cad2b",
+  "results/est10/products_noia_10m/v3_production.json": "db7e4a547d54db684c06034744099c29e5ad4e304d5e1c23a258f83d9bfcf2dd",
+  "results/est10/products_noia_10m/est10_checks.json": "bc5db1566157934e1130e0ef4cdc37989ad022a15047667523294090d4a4dc21",
+  "results/est10/products_noia_10m/datum_nmma.json": "3e83359dc0baf4acb7706ad2f5975ea7505349fb83332f079c43c1fd50ee12b0",
+  "results/est10/products_noia_10m/marea_eot20_g0/result.json": "e56d23243b9f68b8f7cdd88a71368b4fdd40c5be7dc8469a19476e45db68d24d",
+  "results/est10/products_tina_menor_10m/v3_production.json": "2a7fa1341f92af4699236243301651c6ffd0f886532f16b21bdf78ba78a9d01a",
+  "results/est10/products_tina_menor_10m/est10_checks.json": "2a1c6a565602058677a10d6e3cf3d57730a839c22a7bac3af2d8a86b3178e6d8",
+  "results/est10/products_tina_menor_10m/datum_nmma.json": "1db762d5379adfb5c60291a9439bb5aa91e081ef3cf7422d0db16097272c2192",
+  "results/est10/products_tina_menor_10m/marea_eot20_g1/result.json": "78945f3971b5aa47fa5d743a337c7daff624f849a9809efddc3a672772086b85",
+  "results/est10/products_san_vicente_10m/v3_production.json": "bb1367413a33a3dbaa3b5e00675b2d12985f99cf0bb9139aeb6c1adde0ded754",
+  "results/est10/products_san_vicente_10m/est10_checks.json": "4cc3d12c25a90a2e866a50a9dd7d06460bd78c210fdbbaab95a8e1af741d87b3",
+  "results/est10/products_san_vicente_10m/datum_nmma.json": "4c752a1a28a426a50ac2a1286867a29b8ceb8f368a833497e6ae78cabc7490b1",
+  "results/est10/products_san_vicente_10m/marea_eot20_g1/result.json": "2d58f7e35aeb1a8469d7efa16be1a24e1081ac9f9890f6daecefb49bf151d12a",
+  "results/est10/products_santander_10m/v3_production.json": "08caf522a5f0765e16804753f858af62345002d1b1d75b0e40d229bd35055969",
+  "results/est10/products_santander_10m/est10_checks.json": "362b5f97cd75c97583b07ad2265d60bb595c59589d4f48d9d928ee80f1c73965",
+  "results/est10/products_santander_10m/datum_nmma.json": "f9cd1cedf83385b3c210cb28eff10e493abf957a939d49fa55775ea70a989ab7",
+  "results/est10/products_santander_10m/marea_eot20_g1/result.json": "1f60189c9700efa07738fccc9a50879ae088351b86278faafd50a8fbafbbd4e4",
+  "results/est10/products_mogro_10m/v3_production.json": "9320f292e68b0951f063d624d866099a274f197d5c41cbe2d885bb1b1e4a8851",
+  "results/est10/products_mogro_10m/est10_checks.json": "8ef6ff43e40b63b5506947520a0c9a0593a5dbf9ec8d8a44b0e70690db168f1c",
+  "results/est10/products_mogro_10m/datum_nmma.json": "bb7dc85627ac2fda5f587d7c61423012c6708a6a8ec0717801b55f67afd61740",
+  "results/est10/products_mogro_10m/marea_eot20_g1/result.json": "91405864bf771589a8c4ba1d8ccb0dd9e449a7ac65ab51d8da7447a031b6a222",
+  "results/est10/products_santona_wide_10m/v3_production.json": "ee7424c1b09df95f0b86843577fd14a7298017fd56bf86f21a3335741390c070",
+  "results/est10/products_santona_wide_10m/est10_checks.json": "26622c98d62e7f82fefbfade7cca96b21edf66150914532b75cd2bd6cc6372f7",
+  "results/est10/products_santona_wide_10m/datum_nmma.json": "9eb09768a76b0a5aa711f1c0666d93328ad95dbc0cc25c27d48cbb6745edd3d6",
+  "results/est10/products_santona_wide_10m/marea_eot20_g1/result.json": "8f8ff2e871cde040f85ca792575426bb873acfdfdbd5544970e9b853c99cf26d"
+ }
+}

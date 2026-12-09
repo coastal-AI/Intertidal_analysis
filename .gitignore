@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Run-time data: Zarr stores, maps, executed notebooks and logs (1_codigo/data/ by default)
+1_codigo/data/
+*.zarr/
+*.nc
+
+# Large inputs that are never versioned: tide model files and tide-gauge caches
+tide_models/
+gauges/
+
+# Credentials: openEO keeps its tokens outside the repository; never copy them in
+.env
+*.token
+*.pem
+id_rsa*
+id_ed25519*

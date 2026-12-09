@@ -1,0 +1,167 @@
+{
+ "what": "The datum constant C of the est10 corme production (results/est10/products_corme_10m/marea_eot20_g0): z_NMMA = z_level + C, in m above NMMA (REDNAP, mean sea level at Alicante)",
+ "rule": "experiments/v3/datum_nmma.py, unchanged (zero_of_scenes, villaviciosa_zero, mean_25h, Z0, MSL2011_NMMA, FER2_MSL2011): zero_k = Z0 + 0.5 D_k + 0.5 med where the gauge reads at scene k and Z0 + D_k where it does not; for an EOT20-alone level zero_k = 0.288 + (D_k - 2.161), D_k at Ferrol2; D_k the 25-h mean of the gauge (m above its CERO REDMAR) minus EOT20 at the box centroid around scene k (NaN under 80 % of the 5-min steps); C is the mean of zero_k over the scenes; the production has one window, its record",
+ "status": "ok",
+ "production": {
+  "folder": "results/est10/products_corme_10m/marea_eot20_g0",
+  "record_n": 131,
+  "first": "2021-01-02",
+  "last": "2026-10-13",
+  "level": "EOT20 alone",
+  "boundary": "EOT20",
+  "eot20_point_lat_lon": [
+   43.25000000000001,
+   -8.95
+  ],
+  "overpass": "results/est10/products_corme_10m/overpass_times.json"
+ },
+ "gauge": "fer2",
+ "gauge_role": "non-tidal level only (EOT20-alone rule)",
+ "gauge_distance_km": 62.035387444544966,
+ "Z0_m": -1.88,
+ "median_subtracted_m": null,
+ "msl2011_nmma_m": 0.288,
+ "fer2_msl2011_m": 2.161,
+ "C_m": 0.3204721630138413,
+ "C_minus_Z0_m": null,
+ "n_scenes_used": 106,
+ "D_missing": 25,
+ "gauge_at_scene": 0.0,
+ "scenes_without_D": [
+  {
+   "date": "2022-01-12",
+   "window_share": 0.0
+  },
+  {
+   "date": "2024-07-05",
+   "window_share": 0.6287625418060201
+  },
+  {
+   "date": "2026-01-31",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-02-25",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-12",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-17",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-22",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-24",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-27",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-01",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-03",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-06",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-11",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-05-26",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-05-31",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-22",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-02",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-05",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-08-11",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-03",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-13",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-20",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-23",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-10-13",
+   "window_share": 0.0
+  }
+ ],
+ "spread": {
+  "sd_scene_zero_m": 0.07179192916312487,
+  "se_mean_m": 0.0069730485827497355,
+  "bootstrap_95_m": [
+   0.3067918618874468,
+   0.33411071720075014
+  ],
+  "n_boot": 20000,
+  "seed": 20261123,
+  "of": "zero_m",
+  "by_year": {
+   "2021": {
+    "mean_m": 0.3163528578715095,
+    "n": 20
+   },
+   "2022": {
+    "mean_m": 0.2848225232490879,
+    "n": 18
+   },
+   "2023": {
+    "mean_m": 0.32382427294126886,
+    "n": 20
+   },
+   "2024": {
+    "mean_m": 0.3477197960145578,
+    "n": 21
+   },
+   "2025": {
+    "mean_m": 0.3236142788304562,
+    "n": 27
+   }
+  }
+ },
+ "uncertainty_1sigma_m": 0.055,
+ "uncertainty_by_analogy_with": "villaviciosa_2020 (EOT20 alone, Ferrol2 non-tidal level)"
+}

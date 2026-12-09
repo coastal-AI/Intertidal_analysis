@@ -1,0 +1,14 @@
+{
+ "note": "post hoc, not registered; asked 2026-12-04 after the registered scores were seen",
+ "rule": "3 km bands from the farthest outwards until 30 headline px in 20 blocks of 500 m",
+ "inputs": [
+  "elbe/intl_elbe_n75_pixels.npz",
+  "ems/intl_ems_n75_pixels.npz",
+  "oosterschelde/intl_oosterschelde_n75_pixels.npz",
+  "sf_bay_south/intl_sf_bay_south_n75_pixels.npz",
+  "tauranga/intl_tauranga_n75_pixels.npz",
+  "western_scheldt/intl_western_scheldt_n75_pixels.npz"
+ ],
+ "resamples": 2000,
+ "seed": 20261129
+}

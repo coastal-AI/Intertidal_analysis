@@ -1,0 +1,83 @@
+{
+ "what": "The datum constant C of the est10 san_vicente production (results/est10/products_san_vicente_10m/marea_eot20_g1): z_NMMA = z_level + C, in m above NMMA (REDNAP, mean sea level at Alicante)",
+ "decision": "first author, 2026-11-24: pass the tide-model datum to NMMA as at the other sites",
+ "rule": "experiments/v3/datum_nmma.py for a gauge whose only tie to NMMA is of 1998 (as Villaviciosa): the gauge 2011 mean is put at the coast REDNAP-tied mean sea level of 2011, MSL2011_NMMA; Z0_eff = MSL2011_NMMA - (the gauge 2011 mean above its CERO REDMAR); C = Z0_eff + (C - Z0), C - Z0 the mean over the record scenes of 0.5 D_k + 0.5 med (gauge reading) or D_k, from datum_nmma.json",
+ "gauge": "san2",
+ "sheet": {
+  "station": "Santander2 (REDMAR 3109; IOC san2)",
+  "benchmark": "NGU84 (Puerto Chico, gauge hut)",
+  "url": "https:/3109.pdf",
+  "file": "results/est10/datum_cantabria/sources/3109.pdf",
+  "nmma_below_bm": 3.851,
+  "nmma_year": 1998,
+  "chart_datum_below_bm": 5.906,
+  "chart_datum_year": 2013,
+  "cero_redmar_below_bm": 6.306,
+  "cero_redmar_year": 1992,
+  "msl2011_above_cero": 2.846
+ },
+ "ign_sheet": {
+  "rednap": "24234001",
+  "name": "NGU-84",
+  "status": "PENDIENTE DE NIVELACIÓN",
+  "previous": "23234001 NGAB-Mareógrafo",
+  "url": "https:/24234001.pdf",
+  "file": "results/est10/datum_cantabria/sources/ign_24234001.pdf"
+ },
+ "read_on": "2026-11-24",
+ "msl2011_nmma_m": 0.288,
+ "Z0_eff_m": -2.5580000000000003,
+ "C_minus_Z0_m": 2.931736783416315,
+ "C_m": 0.37373678341631456,
+ "n_scenes_used": 51,
+ "record_n": 117,
+ "D_missing": 66,
+ "level": "0.5 EOT20 + 0.5 (G - med) where the gauge reads within 1 h, EOT20 alone elsewhere",
+ "gauge_at_scene": 0.452991452991453,
+ "spread": {
+  "sd_scene_zero_m": 0.04392773758744452,
+  "se_mean_m": 0.006151113608010717,
+  "bootstrap_95_m": [
+   0.361921589282745,
+   0.38602930183629436
+  ],
+  "by_year": {
+   "2023": {
+    "mean_m": 0.37738335260216793,
+    "n": 17
+   },
+   "2024": {
+    "mean_m": 0.36794683050305155,
+    "n": 13
+   },
+   "2025": {
+    "mean_m": 0.3743690554026431,
+    "n": 21
+   }
+  }
+ },
+ "sensitivity": {
+  "tie_1998": {
+   "Z0_m": -2.455,
+   "C_m": 0.47673678341631476,
+   "delta_m": 0.1030000000000002,
+   "note": "the gauge own tie: NMMA 3.851 m and CERO REDMAR 6.306 m below NGU84"
+  },
+  "bilbao3_msl2011": {
+   "Z0_m": -2.5500000000000003,
+   "C_m": 0.38173678341631456,
+   "delta_m": 0.008000000000000007,
+   "note": "Bilbao3 2011 mean (+0.296 m NMMA) in place of the coast 0.288 m"
+  }
+ },
+ "uncertainty_1sigma_m": 0.055,
+ "uncertainty_basis": "by analogy with villaviciosa_2020 in experiments/v3/datum_nmma.py (its zero rests on the same assumption, the coast 2011 mean instead of its gauge 1998 tie); not measured here",
+ "inputs": {
+  "results/est10/products_san_vicente_10m/datum_nmma.json": "4c752a1a28a426a50ac2a1286867a29b8ceb8f368a833497e6ae78cabc7490b1",
+  "results/est10/products_san_vicente_10m/datum_nmma_scenes.csv": "d5f224a296de4562c460223275f3fc33148857ead348b9f1693d45110d217df0",
+  "results/est10/datum_cantabria/sources/3109.pdf": "d8de79fd5e3dc9ae0edbe7c39eb5202cbea8594069fd4d06a104d531342e02fb",
+  "results/est10/datum_cantabria/sources/ign_24234001.pdf": "ba7f98e761258639c1418ce58975643bbbadda08c633b7296869f4dd1c43b526"
+ },
+ "notebook": "notebooks/validation/est10_datum_cantabria.ipynb",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e"
+}

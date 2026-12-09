@@ -1,0 +1,245 @@
+{
+ "site": "betanzos",
+ "product": "results/est10/products_betanzos_10m/marea_eot20_g0",
+ "boundary": "EOT20",
+ "boundary_tag": "eot20_g0",
+ "mouth_side": "north",
+ "box": {
+  "west": -8.3,
+  "south": 43.265,
+  "east": -8.17,
+  "north": 43.4
+ },
+ "counts": {
+  "cube_scenes": 762,
+  "usable_dates": 189,
+  "record_scenes": 189,
+  "record_first": "2022-01-12",
+  "record_last": "2026-11-06",
+  "mask_px": 77551,
+  "pipeline_mask_px": 82824,
+  "px_with_z": 48009,
+  "coverage": 0.619063583964101,
+  "area_with_z_km2": 4.8009,
+  "level_range_m": [
+   -1.7459508180618286,
+   1.227394461631775
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   1.31,
+   5.143086578651023,
+   7.255304832720502,
+   10.265437226013978,
+   12.434406922210682
+  ],
+  "px_per_section": [
+   12417,
+   10333,
+   16728,
+   8568,
+   2597
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   0.0,
+   9.26738047505775,
+   13.313130828226518
+  ],
+  "tau_applied_min": [
+   0.0,
+   0.0,
+   0.0,
+   9.26738047505775,
+   13.313130828226518
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   4.279047142322224,
+   5.801887649237971
+  ],
+  "tau_hi_min": [
+   0.0,
+   0.0,
+   0.0,
+   13.85191165842605,
+   23.450904315558667
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 11.0,
+  "tau_px_median": 0.0,
+  "px_shifted": 36329,
+  "s_max_km": 13.953229904174805,
+  "negative_sections_clipped": false
+ },
+ "published": {
+  "published_min": 45,
+  "lines": {
+   "inner ría (Ponte +55) minus mouth (Ares +10), after A Coruña": 45
+  },
+  "note": "Ponte +55 min and Ares +10 min after A Coruña (IHM table): about +45 min inside",
+  "inner_sections_km": [
+   7.255304832720502,
+   10.265437226013978,
+   12.434406922210682
+  ],
+  "inner_applied_min": [
+   0.0,
+   9.26738047505775,
+   13.313130828226518
+  ],
+  "inner_fitted_min": [
+   0.0,
+   9.26738047505775,
+   13.313130828226518
+  ],
+  "inner_boot_range_min": [
+   0.0,
+   23.450904315558667
+  ],
+  "max_applied_min": 13.313130828226518,
+  "max_px_min": 11.0,
+  "within_pm10": false
+ },
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 710,
+   "sea_px": 699,
+   "intertidal_px": 11,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "south",
+   "sea_edge": false,
+   "first_px": 130,
+   "length_px": 28,
+   "sea_px": 0,
+   "intertidal_px": 28,
+   "reaches_mouth": false,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 13,
+   "sea_px": 1,
+   "intertidal_px": 12,
+   "reaches_mouth": true,
+   "open_sea": false
+  }
+ ],
+ "no_mouth_path": {
+  "px": 26908,
+  "share": 0.3469716702557027,
+  "largest_pieces_px": [
+   20460,
+   838,
+   151,
+   126,
+   121
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 77551,
+  "median_px": 74312,
+  "kept_px": 49430,
+  "removed_by_median_px": 3239,
+  "removed_by_ria_px": 24882,
+  "kept_share": 0.6373870098386868,
+  "kept_with_z": 41372,
+  "coverage_in_kept": 0.836981590127453,
+  "open_sea_on_landward_edges_px": {
+   "south": 0,
+   "west": 0,
+   "east": 0
+  }
+ },
+ "holes": {
+  "px": 8058,
+  "share_of_kept": 0.16301840987254704,
+  "patches": 1056,
+  "largest_px": [
+   655,
+   515,
+   353,
+   342,
+   135
+  ],
+  "patches_ge_1ha": 8,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "coru",
+  "nearest": "cor2",
+  "distance_km": 13.870027236814629,
+  "in_boundary": false,
+  "cached_files": [
+   "ioc_coru_2025-09-27_2025-12-31.json"
+  ],
+  "first": null,
+  "last": null,
+  "reads_at_record_scenes": 0.0,
+  "reads_by_year": null
+ },
+ "datum": {
+  "C_m": 0.32576240468089834,
+  "C_minus_Z0_m": null,
+  "gauge": "fer2",
+  "status": "ok",
+  "n_scenes_used": 143,
+  "uncertainty_1sigma_m": 0.055
+ },
+ "flags": [
+  {
+   "code": "a_published_delay",
+   "text": "Ponte +55 min and Ares +10 min after A Coruña (IHM table): about +45 min inside; MAREA inner sections [0.0, 9.0, 13.0] min (bootstrap 0.0 to 23.450904315558667), largest delay per pixel 11 min"
+  },
+  {
+   "code": "b_landward_water",
+   "text": "water reaches the landward south edge at px 130-158 (28 px, 0 of permanent water); joined to the mouth through the water: False"
+  },
+  {
+   "code": "b_landward_water",
+   "text": "water reaches the landward west edge at px 0-13 (13 px, 1 of permanent water); joined to the mouth through the water: True"
+  },
+  {
+   "code": "b_cut_mask",
+   "text": "35% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [20460, 838, 151] px"
+  },
+  {
+   "code": "mask_ria_removed",
+   "text": "the ría stage of the mask cleaning removed 24,882 px (32% of the mask): a ría cut by a bridge or causeway keeps only its seaward part"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 8,058 px (16% of the cleaned mask), largest patches [655, 515, 353] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_missing",
+   "text": "no cached record of coru: the boundary is EOT20 alone (the consensus would need an IOC download)"
+  },
+  {
+   "code": "gauge_not_nearest",
+   "text": "make_boundary would take the nearest IOC gauge, cor2, not the planned coru"
+  },
+  {
+   "code": "C_eot20_rule",
+   "text": "C by the EOT20-alone rule of Villaviciosa, with the non-tidal level of Ferrol2 (16 km away), on 143 of 189 scenes"
+  }
+ ],
+ "written_utc": "2026-11-23T22:50:40Z"
+}

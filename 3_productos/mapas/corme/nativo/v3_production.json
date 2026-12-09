@@ -1,0 +1,109 @@
+{
+ "key": "corme",
+ "pipeline": "est10 production: the production of validation v3, maps only (no truth)",
+ "config": {
+  "key": "corme",
+  "site": "corme",
+  "years": [
+   2021,
+   2026
+  ],
+  "period": [
+   "2021-01-01",
+   "2026-12-31"
+  ],
+  "cube": "results/est10/ndwi_cube_corme_2021-2026_10m.nc",
+  "box": {
+   "west": -9.03,
+   "south": 43.2,
+   "east": -8.87,
+   "north": 43.3
+  },
+  "out": "results/est10/products_corme_10m",
+  "overpass": "results/est10/products_corme_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "coru",
+  "nearest_gauge": "lang",
+  "mouth_side": "west+north",
+  "min_scenes": 40,
+  "maps_only": true,
+  "truth": null,
+  "boxes_file": "logs/v2/claude/est10/est10_boxes.py"
+ },
+ "design": "est10 (2026-11-23): the v3 production pipeline on the ten est10 cubes",
+ "template": "notebooks/validation/v3_production_site.ipynb (sections 0-9); est10 changes: the configuration from est10_boxes.py, the boundary from the cached gauge record only, no network",
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "git_commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "git_dirty": true,
+ "cube": {
+  "path": "results/est10/ndwi_cube_corme_2021-2026_10m.nc",
+  "bytes": 1861749361,
+  "scenes": 482,
+  "shape": [
+   1112,
+   1301
+  ],
+  "first": "2021-01-02",
+  "last": "2026-11-22"
+ },
+ "usable_dates": 131,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "EOT20",
+ "boundary_members": [],
+ "boundary_tag": "eot20_g0",
+ "gauge_record": {
+  "code": "coru",
+  "cached_files": [
+   "ioc_coru_2025-09-27_2025-12-31.json"
+  ],
+  "first": null,
+  "last": null,
+  "reads_at_record_scenes": 0.0
+ },
+ "marea": {
+  "record_scenes": 131,
+  "pixels": 59291,
+  "pixels_with_z": 48929,
+  "band_centres_km": [
+   1.19,
+   4.060904037956232,
+   7.828233764908637,
+   10.03283837971576
+  ],
+  "tau_fit_min": [
+   0.0,
+   1.075518897994909,
+   21.313747656829747,
+   46.12762950733155
+  ],
+  "tau_used_min": [
+   0.0,
+   1.075518897994909,
+   21.313747656829747,
+   46.12762950733155
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   14.669762050922554,
+   38.581518509460665
+  ],
+  "tau_hi_min": [
+   0.0,
+   37.27400315807384,
+   37.27400315807384,
+   54.578641570112424
+  ]
+ },
+ "extraction": {
+  "path": "results/est10/products_corme_10m/marea_extract.npz",
+  "keep_px": 59291,
+  "dates": 482
+ },
+ "products": "results/est10/products_corme_10m/comparison_eot20_g0/products.npz",
+ "marea_dir": "results/est10/products_corme_10m/marea_eot20_g0",
+ "pyintertidal": "0.1.0"
+}

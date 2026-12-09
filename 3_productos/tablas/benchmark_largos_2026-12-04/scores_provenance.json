@@ -1,0 +1,193 @@
+{
+ "registration": {
+  "path": "intl_long_estuaries_benchmark_2026-12-02.md",
+  "sha256": "ac9364f41030db03a1da4246b2a3dc239538bc3c0d8b48476e884bf93a12a291"
+ },
+ "helpers_sha256": "6be6408b9576cac8fb29a35d4ba37c7d09bb6fb03f07e220846acad71a294e7e",
+ "gauges": "gauge_lags.json",
+ "datum": "datum_c_output.csv",
+ "inputs": {
+  "intl_elbe_n75_pixels.npz": "292d35f8f6d26962e50b9261c9d1216a0a1abcdd0fc54ea8a313fba5aaa64fd0",
+  "intl_ems_n75_pixels.npz": "823de0332549060ffafa1db9dbef69c0351e722690d1ccd0543d0159487d74d1",
+  "intl_ems_n90_pixels.npz": "f60048ab1e17a3021ab8bcf1410bd7df0e3b16b3f564f4213b39f35d711b5660",
+  "intl_western_scheldt_n75_pixels.npz": "dfd0bc9f55dcc521825dd783c93c5b77e4f5a22eb5353415c69ba78e50850da7",
+  "intl_oosterschelde_n75_pixels.npz": "0ae9ceec45d3a9a31c0d9b3f090ba9c8af6ec871cbeaac40f9a62bf49d0b0955",
+  "intl_sf_bay_south_n75_pixels.npz": "a8ea8346dc7ec0f044b8ed8b71eaab8a3008369fab87e5adc7a05176dc33d1a4",
+  "intl_tauranga_n75_pixels.npz": "4ed9e610d4cab9e7d9d07face8bef979735887e84f2c22ce02d1027aa8665491"
+ },
+ "method_status": {
+  "elbe_n75": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  },
+  "ems_n75": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  },
+  "ems_n90": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  },
+  "western_scheldt_n75": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  },
+  "oosterschelde_n75": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  },
+  "sf_bay_south_n75": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  },
+  "tauranga_n75": {
+   "DEA": "ok",
+   "DEA_t0": "ok",
+   "E7": "ok",
+   "E7_t0": "ok",
+   "MAREA": "ok",
+   "MAREA_ndwi0": "ok",
+   "MAREA_ndwi0_tau0": "ok",
+   "MAREA_tau0": "ok",
+   "NIDEM": "ok"
+  }
+ },
+ "queue": {
+  "finished": true,
+  "live": []
+ },
+ "written": {
+  "scores.csv": "6eba2f0e2b0398a5c8f934f5fe99bc8bc8664661b1ed75e797deaf40d982496f",
+  "differences.csv": "df9fb751c4fc2e8213051ad8cb18b60e16503a9dfc10803ef4d5f9c666ff459d",
+  "verdicts.csv": "b6c2f5d5a0bdaa763d7be88645d976405152f1c6433eac6cd66157a319cc506b",
+  "answers_R5_R6.csv": "ef96c98785fed29234eab0eae858b04569a6dbf6f5fe30b3e18c995eaf062a89",
+  "rule_R2_by_site.csv": "d58af7541a2615d6b23ef16804d9dbcaa09fefab7cd865bafb9017dee835dd60",
+  "predictions.csv": "658a9221c56da8f71b81fe1313b2d0d74bf4ab24f7c76a9b4f798621426b7b42",
+  "frames.csv": "a9a596f034c2ac0b9f4e3a1418f31af8c1761b844d096247dbfdd583b8b0b77b",
+  "table_four_methods_at_0.csv": "528f8802dfb30a40b9683a9aff251619344e0d0b792a83e28a487a55e5b9db0c",
+  "delta_rmse_by_band.csv": "f8a9a5a5329fe3c9b3676a77dc1cdd11e015695f8398a7e56f357840ad4add71",
+  "pixels_per_gauge_cell.csv": "b7afb3e3c9280d03d2f4a3e91feacf6dc17278ff60fdd446000bf7da982feb76",
+  "delta_rmse_by_band.png": "0285ebec73d90d17a9664254d058f87a36a676c4e5d08b090466912e965e50cc"
+ },
+ "this_notebook_sha256": "4fa9e42e9be0419731394e78b360b6109549950559a51a6bddf2bf9459bf8ec7",
+ "scoring_py_sha256": "f691d1327d80f835d4dce08393574b293c3c3b1a7bc3e8ee981d3c67734c98f4",
+ "settings": {
+  "boot": 2000,
+  "seed": 20261129,
+  "block_px": 50,
+  "block_1km_px": 100,
+  "min_px": 30,
+  "min_blocks": 20,
+  "decisive_m": -0.05,
+  "datum_combinations": 64,
+  "combination_sign_order": [
+   "elbe",
+   "ems",
+   "western_scheldt",
+   "oosterschelde",
+   "sf_bay_south",
+   "tauranga"
+  ]
+ },
+ "answers": [
+  {
+   "rule": "R5",
+   "variant": "six sites",
+   "verdict": "not shown",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R6",
+   "variant": "six sites",
+   "verdict": "the delay explains the gain",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R5",
+   "variant": "without Tauranga",
+   "verdict": "not shown",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R6",
+   "variant": "without Tauranga",
+   "verdict": "the delay explains the gain",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R5",
+   "variant": "without the Ems",
+   "verdict": "not shown",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R6",
+   "variant": "without the Ems",
+   "verdict": "the delay explains the gain",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R5",
+   "variant": "without the Westerschelde outer band",
+   "verdict": "not shown",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  },
+  {
+   "rule": "R6",
+   "variant": "without the Westerschelde outer band",
+   "verdict": "the delay explains the gain",
+   "datum_flips": "",
+   "no_interval_sites": "{}"
+  }
+ ],
+ "seconds": 405.2
+}

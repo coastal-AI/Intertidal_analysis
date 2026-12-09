@@ -1,0 +1,205 @@
+verdad,regla,metodo,lectura,veredicto
+villaviciosa_2020,(r1) acuerdo con NIDEM,MAREA,propia,lee más alto
+villaviciosa_2020,(r1) acuerdo con NIDEM,MAREA,0,coincide
+villaviciosa_2020,"(r3) orden en 0, RMSE",MAREA,0,inconcluso (ventana)
+villaviciosa_2020,"(r3) orden en 0, SD",MAREA,0,empate
+villaviciosa_2020,(r1) acuerdo con NIDEM,DEA,propia,lee más alto
+villaviciosa_2020,(r1) acuerdo con NIDEM,DEA,0,coincide
+villaviciosa_2020,"(r3) orden en 0, RMSE",DEA,0,empate
+villaviciosa_2020,"(r3) orden en 0, SD",DEA,0,mejor que NIDEM
+villaviciosa_2020,(r1) acuerdo con NIDEM,CXR,propia,lee más alto
+villaviciosa_2020,(r1) acuerdo con NIDEM,CXR,0,lee más alto
+villaviciosa_2020,"(r3) orden en 0, RMSE",CXR,0,peor que NIDEM
+villaviciosa_2020,"(r3) orden en 0, SD",CXR,0,peor que NIDEM [1 km: empate]
+villaviciosa_2020,(r1) acuerdo con NIDEM,LT2D,propia,coincide
+villaviciosa_2020,(r1) acuerdo con NIDEM,LT2D,0,coincide
+villaviciosa_2020,"(r3) orden en 0, RMSE",LT2D,0,inconcluso (ventana)
+villaviciosa_2020,"(r3) orden en 0, SD",LT2D,0,inconcluso (ventana)
+villaviciosa_2020,(r1) acuerdo con NIDEM,SE,propia,inconcluso
+villaviciosa_2020,(r1) acuerdo con NIDEM,SE,0,inconcluso
+villaviciosa_2020,"(r3) orden en 0, RMSE",SE,0,inconcluso (ventana)
+villaviciosa_2020,"(r3) orden en 0, SD",SE,0,mejor que NIDEM
+villaviciosa_2020,(r1) acuerdo con NIDEM,WDB,propia,lee más alto
+villaviciosa_2020,(r1) acuerdo con NIDEM,WDB,0,lee más alto
+villaviciosa_2020,"(r3) orden en 0, RMSE",WDB,0,peor que NIDEM
+villaviciosa_2020,"(r3) orden en 0, SD",WDB,0,peor que NIDEM
+villaviciosa_2020,(r1) acuerdo con NIDEM,MAREA-B,propia,coincide
+villaviciosa_2020,(r1) acuerdo con NIDEM,MAREA-B,0,coincide
+villaviciosa_2020,"(r3) orden en 0, RMSE",MAREA-B,0,inconcluso (ventana)
+villaviciosa_2020,"(r3) orden en 0, SD",MAREA-B,0,inconcluso (ventana)
+villaviciosa_2020,(r1) acuerdo con NIDEM,MAREA-BL,propia,coincide
+villaviciosa_2020,(r1) acuerdo con NIDEM,MAREA-BL,0,coincide
+villaviciosa_2020,"(r3) orden en 0, RMSE",MAREA-BL,0,mejor que NIDEM
+villaviciosa_2020,"(r3) orden en 0, SD",MAREA-BL,0,mejor que NIDEM
+villaviciosa_2020,(r1) acuerdo con NIDEM,F2T,propia,lee más alto
+villaviciosa_2020,(r1) acuerdo con NIDEM,F2T,0,lee más alto
+villaviciosa_2020,"(r3) orden en 0, RMSE",F2T,0,peor que NIDEM
+villaviciosa_2020,"(r3) orden en 0, SD",F2T,0,inconcluso (ventana) [1 km: empate]
+villaviciosa_2020,(r1) acuerdo con NIDEM,Tseng,propia,lee más alto
+villaviciosa_2020,(r1) acuerdo con NIDEM,Tseng,0,lee más alto
+villaviciosa_2020,"(r3) orden en 0, RMSE",Tseng,0,peor que NIDEM
+villaviciosa_2020,"(r3) orden en 0, SD",Tseng,0,peor que NIDEM
+villaviciosa_2020,"(r2) cambio con el umbral, sesgo_mediano",MAREA,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, sd",MAREA,0,sin cambio claro
+villaviciosa_2020,"(r2) cambio con el umbral, rmse",MAREA,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, sesgo_mediano",DEA,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, sd",DEA,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, rmse",DEA,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, sesgo_mediano",CXR,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, sd",CXR,0,baja
+villaviciosa_2020,"(r2) cambio con el umbral, rmse",CXR,0,baja
+villaviciosa_2020,(r4) dispersión en 0 menos la propia,todos,0,igual
+villaviciosa_2020,(r4) dispersión en 0 menos la propia,cambio de nivel,0,igual
+eo_2020,(r1) acuerdo con NIDEM,MAREA,propia,inconcluso (ventana) [1 km: inconcluso]
+eo_2020,(r1) acuerdo con NIDEM,MAREA,0,coincide
+eo_2020,"(r3) orden en 0, RMSE",MAREA,0,empate
+eo_2020,"(r3) orden en 0, SD",MAREA,0,empate
+eo_2020,(r1) acuerdo con NIDEM,DEA,propia,lee más alto
+eo_2020,(r1) acuerdo con NIDEM,DEA,0,inconcluso (ventana)
+eo_2020,"(r3) orden en 0, RMSE",DEA,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",DEA,0,empate
+eo_2020,(r1) acuerdo con NIDEM,CXR,propia,lee más alto
+eo_2020,(r1) acuerdo con NIDEM,CXR,0,lee más alto
+eo_2020,"(r3) orden en 0, RMSE",CXR,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",CXR,0,peor que NIDEM
+eo_2020,(r1) acuerdo con NIDEM,LT2D,propia,inconcluso
+eo_2020,(r1) acuerdo con NIDEM,LT2D,0,inconcluso
+eo_2020,"(r3) orden en 0, RMSE",LT2D,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",LT2D,0,empate
+eo_2020,(r1) acuerdo con NIDEM,SE,propia,inconcluso
+eo_2020,(r1) acuerdo con NIDEM,SE,0,inconcluso
+eo_2020,"(r3) orden en 0, RMSE",SE,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",SE,0,empate
+eo_2020,(r1) acuerdo con NIDEM,WDB,propia,lee más alto
+eo_2020,(r1) acuerdo con NIDEM,WDB,0,lee más alto
+eo_2020,"(r3) orden en 0, RMSE",WDB,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",WDB,0,peor que NIDEM
+eo_2020,(r1) acuerdo con NIDEM,MAREA-B,propia,inconcluso
+eo_2020,(r1) acuerdo con NIDEM,MAREA-B,0,inconcluso
+eo_2020,"(r3) orden en 0, RMSE",MAREA-B,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",MAREA-B,0,empate
+eo_2020,(r1) acuerdo con NIDEM,MAREA-BL,propia,inconcluso (ventana)
+eo_2020,(r1) acuerdo con NIDEM,MAREA-BL,0,inconcluso (ventana)
+eo_2020,"(r3) orden en 0, RMSE",MAREA-BL,0,empate
+eo_2020,"(r3) orden en 0, SD",MAREA-BL,0,mejor que NIDEM
+eo_2020,(r1) acuerdo con NIDEM,F2T,propia,lee más alto
+eo_2020,(r1) acuerdo con NIDEM,F2T,0,lee más alto
+eo_2020,"(r3) orden en 0, RMSE",F2T,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",F2T,0,empate
+eo_2020,(r1) acuerdo con NIDEM,Tseng,propia,lee más alto
+eo_2020,(r1) acuerdo con NIDEM,Tseng,0,lee más alto
+eo_2020,"(r3) orden en 0, RMSE",Tseng,0,peor que NIDEM
+eo_2020,"(r3) orden en 0, SD",Tseng,0,peor que NIDEM
+eo_2020,"(r2) cambio con el umbral, sesgo_mediano",MAREA,0,baja
+eo_2020,"(r2) cambio con el umbral, sd",MAREA,0,sin cambio claro
+eo_2020,"(r2) cambio con el umbral, rmse",MAREA,0,baja
+eo_2020,"(r2) cambio con el umbral, sesgo_mediano",DEA,0,baja
+eo_2020,"(r2) cambio con el umbral, sd",DEA,0,baja
+eo_2020,"(r2) cambio con el umbral, rmse",DEA,0,baja
+eo_2020,"(r2) cambio con el umbral, sesgo_mediano",CXR,0,baja
+eo_2020,"(r2) cambio con el umbral, sd",CXR,0,baja
+eo_2020,"(r2) cambio con el umbral, rmse",CXR,0,baja
+eo_2020,(r4) dispersión en 0 menos la propia,todos,0,igual
+eo_2020,(r4) dispersión en 0 menos la propia,cambio de nivel,0,igual
+foz_2016,(r1) acuerdo con NIDEM,MAREA,propia,inconcluso (ventana)
+foz_2016,(r1) acuerdo con NIDEM,MAREA,0,coincide
+foz_2016,"(r3) orden en 0, RMSE",MAREA,0,empate
+foz_2016,"(r3) orden en 0, SD",MAREA,0,inconcluso (ventana) [1 km: empate]
+foz_2016,(r1) acuerdo con NIDEM,DEA,propia,lee más alto
+foz_2016,(r1) acuerdo con NIDEM,DEA,0,coincide
+foz_2016,"(r3) orden en 0, RMSE",DEA,0,inconcluso (ventana)
+foz_2016,"(r3) orden en 0, SD",DEA,0,empate
+foz_2016,(r1) acuerdo con NIDEM,CXR,propia,lee más alto
+foz_2016,(r1) acuerdo con NIDEM,CXR,0,lee más alto
+foz_2016,"(r3) orden en 0, RMSE",CXR,0,peor que NIDEM
+foz_2016,"(r3) orden en 0, SD",CXR,0,peor que NIDEM
+foz_2016,(r1) acuerdo con NIDEM,LT2D,propia,coincide
+foz_2016,(r1) acuerdo con NIDEM,LT2D,0,coincide
+foz_2016,"(r3) orden en 0, RMSE",LT2D,0,empate
+foz_2016,"(r3) orden en 0, SD",LT2D,0,mejor que NIDEM
+foz_2016,(r1) acuerdo con NIDEM,SE,propia,inconcluso (ventana)
+foz_2016,(r1) acuerdo con NIDEM,SE,0,inconcluso (ventana)
+foz_2016,"(r3) orden en 0, RMSE",SE,0,empate
+foz_2016,"(r3) orden en 0, SD",SE,0,inconcluso (ventana)
+foz_2016,(r1) acuerdo con NIDEM,WDB,propia,lee más alto
+foz_2016,(r1) acuerdo con NIDEM,WDB,0,lee más alto
+foz_2016,"(r3) orden en 0, RMSE",WDB,0,peor que NIDEM
+foz_2016,"(r3) orden en 0, SD",WDB,0,empate
+foz_2016,(r1) acuerdo con NIDEM,MAREA-B,propia,coincide
+foz_2016,(r1) acuerdo con NIDEM,MAREA-B,0,coincide
+foz_2016,"(r3) orden en 0, RMSE",MAREA-B,0,empate
+foz_2016,"(r3) orden en 0, SD",MAREA-B,0,mejor que NIDEM
+foz_2016,(r1) acuerdo con NIDEM,MAREA-BL,propia,coincide
+foz_2016,(r1) acuerdo con NIDEM,MAREA-BL,0,coincide
+foz_2016,"(r3) orden en 0, RMSE",MAREA-BL,0,mejor que NIDEM
+foz_2016,"(r3) orden en 0, SD",MAREA-BL,0,mejor que NIDEM
+foz_2016,(r1) acuerdo con NIDEM,F2T,propia,lee más alto
+foz_2016,(r1) acuerdo con NIDEM,F2T,0,lee más alto
+foz_2016,"(r3) orden en 0, RMSE",F2T,0,peor que NIDEM
+foz_2016,"(r3) orden en 0, SD",F2T,0,mejor que NIDEM
+foz_2016,(r1) acuerdo con NIDEM,Tseng,propia,lee más alto
+foz_2016,(r1) acuerdo con NIDEM,Tseng,0,lee más alto
+foz_2016,"(r3) orden en 0, RMSE",Tseng,0,peor que NIDEM
+foz_2016,"(r3) orden en 0, SD",Tseng,0,peor que NIDEM
+foz_2016,"(r2) cambio con el umbral, sesgo_mediano",MAREA,0,baja
+foz_2016,"(r2) cambio con el umbral, sd",MAREA,0,sube
+foz_2016,"(r2) cambio con el umbral, rmse",MAREA,0,inconcluso (ventana) [1 km: sin cambio claro]
+foz_2016,"(r2) cambio con el umbral, sesgo_mediano",DEA,0,baja
+foz_2016,"(r2) cambio con el umbral, sd",DEA,0,sube
+foz_2016,"(r2) cambio con el umbral, rmse",DEA,0,baja [1 km: sin cambio claro]
+foz_2016,"(r2) cambio con el umbral, sesgo_mediano",CXR,0,baja
+foz_2016,"(r2) cambio con el umbral, sd",CXR,0,sin cambio claro
+foz_2016,"(r2) cambio con el umbral, rmse",CXR,0,baja
+foz_2016,(r4) dispersión en 0 menos la propia,todos,0,inconcluso (ventana)
+foz_2016,(r4) dispersión en 0 menos la propia,cambio de nivel,0,más estrecha
+urdaibai_2024,(r1) acuerdo con NIDEM,MAREA,propia,inconcluso (ventana)
+urdaibai_2024,(r1) acuerdo con NIDEM,MAREA,0,inconcluso
+urdaibai_2024,"(r3) orden en 0, RMSE",MAREA,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",MAREA,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,DEA,propia,inconcluso (ventana)
+urdaibai_2024,(r1) acuerdo con NIDEM,DEA,0,inconcluso
+urdaibai_2024,"(r3) orden en 0, RMSE",DEA,0,empate [1 km: mejor que NIDEM]
+urdaibai_2024,"(r3) orden en 0, SD",DEA,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,CXR,propia,lee más alto
+urdaibai_2024,(r1) acuerdo con NIDEM,CXR,0,lee más alto
+urdaibai_2024,"(r3) orden en 0, RMSE",CXR,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",CXR,0,inconcluso (ventana)
+urdaibai_2024,(r1) acuerdo con NIDEM,LT2D,propia,inconcluso (ventana) [1 km: inconcluso]
+urdaibai_2024,(r1) acuerdo con NIDEM,LT2D,0,inconcluso (ventana) [1 km: inconcluso]
+urdaibai_2024,"(r3) orden en 0, RMSE",LT2D,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",LT2D,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,SE,propia,inconcluso (ventana) [1 km: inconcluso]
+urdaibai_2024,(r1) acuerdo con NIDEM,SE,0,inconcluso (ventana) [1 km: inconcluso]
+urdaibai_2024,"(r3) orden en 0, RMSE",SE,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",SE,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,WDB,propia,inconcluso
+urdaibai_2024,(r1) acuerdo con NIDEM,WDB,0,inconcluso
+urdaibai_2024,"(r3) orden en 0, RMSE",WDB,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",WDB,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,MAREA-B,propia,inconcluso
+urdaibai_2024,(r1) acuerdo con NIDEM,MAREA-B,0,inconcluso
+urdaibai_2024,"(r3) orden en 0, RMSE",MAREA-B,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",MAREA-B,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,MAREA-BL,propia,inconcluso
+urdaibai_2024,(r1) acuerdo con NIDEM,MAREA-BL,0,inconcluso
+urdaibai_2024,"(r3) orden en 0, RMSE",MAREA-BL,0,empate
+urdaibai_2024,"(r3) orden en 0, SD",MAREA-BL,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,F2T,propia,lee más alto
+urdaibai_2024,(r1) acuerdo con NIDEM,F2T,0,lee más alto
+urdaibai_2024,"(r3) orden en 0, RMSE",F2T,0,peor que NIDEM [1 km: empate]
+urdaibai_2024,"(r3) orden en 0, SD",F2T,0,empate
+urdaibai_2024,(r1) acuerdo con NIDEM,Tseng,propia,lee más alto
+urdaibai_2024,(r1) acuerdo con NIDEM,Tseng,0,lee más alto
+urdaibai_2024,"(r3) orden en 0, RMSE",Tseng,0,peor que NIDEM
+urdaibai_2024,"(r3) orden en 0, SD",Tseng,0,peor que NIDEM
+urdaibai_2024,"(r2) cambio con el umbral, sesgo_mediano",MAREA,0,baja
+urdaibai_2024,"(r2) cambio con el umbral, sd",MAREA,0,sube
+urdaibai_2024,"(r2) cambio con el umbral, rmse",MAREA,0,sube [1 km: sin cambio claro]
+urdaibai_2024,"(r2) cambio con el umbral, sesgo_mediano",DEA,0,baja
+urdaibai_2024,"(r2) cambio con el umbral, sd",DEA,0,sube
+urdaibai_2024,"(r2) cambio con el umbral, rmse",DEA,0,sin cambio claro
+urdaibai_2024,"(r2) cambio con el umbral, sesgo_mediano",CXR,0,baja
+urdaibai_2024,"(r2) cambio con el umbral, sd",CXR,0,sube
+urdaibai_2024,"(r2) cambio con el umbral, rmse",CXR,0,sin cambio claro
+urdaibai_2024,(r4) dispersión en 0 menos la propia,todos,0,igual
+urdaibai_2024,(r4) dispersión en 0 menos la propia,cambio de nivel,0,más estrecha

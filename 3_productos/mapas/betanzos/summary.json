@@ -1,0 +1,102 @@
+{
+ "site": "betanzos",
+ "name": "Ría de Betanzos",
+ "licence": "CC BY 4.0",
+ "status": "preliminary public candidate (automatic mask, no accuracy assessment), pending the review of the authors",
+ "domain": "automatic",
+ "record_scenes": 189,
+ "record_first": "2022-01-12",
+ "record_last": "2026-11-06",
+ "tide_boundary": "EOT20 ocean tide model at the box centroid (no tide gauge)",
+ "pixels_with_elevation": 41372,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 1671,
+  "height": 2708,
+  "transform": [
+   6.874820793052607,
+   0.0,
+   -924111.1138393936,
+   0.0,
+   -6.874820793052607,
+   5373202.30793509
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32629",
+  "shape": [
+   1510,
+   1069
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   556680.0,
+   0.0,
+   -10.0,
+   4805580.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3258,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 41372,
+    "min": -1.6853,
+    "p02": -1.4425,
+    "median": -0.3503,
+    "p98": 0.9847,
+    "max": 1.106
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 41372,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.32,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 41372,
+    "min": 1.2877,
+    "p02": 4.1407,
+    "median": 39.2616,
+    "p98": 84.169,
+    "max": 87.9565
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 41372,
+    "min": 0.0,
+    "p02": 0.0,
+    "median": 3.0,
+    "p98": 10.0,
+    "max": 11.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 41372,
+    "production_mask_px": 77551
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.055,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

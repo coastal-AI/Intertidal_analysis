@@ -1,0 +1,66 @@
+site,frame,reading,rule,a,b,metric,d_point,n90_reachable,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+sf_bay_south,all,0,R1,NIDEM,MAREA-0,rmse,-0.07549268053902305,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,0,R1,NIDEM,MAREA-0,sd,-0.03490449985880961,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,0,R1,DEA_t0,MAREA-0,rmse,-0.1027052536245229,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,0,R1,DEA_t0,MAREA-0,sd,-0.03590847149961074,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,0,R1,CXR_t0,MAREA-0,rmse,-0.17782585924465524,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,0,R1,CXR_t0,MAREA-0,sd,-0.06567879869807655,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.07741561769033553,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,all,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.1047618698867277,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,all,own,R1 (R4),NIDEM,MAREA V0,rmse,0.04596964332245512,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+sf_bay_south,all,own,R1 (R4),NIDEM,MAREA V0,sd,0.01068504861544517,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+sf_bay_south,all,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.059068420219536066,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,own,R1 (R4),DEA 0.1,MAREA V0,sd,-0.003607037841853261,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+sf_bay_south,all,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.1674583276836794,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.05340858934522047,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.04564841158179572,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.06113751568180778,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,outer,0,R1,NIDEM,MAREA-0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R1,NIDEM,MAREA-0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R1,DEA_t0,MAREA-0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R1,DEA_t0,MAREA-0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R1,CXR_t0,MAREA-0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R1,CXR_t0,MAREA-0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R3,MAREA-0 τ=0,MAREA-0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,0,R3,MAREA-0 τ=0,MAREA-0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R1 (R4),NIDEM,MAREA V0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R1 (R4),NIDEM,MAREA V0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R1 (R4),DEA 0.1,MAREA V0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R1 (R4),DEA 0.1,MAREA V0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R1 (R4),CXR 0.2,MAREA V0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R1 (R4),CXR 0.2,MAREA V0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,,False,too small,too small,not reachable,too small,too small,too small,not applicable,too small,,False,False
+sf_bay_south,middle,0,R1,NIDEM,MAREA-0,rmse,-0.07549268053902305,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,0,R1,NIDEM,MAREA-0,sd,-0.03490449985880961,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,0,R1,DEA_t0,MAREA-0,rmse,-0.1027052536245229,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,0,R1,DEA_t0,MAREA-0,sd,-0.03590847149961074,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,0,R1,CXR_t0,MAREA-0,rmse,-0.17782585924465524,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,0,R1,CXR_t0,MAREA-0,sd,-0.06567879869807655,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.07741561769033553,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,middle,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.1047618698867277,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,middle,own,R1 (R4),NIDEM,MAREA V0,rmse,0.04596964332245512,False,worse,worse,not reachable,worse,worse,worse,not applicable,worse,,False,False
+sf_bay_south,middle,own,R1 (R4),NIDEM,MAREA V0,sd,0.01068504861544517,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+sf_bay_south,middle,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.059068420219536066,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,own,R1 (R4),DEA 0.1,MAREA V0,sd,-0.003607037841853261,False,tied,tied,not reachable,tied,tied,tied,not applicable,tied,,False,False
+sf_bay_south,middle,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.1674583276836794,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.05340858934522047,False,better,better,not reachable,better,better,better,not applicable,better,,False,False
+sf_bay_south,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.04564841158179572,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.06113751568180778,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+sf_bay_south,inner,0,R1,NIDEM,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R1,NIDEM,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R1,DEA_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R1,DEA_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R1,CXR_t0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R1,CXR_t0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R3,MAREA-0 τ=0,MAREA-0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,0,R3,MAREA-0 τ=0,MAREA-0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R1 (R4),NIDEM,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R1 (R4),NIDEM,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R1 (R4),DEA 0.1,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R1 (R4),DEA 0.1,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R1 (R4),CXR 0.2,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R1 (R4),CXR 0.2,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,,False,no gauge,no gauge,not reachable,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+sf_bay_south,,,R2,,,,,,decisive,decisive,not reachable,decisive,decisive,decisive,not applicable,decisive,,False,False

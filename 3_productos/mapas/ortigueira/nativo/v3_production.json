@@ -1,0 +1,119 @@
+{
+ "key": "ortigueira",
+ "pipeline": "est10 production: the production of validation v3, maps only (no truth)",
+ "config": {
+  "key": "ortigueira",
+  "site": "ortigueira",
+  "years": [
+   2022,
+   2026
+  ],
+  "period": [
+   "2022-01-01",
+   "2026-12-31"
+  ],
+  "cube": "results/est10/ndwi_cube_ortigueira_2022-2026_10m.nc",
+  "box": {
+   "west": -7.91,
+   "south": 43.64,
+   "east": -7.79,
+   "north": 43.75
+  },
+  "out": "results/est10/products_ortigueira_10m",
+  "overpass": "results/est10/products_ortigueira_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "fer2",
+  "nearest_gauge": "fer2",
+  "mouth_side": "north",
+  "min_scenes": 40,
+  "maps_only": true,
+  "truth": null,
+  "boxes_file": "logs/v2/claude/est10/est10_boxes.py"
+ },
+ "design": "est10 (2026-11-23): the v3 production pipeline on the ten est10 cubes",
+ "template": "notebooks/validation/v3_production_site.ipynb (sections 0-9); est10 changes: the configuration from est10_boxes.py, the boundary from the cached gauge record only, no network",
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "git_commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "git_dirty": true,
+ "cube": {
+  "path": "results/est10/ndwi_cube_ortigueira_2022-2026_10m.nc",
+  "bytes": 2470332786,
+  "scenes": 761,
+  "shape": [
+   1236,
+   985
+  ],
+  "first": "2022-01-02",
+  "last": "2026-11-22"
+ },
+ "usable_dates": 130,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "consensus EOT20 + fer2",
+ "boundary_members": [
+  "fer2"
+ ],
+ "boundary_tag": "eot20_g1",
+ "gauge_record": {
+  "code": "fer2",
+  "cached_files": [
+   "ioc_fer2_2015-01-01_2019-12-31.json",
+   "ioc_fer2_2017-01-01_2023-12-31.json",
+   "ioc_fer2_2023-01-01_2025-12-31.json",
+   "ioc_fer2_2025-09-27_2025-12-31.json"
+  ],
+  "first": "2015-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.7307692307692307
+ },
+ "marea": {
+  "record_scenes": 130,
+  "pixels": 119092,
+  "pixels_with_z": 93149,
+  "band_centres_km": [
+   1.76,
+   5.07,
+   7.400782104868031,
+   9.961858582251288,
+   12.385290039756365
+  ],
+  "tau_fit_min": [
+   0.0,
+   3.760362968512904,
+   15.863750890952035,
+   22.1717449086166,
+   29.02205705340026
+  ],
+  "tau_used_min": [
+   0.0,
+   3.760362968512904,
+   15.863750890952035,
+   22.1717449086166,
+   29.02205705340026
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   13.183911641952365,
+   18.814203288368127,
+   24.24415992063219
+  ],
+  "tau_hi_min": [
+   0.0,
+   8.195501294485942,
+   18.226198411796386,
+   24.70937466764641,
+   31.825456482907487
+  ]
+ },
+ "extraction": {
+  "path": "results/est10/products_ortigueira_10m/marea_extract.npz",
+  "keep_px": 119092,
+  "dates": 761
+ },
+ "products": "results/est10/products_ortigueira_10m/comparison_eot20_g1/products.npz",
+ "marea_dir": "results/est10/products_ortigueira_10m/marea_eot20_g1",
+ "pyintertidal": "0.1.0"
+}

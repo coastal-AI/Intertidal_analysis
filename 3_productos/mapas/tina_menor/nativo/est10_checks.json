@@ -1,0 +1,186 @@
+{
+ "site": "tina_menor",
+ "product": "results/est10/products_tina_menor_10m/marea_eot20_g1",
+ "boundary": "consensus EOT20 + san2",
+ "boundary_tag": "eot20_g1",
+ "mouth_side": "north",
+ "box": {
+  "west": -4.495,
+  "south": 43.355,
+  "east": -4.447,
+  "north": 43.405
+ },
+ "counts": {
+  "cube_scenes": 484,
+  "usable_dates": 123,
+  "record_scenes": 123,
+  "record_first": "2021-01-06",
+  "record_last": "2026-11-06",
+  "mask_px": 18298,
+  "pipeline_mask_px": 41688,
+  "px_with_z": 11905,
+  "coverage": 0.6506175538310198,
+  "area_with_z_km2": 1.1905000000000001,
+  "level_range_m": [
+   -2.2497926969528197,
+   1.2084762948036194
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   1.0,
+   3.296543289325511
+  ],
+  "px_per_section": [
+   13166,
+   2764
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0
+  ],
+  "tau_applied_min": [
+   0.0,
+   0.0
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0
+  ],
+  "tau_hi_min": [
+   0.0,
+   1.4678796501791984
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 0.0,
+  "tau_px_median": 0.0,
+  "px_shifted": 0,
+  "s_max_km": 4.00367546081543,
+  "negative_sections_clipped": false
+ },
+ "published": null,
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 400,
+   "sea_px": 274,
+   "intertidal_px": 126,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "west",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 88,
+   "sea_px": 40,
+   "intertidal_px": 48,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "east",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 112,
+   "sea_px": 71,
+   "intertidal_px": 41,
+   "reaches_mouth": true,
+   "open_sea": true
+  }
+ ],
+ "no_mouth_path": {
+  "px": 2368,
+  "share": 0.12941305060662367,
+  "largest_pieces_px": [
+   800,
+   461,
+   164,
+   158,
+   112
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 18298,
+  "median_px": 15422,
+  "kept_px": 15168,
+  "removed_by_median_px": 2876,
+  "removed_by_ria_px": 254,
+  "kept_share": 0.8289430538856706,
+  "kept_with_z": 10669,
+  "coverage_in_kept": 0.7033887130801688,
+  "open_sea_on_landward_edges_px": {
+   "south": 0,
+   "west": 0,
+   "east": 0
+  }
+ },
+ "holes": {
+  "px": 4499,
+  "share_of_kept": 0.29661128691983124,
+  "patches": 527,
+  "largest_px": [
+   658,
+   430,
+   380,
+   154,
+   125
+  ],
+  "patches_ge_1ha": 5,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "san2",
+  "nearest": "san2",
+  "distance_km": 55.677459663917,
+  "in_boundary": true,
+  "cached_files": [
+   "ioc_san2_2023-01-01_2025-12-31.json"
+  ],
+  "first": "2023-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.4634146341463415,
+  "reads_by_year": {
+   "2021": 0.0,
+   "2022": 0.0,
+   "2023": 1.0,
+   "2024": 1.0,
+   "2025": 1.0,
+   "2026": 0.0
+  }
+ },
+ "datum": {
+  "C_m": null,
+  "C_minus_Z0_m": 2.93185494875513,
+  "gauge": "san2",
+  "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+  "n_scenes_used": 56,
+  "uncertainty_1sigma_m": null
+ },
+ "flags": [
+  {
+   "code": "b_cut_mask",
+   "text": "13% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [800, 461, 164] px"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 4,499 px (30% of the cleaned mask), largest patches [658, 430, 380] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_partial",
+   "text": "the cached san2 record (2023-01-01 to 2026-01-01) reads at 46% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+  },
+  {
+   "code": "no_C",
+   "text": "C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9319) m once Z0 is known"
+  }
+ ],
+ "written_utc": "2026-11-23T23:17:01Z"
+}

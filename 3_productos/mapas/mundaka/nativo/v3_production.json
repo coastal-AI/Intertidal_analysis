@@ -1,0 +1,84 @@
+{
+ "key": "urdaibai_2024",
+ "config": {
+  "key": "urdaibai_2024",
+  "site": "urdaibai",
+  "years": [
+   2022,
+   2026
+  ],
+  "period": [
+   "2022-01-01",
+   "2026-12-31"
+  ],
+  "cube": "ndwi_cube_urdaibai_2022-2026_10m.nc",
+  "box": {
+   "west": -2.735,
+   "south": 43.3,
+   "east": -2.625,
+   "north": 43.435
+  },
+  "out": "products_v3_urdaibai_2024_10m",
+  "overpass": "products_urdaibai_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "bil3",
+  "mouth_side": "north",
+  "min_scenes": 40,
+  "sheets_dir": "data_v4/truth/pnoa_v3/mundaka_2024",
+  "truth_date": "2024-07-15",
+  "truth": "data_v4/truth/pnoa_v3/urdaibai_2024_10m.tif"
+ },
+ "design": "experiments/validation_v3_cantabrian_2026-10-29.md (amendment of 2026-11-03)",
+ "template": "tide_boundary_comparison_ferrol.ipynb (sections 0-8, built by notebooks/validation/_build_v3_production.py)",
+ "git_commit": "450f400e3b776cc64d4678b02442f9c8c66d399d",
+ "git_dirty": true,
+ "cube": {
+  "path": "ndwi_cube_urdaibai_2022-2026_10m.nc",
+  "bytes": 2694977580,
+  "scenes": 753,
+  "shape": [
+   1504,
+   898
+  ]
+ },
+ "usable_dates": 197,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "consensus EOT20 + bil3",
+ "boundary_members": [
+  "bil3"
+ ],
+ "marea": {
+  "record_scenes": 197,
+  "pixels": 55446,
+  "pixels_with_z": 37941,
+  "band_centres_km": [
+   1.69,
+   4.27,
+   6.89704581464245,
+   10.334751801064733
+  ],
+  "tau_fit_min": [
+   0.0,
+   9.62365861721833,
+   23.367592564711725,
+   96.6524387974435
+  ],
+  "tau_used_min": [
+   0.0,
+   9.62365861721833,
+   23.367592564711725,
+   96.6524387974435
+  ]
+ },
+ "extraction": {
+  "path": "products_v3_urdaibai_2024_10m/marea_extract.npz",
+  "keep_px": 55446,
+  "dates": 753
+ },
+ "products": "products_v3_urdaibai_2024_10m/comparison_eot20_g1/products.npz",
+ "marea_dir": "products_v3_urdaibai_2024_10m/marea_eot20_g1",
+ "pyintertidal": "0.1.0"
+}

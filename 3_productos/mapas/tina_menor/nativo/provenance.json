@@ -1,0 +1,99 @@
+{
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "site": "tina_menor",
+ "started_utc": "2026-11-23T23:13:41Z",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "tracked_changes": true,
+ "code_diff_vs_commit": "",
+ "python": "3.13.3",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "scipy": "1.17.1",
+  "skimage": "0.26.0",
+  "xarray": "2025.1.1",
+  "pyintertidal": "0.1.0"
+ },
+ "mask_rule": {
+  "k": 3,
+  "passes": 1,
+  "edge": "reflect",
+  "ria": {
+   "family": "opening",
+   "param": 10,
+   "base": "M",
+   "gap": 3,
+   "mouth": true
+  }
+ },
+ "inputs": {
+  "logs/v2/claude/est10/est10_boxes.py": "5ab478aaa045dccc425fc0c9164089c11d65c46a4e8fac1e371a79b0634d6e35",
+  "est10_mask.py": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "results/est10/products_tina_menor_10m/overpass_times.json": "1839c3ebcaef0da16a9d960e981a326fa846b4ebadc505f9b73b2da3053f2b95",
+  "pyintertidal/marea.py": "d26974d6af68b82a25e188384d9a67baa59b16761de4e20fbebca0859dbd80ff",
+  "pyintertidal/boundary.py": "a752d090d6431f0c147506f7d0c409f741f70421c14eb560774ded1fdfdde532",
+  "pyintertidal/geometry.py": "da56e6b5954f74a94498056be66a6279524dbb1fcc9670da2257f90299b26964",
+  "pyintertidal/gauges.py": "2782969c355e223ee91e6498c29397fac690656676daf5146e053a6f5556d370",
+  "experiments/v3/datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3",
+  "results/scene_rule_choice/decision.json": "44c4551ccdab1c65cd43ed6d3e5c00876ea709a2d3403cbdd1b45502769d8713",
+  "data_v4/gauges/ioc_san2_2023-01-01_2025-12-31.json": "3ee87293dddd7d1849d146deb5e365b674c5a16f9f2a96fff4154bd4f1fbb381"
+ },
+ "finished_utc": "2026-11-23T23:17:03Z",
+ "minutes": 3.4,
+ "outputs": {
+  "results/est10/products_tina_menor_10m/comparison_eot20_g1/marea_effect_by_band.csv": {
+   "bytes": 138,
+   "sha256": "600ac6af824b5e5d15e4d9bcc0986a1023a477a1252caa90afc09f1b4ffac743"
+  },
+  "results/est10/products_tina_menor_10m/comparison_eot20_g1/products.npz": {
+   "bytes": 100178,
+   "sha256": "71ea3250b6fdcf8aaf04d8eff7b3de3b742c66e89a1273fdc1c328fbe60abdf5"
+  },
+  "results/est10/products_tina_menor_10m/datum_nmma.json": {
+   "bytes": 5922,
+   "sha256": "1db762d5379adfb5c60291a9439bb5aa91e081ef3cf7422d0db16097272c2192"
+  },
+  "results/est10/products_tina_menor_10m/datum_nmma_scenes.csv": {
+   "bytes": 6694,
+   "sha256": "99568e6c80decfa695fae77aceb7f6372b1e9d89c6d394fb06a68b5afd8591a9"
+  },
+  "results/est10/products_tina_menor_10m/est10_checks.json": {
+   "bytes": 4063,
+   "sha256": "2a1c6a565602058677a10d6e3cf3d57730a839c22a7bac3af2d8a86b3178e6d8"
+  },
+  "results/est10/products_tina_menor_10m/est10_edges.csv": {
+   "bytes": 177,
+   "sha256": "f3c6652ad68825846743dc5f31c1e216833d8bb7c6ba7fbe505e8fa8b78415ac"
+  },
+  "results/est10/products_tina_menor_10m/est10_mask_flags.npz": {
+   "bytes": 32384,
+   "sha256": "1870f243dfde601f7e4ca921d7ab380b5e64e0e7d0913d2b57629a0322c12377"
+  },
+  "results/est10/products_tina_menor_10m/marea_eot20_g1/figure.png": {
+   "bytes": 126144,
+   "sha256": "615c497f7228b1cb9a1e2f78cfbfe865d9dcb5700179df161e509c388b7e2c14"
+  },
+  "results/est10/products_tina_menor_10m/marea_eot20_g1/marea.npz": {
+   "bytes": 79961,
+   "sha256": "f32029c2145831a70f3f172bae43d019582c8b89ac3437e7d071fdd028accea6"
+  },
+  "results/est10/products_tina_menor_10m/marea_eot20_g1/result.json": {
+   "bytes": 2840,
+   "sha256": "78945f3971b5aa47fa5d743a337c7daff624f849a9809efddc3a672772086b85"
+  },
+  "results/est10/products_tina_menor_10m/marea_extract.npz": {
+   "bytes": 28518486,
+   "sha256": "eb3063813e67793d5fdf1f3d97528ca072c59bec44ea866edc86da6eff643541"
+  },
+  "results/est10/products_tina_menor_10m/quicklook_tina_menor.png": {
+   "bytes": 224722,
+   "sha256": "0a7fa99a57c122c6784f03fb246f7b401a162062c692b893960be17897814581"
+  },
+  "results/est10/products_tina_menor_10m/v3_production.json": {
+   "bytes": 2463,
+   "sha256": "2a7fa1341f92af4699236243301651c6ffd0f886532f16b21bdf78ba78a9d01a"
+  }
+ },
+ "cube_sha256": "39ed246dbbd8c89bd9fa3429b9edaea88f0d2f52d9f0bdab4e3d84b242b8385d"
+}

@@ -1,0 +1,124 @@
+{
+ "key": "ferrol",
+ "pipeline": "est10 production: the production of validation v3, maps only (no truth)",
+ "config": {
+  "key": "ferrol",
+  "site": "ferrol",
+  "years": [
+   2022,
+   2026
+  ],
+  "period": [
+   "2022-01-01",
+   "2026-12-31"
+  ],
+  "cube": "results/est10/ndwi_cube_ferrol_2022-2026_10m.nc",
+  "box": {
+   "west": -8.33,
+   "south": 43.44,
+   "east": -8.13,
+   "north": 43.535
+  },
+  "out": "results/est10/products_ferrol_10m",
+  "overpass": "results/est10/products_ferrol_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "fer2",
+  "nearest_gauge": "fer2",
+  "mouth_side": "west",
+  "min_scenes": 40,
+  "maps_only": true,
+  "truth": null,
+  "boxes_file": "logs/v2/claude/est10/est10_boxes.py"
+ },
+ "design": "est10 (2026-11-23): the v3 production pipeline on the ten est10 cubes",
+ "template": "notebooks/validation/v3_production_site.ipynb (sections 0-9); est10 changes: the configuration from est10_boxes.py, the boundary from the cached gauge record only, no network",
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "git_commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "git_dirty": true,
+ "cube": {
+  "path": "results/est10/ndwi_cube_ferrol_2022-2026_10m.nc",
+  "bytes": 3633434495,
+  "scenes": 762,
+  "shape": [
+   1071,
+   1628
+  ],
+  "first": "2022-01-02",
+  "last": "2026-11-22"
+ },
+ "usable_dates": 171,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "consensus EOT20 + fer2",
+ "boundary_members": [
+  "fer2"
+ ],
+ "boundary_tag": "eot20_g1",
+ "gauge_record": {
+  "code": "fer2",
+  "cached_files": [
+   "ioc_fer2_2015-01-01_2019-12-31.json",
+   "ioc_fer2_2017-01-01_2023-12-31.json",
+   "ioc_fer2_2023-01-01_2025-12-31.json",
+   "ioc_fer2_2025-09-27_2025-12-31.json"
+  ],
+  "first": "2015-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.7777777777777778
+ },
+ "marea": {
+  "record_scenes": 171,
+  "pixels": 112189,
+  "pixels_with_z": 53200,
+  "band_centres_km": [
+   1.7196551211459368,
+   4.558969696196703,
+   7.622619766708767,
+   9.905290039756363,
+   14.037138161802377,
+   15.93325035256032
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.4147947137992943
+  ],
+  "tau_used_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.4147947137992943
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_hi_min": [
+   0.0,
+   3.5071257581791047,
+   3.5071257581791047,
+   3.5071257581791047,
+   3.5071257581791047,
+   4.30186876145031
+  ]
+ },
+ "extraction": {
+  "path": "results/est10/products_ferrol_10m/marea_extract.npz",
+  "keep_px": 112189,
+  "dates": 762
+ },
+ "products": "results/est10/products_ferrol_10m/comparison_eot20_g1/products.npz",
+ "marea_dir": "results/est10/products_ferrol_10m/marea_eot20_g1",
+ "pyintertidal": "0.1.0"
+}

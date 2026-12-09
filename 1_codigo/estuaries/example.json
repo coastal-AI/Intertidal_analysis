@@ -1,0 +1,11 @@
+{
+ "description": "Three Galician estuaries with the boxes and sea edges of their November 2026 production; a template for a campaign list. Any parameter of either notebook can be added per estuary (e.g. \"gauge\": \"fer2\", \"datum_rule\": \"spain\").",
+ "estuaries": [
+  {"site": "noia", "west": -8.990, "south": 42.735, "east": -8.850, "north": 42.850, "mouth_side": "west",
+   "info": {"name": "Ria de Noia (Tambre estuary)", "country": "Spain", "source": "box of the November 2026 download of ten Galician and Cantabrian estuaries"}},
+  {"site": "ortigueira", "west": -7.910, "south": 43.640, "east": -7.790, "north": 43.750, "mouth_side": "north",
+   "info": {"name": "Ria de Ortigueira", "country": "Spain", "source": "box of the November 2026 download of ten Galician and Cantabrian estuaries"}},
+  {"site": "ferrol", "west": -8.330, "south": 43.440, "east": -8.130, "north": 43.535, "mouth_side": "west",
+   "info": {"name": "Ria de Ferrol", "country": "Spain", "source": "box of the November 2026 download of ten Galician and Cantabrian estuaries"}}
+ ]
+}

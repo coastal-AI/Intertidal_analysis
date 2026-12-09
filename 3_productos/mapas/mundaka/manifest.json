@@ -1,0 +1,576 @@
+{
+ "schema": "marea-layers/2",
+ "status": "public candidate, pending the review of the authors",
+ "site": {
+  "id": "mundaka",
+  "name": "Mundaka",
+  "long_name": "Ría de Mundaka (Urdaibai)",
+  "production": {
+   "product": "products_v3_urdaibai_2024_10m/marea_eot20_g1",
+   "record_scenes": 197,
+   "record_first": "2022-01-01",
+   "record_last": "2026-10-31",
+   "record_period": [
+    "2022-01-01",
+    "2026-12-31"
+   ],
+   "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Bilbao3 (bil3, 29.6 km), the gauge median-demeaned",
+   "sections": [
+    {
+     "centre_km": 1.69,
+     "delay_min": 0.0
+    },
+    {
+     "centre_km": 4.27,
+     "delay_min": 9.6
+    },
+    {
+     "centre_km": 6.9,
+     "delay_min": 23.4
+    },
+    {
+     "centre_km": 10.33,
+     "delay_min": 96.7
+    }
+   ],
+   "mask_pixels": 55446,
+   "pixels_with_elevation": 37941
+  },
+  "emersion_period": {
+   "start": "2022-01-01",
+   "end": "2026-10-31",
+   "step_min": 1,
+   "minutes": 2541600,
+   "rule": "the record period of the production, cut to the Sentinel-2 archive (2015-06-23 to 2026-10-31)"
+  }
+ },
+ "domain": {
+  "kind": "hand-cleaned",
+  "rule": "Pixels with a MAREA elevation inside the intertidal mask cleaned by hand (value 1). Every layer of the site is drawn on these pixels and nowhere else.",
+  "mask": {
+   "file": "urdaibai_2024_n120_mascara_denoised.tif",
+   "sha256": "db24397fd06dc7e0110f0c2f13aa9602ab796c4c41078389bf082cc25d8aa4c1",
+   "values": "1 intertidal, 0 not intertidal, 255 no clear look",
+   "grid": "the native 10 m grid of the production (source_grid)"
+  },
+  "counts": {
+   "production_mask_px": 55446,
+   "before_px": 37941,
+   "cleaned_mask_px": 38823,
+   "after_px": 34038,
+   "removed_px": 3903,
+   "removed_pct": 10.29,
+   "removed_mask0_px": 3903,
+   "removed_mask255_px": 0,
+   "removed_groups": 1495,
+   "removed_largest_px": 141,
+   "holes_px": 4785,
+   "holes_outside_production_mask_px": 529,
+   "holes_failed_guards_px": 4256,
+   "hole_groups": 526,
+   "hole_groups_9px_or_less": 493,
+   "hole_largest_px": 1400
+  }
+ },
+ "grid": {
+  "crs": "EPSG:3857",
+  "width": 1805,
+  "height": 2131,
+  "transform": [
+   6.877992376341451,
+   0.0,
+   -304532.7895301407,
+   0.0,
+   -6.877992376341451,
+   5377660.669626229
+  ],
+  "pixel_size_3857_m": 6.877992376341451,
+  "pixel_size_ground_m": 5.0,
+  "oversampling": 2,
+  "bounds_3857": [
+   -304532.79,
+   5363003.668,
+   -292118.013,
+   5377660.67
+  ],
+  "bounds_4326": [
+   -2.7356646,
+   43.334357,
+   -2.6241408,
+   43.4300504
+  ],
+  "corners_4326": [
+   [
+    -2.7356646,
+    43.4300504
+   ],
+   [
+    -2.6241408,
+    43.4300504
+   ],
+   [
+    -2.6241408,
+    43.334357
+   ],
+   [
+    -2.7356646,
+    43.334357
+   ]
+  ],
+  "centre_4326": [
+   -2.679903,
+   43.382223
+  ],
+  "pixel_of_point": "col = floor((x - bounds_3857[0]) / pixel_size_3857_m), row = floor((bounds_3857[3] - y) / pixel_size_3857_m), with x, y in EPSG:3857"
+ },
+ "web_window": {
+  "rows": [
+   119,
+   2249
+  ],
+  "cols": [
+   0,
+   1804
+  ],
+  "of": "the web grid of the v1 layers (whole pixels)",
+  "v1_transform": [
+   6.877992376341451,
+   0.0,
+   -304532.7895301407,
+   0.0,
+   -6.877992376341451,
+   5378479.150719014
+  ]
+ },
+ "source_grid": {
+  "crs": "EPSG:32630",
+  "pixel_m": 10.0,
+  "shape": [
+   1504,
+   898
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   521440.0,
+   0.0,
+   -10.0,
+   4809200.0
+  ],
+  "crop_rows_cols": [
+   0,
+   1489,
+   0,
+   897
+  ],
+  "grid_from": "ndwi_cube_urdaibai_2022-2026_10m.nc"
+ },
+ "layer_order": [
+  "elevation",
+  "sigma",
+  "emersion",
+  "delay",
+  "mask"
+ ],
+ "layers": [
+  {
+   "id": "elevation",
+   "title": "Elevation",
+   "units": "m",
+   "description": "MAREA elevation z of each 10 m pixel: the water level at which the pixel turns from dry to wet in the Sentinel-2 archive, with the tide taken at the pixel (its own delay after the mouth). Metres above the zero of the tide boundary of the production (see vertical_reference). Drawn only on the pixels with a MAREA elevation inside the intertidal mask cleaned by hand.",
+   "files": {
+    "cog": "elevation.tif",
+    "values_png": "elevation_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "bytes": 456539
+   },
+   "values": {
+    "scale": 0.0001,
+    "offset": -3.0001,
+    "bytes": 90745,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "linear",
+    "domain": [
+     -2.2,
+     1.2
+    ],
+    "ticks": [
+     -2,
+     -1,
+     0,
+     1
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 136404,
+   "source_pixels_read_back": 34038,
+   "stats": {
+    "pixels": 34038,
+    "min": -2.1204,
+    "p02": -1.5912,
+    "median": -0.1359,
+    "p98": 0.7241,
+    "max": 0.9225
+   },
+   "vertical_reference": "zero of the tide boundary of the production: the EOT20 mean sea level (for the v3 productions, the mean of EOT20 and the median-demeaned nearest IOC tide gauge), approximately the local mean sea level over the production period; not the Spanish orthometric datum (NMMA, Alicante)"
+  },
+  {
+   "id": "sigma",
+   "title": "Uncertainty (sigma)",
+   "units": "m",
+   "description": "Width sigma of the fitted dry-to-wet transition of the pixel, the uncertainty of its elevation. The fit picks sigma from eight widths (0.03, 0.06, 0.10, 0.15, 0.22, 0.32, 0.45 and 0.65 m), so the layer has eight classes; a larger sigma is a less sharp transition. Drawn only on the pixels with a MAREA elevation inside the intertidal mask cleaned by hand.",
+   "files": {
+    "cog": "sigma.tif",
+    "values_png": "sigma_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "bytes": 319920
+   },
+   "values": {
+    "scale": 0.001,
+    "offset": -0.001,
+    "bytes": 54484,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "categorical",
+    "classes": [
+     {
+      "value": 0.03
+     },
+     {
+      "value": 0.06
+     },
+     {
+      "value": 0.1
+     },
+     {
+      "value": 0.15
+     },
+     {
+      "value": 0.22
+     },
+     {
+      "value": 0.32
+     },
+     {
+      "value": 0.45
+     },
+     {
+      "value": 0.65
+     }
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 136404,
+   "source_pixels_read_back": 34038,
+   "stats": {
+    "pixels": 34038,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.32,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  {
+   "id": "emersion",
+   "title": "Emersion time",
+   "units": "%",
+   "description": "Share of time the pixel is out of the water, P(h(t - tau) <= z) over the production period, with h the tide boundary of the production every minute and tau the delay of the pixel. The production does not store it: computed for this layer from z, tau and h. Drawn only on the pixels with a MAREA elevation inside the intertidal mask cleaned by hand.",
+   "files": {
+    "cog": "emersion.tif",
+    "values_png": "emersion_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "bytes": 452524
+   },
+   "values": {
+    "scale": 0.002,
+    "offset": -0.002,
+    "bytes": 99133,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "linear",
+    "domain": [
+     0.0,
+     100.0
+    ],
+    "ticks": [
+     0,
+     20,
+     40,
+     60,
+     80,
+     100
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 136404,
+   "source_pixels_read_back": 34038,
+   "stats": {
+    "pixels": 34038,
+    "min": 0.2587,
+    "p02": 4.5733,
+    "median": 45.8799,
+    "p98": 71.2654,
+    "max": 78.4166
+   }
+  },
+  {
+   "id": "delay",
+   "title": "Tidal delay (tau)",
+   "units": "min",
+   "description": "How much later than at the mouth the tide reaches the pixel. MAREA fits one delay per 3 km section of the distance from the mouth, on the wet and dry looks of the archive, smooths that profile along the distance (Gaussian kernel, 3 km), anchors it at 0 at the mouth and rounds it to the minute. Drawn only on the pixels with a MAREA elevation inside the intertidal mask cleaned by hand.",
+   "files": {
+    "cog": "delay.tif",
+    "values_png": "delay_values.png"
+   },
+   "cog": {
+    "dtype": "float32",
+    "nodata": -9999.0,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "bytes": 210712
+   },
+   "values": {
+    "scale": 0.1,
+    "offset": -0.1,
+    "bytes": 33770,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "linear",
+    "domain": [
+     0.0,
+     90.0
+    ],
+    "ticks": [
+     0.0,
+     15.0,
+     30.0,
+     45.0,
+     60.0,
+     75.0,
+     90.0
+    ],
+    "colours": "not stored here"
+   },
+   "web_pixels": 136404,
+   "source_pixels_read_back": 34038,
+   "stats": {
+    "pixels": 34038,
+    "min": 0.0,
+    "p02": 4.0,
+    "median": 16.0,
+    "p98": 50.0,
+    "max": 80.0
+   }
+  },
+  {
+   "id": "mask",
+   "title": "Intertidal mask",
+   "units": "1",
+   "description": "The domain of every layer of this site: the pixels with a MAREA elevation inside the intertidal mask cleaned by hand (value 1; 0 elsewhere in the frame).",
+   "files": {
+    "cog": "mask.tif",
+    "values_png": "mask_values.png"
+   },
+   "cog": {
+    "dtype": "uint8",
+    "nodata": 255,
+    "compression": "DEFLATE with predictor",
+    "blocksize": 256,
+    "overviews": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "bytes": 45156
+   },
+   "values": {
+    "scale": 1.0,
+    "offset": -1.0,
+    "bytes": 29875,
+    "encoding": "uint16 code in R (high byte) and G (low byte), B = 0",
+    "nodata_code": 0,
+    "decode": "value = offset + scale * (256 * R + G) when 256 * R + G > 0"
+   },
+   "colour_scale": {
+    "type": "single",
+    "value": 1,
+    "colours": "not stored here"
+   },
+   "web_pixels": 136404,
+   "source_pixels_read_back": 34038,
+   "stats": {
+    "pixels_inside": 34038,
+    "production_mask_px": 55446
+   }
+  }
+ ],
+ "vectors": [
+  {
+   "id": "tide_lines",
+   "title": "Tide lines",
+   "type": "lines",
+   "file": "tide_lines.geojson",
+   "levels_file": "tide_levels.json",
+   "crs": "EPSG:4326",
+   "decimals": 5,
+   "units": "m",
+   "value_property": "level_m",
+   "nmma_property": "level_nmma_m",
+   "label_property": "label",
+   "description": "Contours of the MAREA elevation map at the tidal datums of the site, inside the domain.",
+   "drawn": [
+    "MLWN",
+    "MSL"
+   ],
+   "features": 59,
+   "length_km": 19.67,
+   "bytes": 27278
+  },
+  {
+   "id": "cotidal",
+   "title": "Lines of equal delay",
+   "type": "lines",
+   "file": "cotidal.geojson",
+   "crs": "EPSG:4326",
+   "decimals": 5,
+   "units": "min",
+   "value_property": "tau_min",
+   "label_property": "label",
+   "step_min": 10,
+   "levels_min": [
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "features": 11,
+   "bytes": 3991
+  }
+ ],
+ "values_png_howto": "Each values PNG is an 8-bit RGB image on the grid of the site: code = 256 * R + G (B = 0); value = offset + scale * code when code > 0, and code 0 is no data. It has no colour profile or gamma chunk, so it decodes losslessly; in a browser, decode it with createImageBitmap with colorSpaceConversion and premultiplyAlpha set to none, draw it on a canvas and read getImageData.",
+ "licence": "CC BY-NC 4.0",
+ "attribution": "MAREA products by the authors of the MAREA project (see 3_productos/README.md), CC BY-NC 4.0. Contains modified Copernicus Sentinel-2 data processed in the Copernicus Data Space Ecosystem. Tide: EOT20 (Hart-Davis et al., 2021, Earth System Science Data 13, 3869-3884; CC BY 4.0) and, where stated, sea-level records of the IOC Sea Level Station Monitoring Facility (VLIZ/IOC-UNESCO).",
+ "provenance": {
+  "generated_by": "notebooks/validation/map_layers_hand_masks.ipynb",
+  "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+  "branch": "validacion-10m",
+  "uncommitted_changes": true,
+  "date_utc": "2026-11-23T14:16:30Z",
+  "versions": {
+   "python": "3.13.3",
+   "numpy": "2.4.6",
+   "pandas": "2.3.3",
+   "rasterio": "1.5.0",
+   "gdal": "3.12.1",
+   "pyproj": "3.7.2",
+   "Pillow": "12.2.0",
+   "scipy": "1.17.1",
+   "scikit-image": "0.26.0",
+   "shapely": "2.1.2",
+   "matplotlib": "3.10.9",
+   "pyintertidal": "0.1.0"
+  },
+  "inputs": [
+   {
+    "path": "results/map_layers/mundaka/manifest.json",
+    "sha256": "405971f3938838cba416a51d8ab445bc3bfd29b9f6ecfd13212b5083dd22fec3"
+   },
+   {
+    "path": "results/map_layers/mundaka/tide_levels.json",
+    "sha256": "ce09ac8a87e2b831e1fe2794fff393c417e2de445f5346d49698025e407585ee"
+   },
+   {
+    "path": "results/map_layers/mundaka/tide_lines.geojson",
+    "sha256": "196eb5ff4abf8b8c573f83539ce11924e817e2c8479223f11c1d695e69adb175"
+   },
+   {
+    "path": "results/map_layers/mundaka/elevation.tif",
+    "sha256": "50e9f96970cd5f5f26d3f05329ff80da06823a5f648cf1f19c7ef4a7e6298945"
+   },
+   {
+    "path": "results/map_layers/mundaka/sigma.tif",
+    "sha256": "68992f32804ac74da35c58ce5a79b149f64e5939d7894b22107d4eef6721be43"
+   },
+   {
+    "path": "results/map_layers/mundaka/emersion.tif",
+    "sha256": "f6b21ebac85203cc4c516f97529df6164f84c5fbb6b5340f2fc0b27b3fbc5146"
+   },
+   {
+    "path": "results/map_layers/mundaka/delay.tif",
+    "sha256": "b33768e69f4be2c5f76e8a2e587c20d0ee8bfae0615199949dc4e27526e1fd36"
+   },
+   {
+    "path": "results/map_layers/mundaka/mask.tif",
+    "sha256": "e9ba2709672575ccf874e28874ed02080f3edfc4b0771b466a7ba2d44703ed9c"
+   },
+   {
+    "path": "products_v3_urdaibai_2024_10m/marea_eot20_g1/marea.npz",
+    "sha256": "ac757d1d4dab06d32e70abd7a7de2204c7a97de51d23edc6b42c9696846f2e0f"
+   },
+   {
+    "path": "products_v3_urdaibai_2024_10m/marea_eot20_g1/result.json",
+    "sha256": "7f40c958b118f2fe57dc3a76e87e7ab361b16b89c835e4d0a03384cebc71219c"
+   },
+   {
+    "path": "data_v4/truth/pnoa_v3/fer_denoised/urdaibai_2024_n120_mascara_denoised.tif",
+    "sha256": "db24397fd06dc7e0110f0c2f13aa9602ab796c4c41078389bf082cc25d8aa4c1"
+   }
+  ]
+ },
+ "licence_note": "CC BY-NC 4.0: the tide boundary of this map mixes EOT20 with IOC Sea Level Station Monitoring Facility records, which are distributed under CC BY-NC 4.0, so the map may not be used commercially."
+}

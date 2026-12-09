@@ -1,0 +1,5 @@
+verdad,a1,a2_eo,a3,a2_esta_verdad,el_exceso_es_pendiente_y_praderas,resto_de_al_menos_0_1_m_no_explicado_por_la_imagen,b,c
+villaviciosa_2020,existe una parte de pendiente (huella),según la definición,"resto positivo de al menos 0,1 m",V_img: sin regla (V < 5 %); V_map: existe una parte de vegetación,no se cumple,se cumple,V_img: inconcluso; V_map: inconcluso (ventana),órbita 137: inconcluso (ventana)
+eo_2020,existe una parte de pendiente (huella),según la definición,la óptica explica el lecho llano desnudo,V_img: existe una parte de vegetación; V_map: inconcluso,no se cumple,no se cumple,V_img: ninguno; V_map: ninguno,una sola órbita
+foz_2016,existe una parte de pendiente (huella),según la definición,la óptica explica el lecho llano desnudo,V_img: existe una parte de vegetación; V_map: existe una parte de vegetación,no se cumple,no se cumple,V_img: inconcluso (ventana); V_map: ninguno,órbita 37: no la mueve
+urdaibai_2024,existe una parte de pendiente (huella),según la definición,la óptica explica el lecho llano desnudo,V_img: sin regla (V < 5 %); V_map: inconcluso,no se cumple,no se cumple,no se prueba,órbita 137: inconcluso (ventana)

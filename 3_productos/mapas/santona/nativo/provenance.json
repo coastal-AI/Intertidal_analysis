@@ -1,0 +1,99 @@
+{
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "site": "santona_wide",
+ "started_utc": "2026-11-23T22:07:45Z",
+ "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "tracked_changes": true,
+ "code_diff_vs_commit": "",
+ "python": "3.13.3",
+ "versions": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "scipy": "1.17.1",
+  "skimage": "0.26.0",
+  "xarray": "2025.1.1",
+  "pyintertidal": "0.1.0"
+ },
+ "mask_rule": {
+  "k": 3,
+  "passes": 1,
+  "edge": "reflect",
+  "ria": {
+   "family": "opening",
+   "param": 10,
+   "base": "M",
+   "gap": 3,
+   "mouth": true
+  }
+ },
+ "inputs": {
+  "logs/v2/claude/est10/est10_boxes.py": "5ab478aaa045dccc425fc0c9164089c11d65c46a4e8fac1e371a79b0634d6e35",
+  "est10_mask.py": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "results/est10/products_santona_wide_10m/overpass_times.json": "d7c7e7512a926da0c80c3d15480cac5e42cfeb77a1476db9cabe4d2a408d88ea",
+  "pyintertidal/marea.py": "d26974d6af68b82a25e188384d9a67baa59b16761de4e20fbebca0859dbd80ff",
+  "pyintertidal/boundary.py": "a752d090d6431f0c147506f7d0c409f741f70421c14eb560774ded1fdfdde532",
+  "pyintertidal/geometry.py": "da56e6b5954f74a94498056be66a6279524dbb1fcc9670da2257f90299b26964",
+  "pyintertidal/gauges.py": "2782969c355e223ee91e6498c29397fac690656676daf5146e053a6f5556d370",
+  "experiments/v3/datum_nmma.py": "04417469de11955b5f982a66e0eb3676dc851a8528df0a4ec61ff086f54bd5a3",
+  "results/scene_rule_choice/decision.json": "44c4551ccdab1c65cd43ed6d3e5c00876ea709a2d3403cbdd1b45502769d8713",
+  "data_v4/gauges/ioc_san2_2023-01-01_2025-12-31.json": "3ee87293dddd7d1849d146deb5e365b674c5a16f9f2a96fff4154bd4f1fbb381"
+ },
+ "finished_utc": "2026-11-23T22:45:38Z",
+ "minutes": 37.9,
+ "outputs": {
+  "results/est10/products_santona_wide_10m/comparison_eot20_g1/marea_effect_by_band.csv": {
+   "bytes": 205,
+   "sha256": "3661f860ddedd40e75c1b8ef28f8f438ebe85552ab28bde970dfdb8c1490d861"
+  },
+  "results/est10/products_santona_wide_10m/comparison_eot20_g1/products.npz": {
+   "bytes": 782393,
+   "sha256": "1d5ff3c41c9d761b0e1e98b60575f5f4db132e7259b8bc2ef837676a0cc94a36"
+  },
+  "results/est10/products_santona_wide_10m/datum_nmma.json": {
+   "bytes": 6221,
+   "sha256": "9eb09768a76b0a5aa711f1c0666d93328ad95dbc0cc25c27d48cbb6745edd3d6"
+  },
+  "results/est10/products_santona_wide_10m/datum_nmma_scenes.csv": {
+   "bytes": 9861,
+   "sha256": "ab531fa93a9e8f3641acf03764f0957776c9527923f9f7cf906811f3c4685654"
+  },
+  "results/est10/products_santona_wide_10m/est10_checks.json": {
+   "bytes": 4357,
+   "sha256": "26622c98d62e7f82fefbfade7cca96b21edf66150914532b75cd2bd6cc6372f7"
+  },
+  "results/est10/products_santona_wide_10m/est10_edges.csv": {
+   "bytes": 213,
+   "sha256": "d2ea4301808294ac60b8a966f9e9cab8fb6bc6408abb79efdf51b45e35d18d31"
+  },
+  "results/est10/products_santona_wide_10m/est10_mask_flags.npz": {
+   "bytes": 214374,
+   "sha256": "7ca7e5f0738cbc25040d70bc527e40336eb68692dddcdf18ff0877f43960d24e"
+  },
+  "results/est10/products_santona_wide_10m/marea_eot20_g1/figure.png": {
+   "bytes": 120649,
+   "sha256": "c448a839fdb699cef8c603b4506602b9b15ff505637f97cd76a16ca1a933502f"
+  },
+  "results/est10/products_santona_wide_10m/marea_eot20_g1/marea.npz": {
+   "bytes": 600899,
+   "sha256": "d8073982429c1d9aebccd212920e47c88c5ceedb75eee76a2d408b7026d80cf0"
+  },
+  "results/est10/products_santona_wide_10m/marea_eot20_g1/result.json": {
+   "bytes": 3776,
+   "sha256": "8f8ff2e871cde040f85ca792575426bb873acfdfdbd5544970e9b853c99cf26d"
+  },
+  "results/est10/products_santona_wide_10m/marea_extract.npz": {
+   "bytes": 300152575,
+   "sha256": "7365f826b6701f2997b45c4ad745e32c27f8a4ac5d0a13f63a0a3a08cb8837b2"
+  },
+  "results/est10/products_santona_wide_10m/quicklook_santona_wide.png": {
+   "bytes": 226315,
+   "sha256": "827081a1bc0490a47de1915fafba3005cf7e9a2558ba9980a4dccf487fe7f3ef"
+  },
+  "results/est10/products_santona_wide_10m/v3_production.json": {
+   "bytes": 2584,
+   "sha256": "ee7424c1b09df95f0b86843577fd14a7298017fd56bf86f21a3335741390c070"
+  }
+ },
+ "cube_sha256": "558c05c02ded88a9339e0d2f41ac2be25377c9a350a0bb49999e83d6c8b226bf"
+}

@@ -1,0 +1,199 @@
+{
+ "site": "mogro",
+ "product": "results/est10/products_mogro_10m/marea_eot20_g1",
+ "boundary": "consensus EOT20 + san2",
+ "boundary_tag": "eot20_g1",
+ "mouth_side": "north+west",
+ "box": {
+  "west": -3.996,
+  "south": 43.39,
+  "east": -3.9,
+  "north": 43.47
+ },
+ "counts": {
+  "cube_scenes": 483,
+  "usable_dates": 111,
+  "record_scenes": 111,
+  "record_first": "2021-01-16",
+  "record_last": "2026-10-14",
+  "mask_px": 21596,
+  "pipeline_mask_px": 28311,
+  "px_with_z": 16288,
+  "coverage": 0.7542137432857937,
+  "area_with_z_km2": 1.6288,
+  "level_range_m": [
+   -2.250925423622131,
+   1.1321125030517578
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   2.09,
+   4.554985207035859
+  ],
+  "px_per_section": [
+   15193,
+   3672
+  ],
+  "tau_fit_min": [
+   0.0,
+   54.45353151389085
+  ],
+  "tau_applied_min": [
+   0.0,
+   54.45353151389085
+  ],
+  "tau_lo_min": [
+   0.0,
+   36.350717467656686
+  ],
+  "tau_hi_min": [
+   0.0,
+   85.41118079566996
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 35.0,
+  "tau_px_median": 16.0,
+  "px_shifted": 18865,
+  "s_max_km": 6.279016017913818,
+  "negative_sections_clipped": false
+ },
+ "published": null,
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 425,
+   "sea_px": 413,
+   "intertidal_px": 12,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 436,
+   "length_px": 4,
+   "sea_px": 0,
+   "intertidal_px": 4,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 445,
+   "length_px": 96,
+   "sea_px": 77,
+   "intertidal_px": 19,
+   "reaches_mouth": true,
+   "open_sea": false
+  },
+  {
+   "edge": "west",
+   "sea_edge": true,
+   "first_px": 0,
+   "length_px": 322,
+   "sea_px": 319,
+   "intertidal_px": 3,
+   "reaches_mouth": true,
+   "open_sea": true
+  }
+ ],
+ "no_mouth_path": {
+  "px": 2731,
+  "share": 0.12645860344508242,
+  "largest_pieces_px": [
+   1399,
+   533,
+   52,
+   49,
+   39
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 21596,
+  "median_px": 20993,
+  "kept_px": 19732,
+  "removed_by_median_px": 603,
+  "removed_by_ria_px": 1261,
+  "kept_share": 0.9136877199481386,
+  "kept_with_z": 15312,
+  "coverage_in_kept": 0.7759983782688019,
+  "open_sea_on_landward_edges_px": {
+   "south": 0,
+   "east": 0
+  }
+ },
+ "holes": {
+  "px": 4420,
+  "share_of_kept": 0.22400162173119806,
+  "patches": 147,
+  "largest_px": [
+   1702,
+   1386,
+   513,
+   136,
+   98
+  ],
+  "patches_ge_1ha": 4,
+  "few_looks_share": 0.0
+ },
+ "gauge": {
+  "planned": "san2",
+  "nearest": "san2",
+  "distance_km": 13.162540248267481,
+  "in_boundary": true,
+  "cached_files": [
+   "ioc_san2_2023-01-01_2025-12-31.json"
+  ],
+  "first": "2023-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.5405405405405406,
+  "reads_by_year": {
+   "2021": 0.0,
+   "2022": 0.0,
+   "2023": 1.0,
+   "2024": 1.0,
+   "2025": 0.9629629629629629,
+   "2026": 0.0
+  }
+ },
+ "datum": {
+  "C_m": null,
+  "C_minus_Z0_m": 2.935130263883781,
+  "gauge": "san2",
+  "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+  "n_scenes_used": 58,
+  "uncertainty_1sigma_m": null
+ },
+ "flags": [
+  {
+   "code": "b_false_mouth",
+   "text": "a second exit on the north sea edge at px 445-541 (77 px of permanent water not joined to the open sea): it seeds the distance as a mouth"
+  },
+  {
+   "code": "b_cut_mask",
+   "text": "13% of the mask has no water path to the mouth (no distance, so the boundary clock): largest isolated pieces [1399, 533, 52] px"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 4,420 px (22% of the cleaned mask), largest patches [1702, 1386, 513] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_partial",
+   "text": "the cached san2 record (2023-01-01 to 2026-01-01) reads at 54% of the record scenes: EOT20 alone in [2021, 2022, 2026]"
+  },
+  {
+   "code": "no_C",
+   "text": "C not computed: experiments/v3/datum_nmma.py has no Z0 (CERO REDMAR above NMMA) for san2; C = Z0 + (+2.9351) m once Z0 is known"
+  }
+ ],
+ "written_utc": "2026-11-23T23:14:52Z"
+}

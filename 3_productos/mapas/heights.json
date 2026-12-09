@@ -1,0 +1,167 @@
+{
+ "schema": "marea-heights/1",
+ "what": "Heights in m above NMMA (mean sea level at Alicante) = height above the zero of the map + C. Where C is null, heights stay above the mean sea level of the tide model at the site.",
+ "sites": {
+  "corme": {
+   "datum": "NMMA",
+   "C_m": 0.3205,
+   "sigma_m": 0.055,
+   "scenes": 106,
+   "record_scenes": 131,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 106 of its 131 images",
+   "gauge_distance_km": 62.0,
+   "rule": "the tide level of this map is EOT20 alone: C from the non-tidal level of the gauge, by the rule used at Villaviciosa",
+   "licence": "CC BY 4.0"
+  },
+  "noia": {
+   "datum": "NMMA",
+   "C_m": 0.3112,
+   "sigma_m": 0.055,
+   "scenes": 113,
+   "record_scenes": 143,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 113 of its 143 images",
+   "gauge_distance_km": 93.5,
+   "rule": "the tide level of this map is EOT20 alone: C from the non-tidal level of the gauge, by the rule used at Villaviciosa",
+   "licence": "CC BY 4.0"
+  },
+  "betanzos": {
+   "datum": "NMMA",
+   "C_m": 0.3258,
+   "sigma_m": 0.055,
+   "scenes": 143,
+   "record_scenes": 189,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 143 of its 189 images",
+   "gauge_distance_km": 16.0,
+   "rule": "the tide level of this map is EOT20 alone: C from the non-tidal level of the gauge, by the rule used at Villaviciosa",
+   "licence": "CC BY 4.0"
+  },
+  "ferrol": {
+   "datum": "NMMA",
+   "C_m": 0.3359,
+   "sigma_m": 0.047,
+   "scenes": 130,
+   "record_scenes": 171,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 130 of its 171 images",
+   "gauge_distance_km": 2.0,
+   "rule": "the gauge is part of the tide level of this map",
+   "licence": "CC BY-NC 4.0"
+  },
+  "ortigueira": {
+   "datum": "NMMA",
+   "C_m": 0.3436,
+   "sigma_m": 0.047,
+   "scenes": 92,
+   "record_scenes": 130,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 92 of its 130 images",
+   "gauge_distance_km": 40.3,
+   "rule": "the gauge is part of the tide level of this map",
+   "licence": "CC BY-NC 4.0"
+  },
+  "foz": {
+   "datum": "NMMA",
+   "C_m": 0.3151,
+   "sigma_m": 0.047,
+   "scenes": 137,
+   "record_scenes": 140,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 137 of its 140 images",
+   "licence": "CC BY-NC 4.0"
+  },
+  "eo": {
+   "datum": "NMMA",
+   "C_m": 0.324,
+   "sigma_m": 0.047,
+   "scenes": 111,
+   "record_scenes": 114,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 111 of its 114 images",
+   "licence": "CC BY-NC 4.0"
+  },
+  "villaviciosa": {
+   "datum": "NMMA",
+   "C_m": 0.3778,
+   "sigma_m": 0.055,
+   "scenes": 91,
+   "record_scenes": 97,
+   "gauge": "Ferrol (IOC fer2)",
+   "source": "Mean difference between the Ferrol tide gauge (IOC fer2), tied to NMMA, and the tide level of this map, at 91 of its 97 images",
+   "licence": "CC BY 4.0"
+  },
+  "tina_menor": {
+   "datum": "NMMA",
+   "C_m": 0.3739,
+   "sigma_m": 0.055,
+   "scenes": 56,
+   "record_scenes": 123,
+   "gauge": "Santander (IOC san2)",
+   "source": "Mean difference between the Santander tide gauge (IOC san2), tied to NMMA, and the tide level of this map, at 56 of its 123 images",
+   "gauge_distance_km": 55.7,
+   "rule": "the gauge is part of the tide level of this map; its zero is tied to NMMA through the REDNAP-tied mean sea level of 2011 on the coast and the REDMAR datum sheet of Santander 2, because its benchmark has only a 1998 tie",
+   "licence": "CC BY-NC 4.0"
+  },
+  "san_vicente": {
+   "datum": "NMMA",
+   "C_m": 0.3737,
+   "sigma_m": 0.055,
+   "scenes": 51,
+   "record_scenes": 117,
+   "gauge": "Santander (IOC san2)",
+   "source": "Mean difference between the Santander tide gauge (IOC san2), tied to NMMA, and the tide level of this map, at 51 of its 117 images",
+   "gauge_distance_km": 50.2,
+   "rule": "the gauge is part of the tide level of this map; its zero is tied to NMMA through the REDNAP-tied mean sea level of 2011 on the coast and the REDMAR datum sheet of Santander 2, because its benchmark has only a 1998 tie",
+   "licence": "CC BY-NC 4.0"
+  },
+  "mogro": {
+   "datum": "NMMA",
+   "C_m": 0.3771,
+   "sigma_m": 0.055,
+   "scenes": 58,
+   "record_scenes": 111,
+   "gauge": "Santander (IOC san2)",
+   "source": "Mean difference between the Santander tide gauge (IOC san2), tied to NMMA, and the tide level of this map, at 58 of its 111 images",
+   "gauge_distance_km": 13.2,
+   "rule": "the gauge is part of the tide level of this map; its zero is tied to NMMA through the REDNAP-tied mean sea level of 2011 on the coast and the REDMAR datum sheet of Santander 2, because its benchmark has only a 1998 tie",
+   "licence": "CC BY-NC 4.0"
+  },
+  "santander": {
+   "datum": "NMMA",
+   "C_m": 0.3689,
+   "sigma_m": 0.055,
+   "scenes": 50,
+   "record_scenes": 99,
+   "gauge": "Santander (IOC san2)",
+   "source": "Mean difference between the Santander tide gauge (IOC san2), tied to NMMA, and the tide level of this map, at 50 of its 99 images",
+   "gauge_distance_km": 4.7,
+   "rule": "the gauge is part of the tide level of this map; its zero is tied to NMMA through the REDNAP-tied mean sea level of 2011 on the coast and the REDMAR datum sheet of Santander 2, because its benchmark has only a 1998 tie",
+   "licence": "CC BY-NC 4.0"
+  },
+  "santona": {
+   "datum": "NMMA",
+   "C_m": 0.375,
+   "sigma_m": 0.055,
+   "scenes": 104,
+   "record_scenes": 176,
+   "gauge": "Santander (IOC san2)",
+   "source": "Mean difference between the Santander tide gauge (IOC san2), tied to NMMA, and the tide level of this map, at 104 of its 176 images",
+   "gauge_distance_km": 25.8,
+   "rule": "the gauge is part of the tide level of this map; its zero is tied to NMMA through the REDNAP-tied mean sea level of 2011 on the coast and the REDMAR datum sheet of Santander 2, because its benchmark has only a 1998 tie",
+   "licence": "CC BY-NC 4.0"
+  },
+  "mundaka": {
+   "datum": "NMMA",
+   "C_m": 0.3742,
+   "sigma_m": 0.042,
+   "scenes": 184,
+   "record_scenes": 197,
+   "gauge": "Bilbao (IOC bil3)",
+   "source": "Mean difference between the Bilbao tide gauge (IOC bil3), tied to NMMA, and the tide level of this map, at 184 of its 197 images",
+   "licence": "CC BY-NC 4.0"
+  }
+ },
+ "licence": "per site: CC BY-NC 4.0 where the tide boundary used IOC records, CC BY 4.0 elsewhere"
+}

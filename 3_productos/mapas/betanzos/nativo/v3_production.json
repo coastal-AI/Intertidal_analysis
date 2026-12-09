@@ -1,0 +1,114 @@
+{
+ "key": "betanzos",
+ "pipeline": "est10 production: the production of validation v3, maps only (no truth)",
+ "config": {
+  "key": "betanzos",
+  "site": "betanzos",
+  "years": [
+   2022,
+   2026
+  ],
+  "period": [
+   "2022-01-01",
+   "2026-12-31"
+  ],
+  "cube": "results/est10/ndwi_cube_betanzos_2022-2026_10m.nc",
+  "box": {
+   "west": -8.3,
+   "south": 43.265,
+   "east": -8.17,
+   "north": 43.4
+  },
+  "out": "results/est10/products_betanzos_10m",
+  "overpass": "results/est10/products_betanzos_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "coru",
+  "nearest_gauge": "cor2",
+  "mouth_side": "north",
+  "min_scenes": 40,
+  "maps_only": true,
+  "truth": null,
+  "boxes_file": "logs/v2/claude/est10/est10_boxes.py"
+ },
+ "design": "est10 (2026-11-23): the v3 production pipeline on the ten est10 cubes",
+ "template": "notebooks/validation/v3_production_site.ipynb (sections 0-9); est10 changes: the configuration from est10_boxes.py, the boundary from the cached gauge record only, no network",
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "git_commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "git_dirty": true,
+ "cube": {
+  "path": "results/est10/ndwi_cube_betanzos_2022-2026_10m.nc",
+  "bytes": 3369494824,
+  "scenes": 762,
+  "shape": [
+   1510,
+   1069
+  ],
+  "first": "2022-01-02",
+  "last": "2026-11-22"
+ },
+ "usable_dates": 189,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "EOT20",
+ "boundary_members": [],
+ "boundary_tag": "eot20_g0",
+ "gauge_record": {
+  "code": "coru",
+  "cached_files": [
+   "ioc_coru_2025-09-27_2025-12-31.json"
+  ],
+  "first": null,
+  "last": null,
+  "reads_at_record_scenes": 0.0
+ },
+ "marea": {
+  "record_scenes": 189,
+  "pixels": 77551,
+  "pixels_with_z": 48009,
+  "band_centres_km": [
+   1.31,
+   5.143086578651023,
+   7.255304832720502,
+   10.265437226013978,
+   12.434406922210682
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   0.0,
+   9.26738047505775,
+   13.313130828226518
+  ],
+  "tau_used_min": [
+   0.0,
+   0.0,
+   0.0,
+   9.26738047505775,
+   13.313130828226518
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   4.279047142322224,
+   5.801887649237971
+  ],
+  "tau_hi_min": [
+   0.0,
+   0.0,
+   0.0,
+   13.85191165842605,
+   23.450904315558667
+  ]
+ },
+ "extraction": {
+  "path": "results/est10/products_betanzos_10m/marea_extract.npz",
+  "keep_px": 77551,
+  "dates": 762
+ },
+ "products": "results/est10/products_betanzos_10m/comparison_eot20_g0/products.npz",
+ "marea_dir": "results/est10/products_betanzos_10m/marea_eot20_g0",
+ "pyintertidal": "0.1.0"
+}

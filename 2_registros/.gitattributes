@@ -1,0 +1,3 @@
+# Literal copies of records: keep their bytes, including CRLF line endings, exactly as in the source.
+protocolos/*.md -text
+historia/*.md -text

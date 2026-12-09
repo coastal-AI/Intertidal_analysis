@@ -1,0 +1,66 @@
+site,frame,reading,rule,a,b,metric,d_point,n90_reachable,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+elbe,all,0,R1,NIDEM,MAREA-0,rmse,-0.11133264963634976,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,0,R1,NIDEM,MAREA-0,sd,-0.006482835313002394,False,tied [truth-sensitive],tied,not reachable,tied,tied,tied,better,tied,,False,True
+elbe,all,0,R1,DEA_t0,MAREA-0,rmse,-0.16951404680480336,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,0,R1,DEA_t0,MAREA-0,sd,-0.012110680690055164,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,0,R1,CXR_t0,MAREA-0,rmse,-0.30031562093785713,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,0,R1,CXR_t0,MAREA-0,sd,-0.13377652073229132,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.11035532279382854,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,all,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.06334159492792527,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,all,own,R1 (R4),NIDEM,MAREA V0,rmse,0.08999245384588445,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,all,own,R1 (R4),NIDEM,MAREA V0,sd,0.037214467772633764,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,all,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.1843762668550013,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,own,R1 (R4),DEA 0.1,MAREA V0,sd,-0.045694400447852945,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.42727354703776865,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.1373374340447142,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.021457072544470046,False,the delay helps [truth-sensitive],the delay helps,not reachable,the delay helps,the delay helps,the delay helps,no clear change,the delay helps,,False,True
+elbe,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.01513078805526158,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,outer,0,R1,NIDEM,MAREA-0,rmse,-0.03503879469074539,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,0,R1,NIDEM,MAREA-0,sd,0.03847527116640315,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,outer,0,R1,DEA_t0,MAREA-0,rmse,-0.07963222416580362,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,0,R1,DEA_t0,MAREA-0,sd,0.04092971838482132,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,outer,0,R1,CXR_t0,MAREA-0,rmse,-0.2764177954316253,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,0,R1,CXR_t0,MAREA-0,sd,-0.11005377757638271,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.05809745255385923,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,outer,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.007413565463836008,False,no clear change [truth-sensitive],no clear change,not reachable,no clear change,no clear change,no clear change,the delay helps,no clear change,,False,True
+elbe,outer,own,R1 (R4),NIDEM,MAREA V0,rmse,0.11625335022957306,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,outer,own,R1 (R4),NIDEM,MAREA V0,sd,0.02950544792445628,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,outer,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.060925699648725906,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.025003087646854827,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,outer,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.2972787657898778,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.058725712225478344,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.04339782599164105,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,0.007483951061062338,False,hurts [1 km: no clear change] [truth-sensitive],hurts,not reachable,no clear change,hurts,hurts,no clear change,hurts [1 km: no clear change],,False,True
+elbe,middle,0,R1,NIDEM,MAREA-0,rmse,-0.17082310443743426,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,0,R1,NIDEM,MAREA-0,sd,-0.011346324164500682,False,better [1 km: tied],better,not reachable,tied,better,better,better,better [1 km: tied],,False,False
+elbe,middle,0,R1,DEA_t0,MAREA-0,rmse,-0.2459246463087172,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,0,R1,DEA_t0,MAREA-0,sd,-0.010006879899469384,False,better [1 km: tied],better,not reachable,tied,better,better,better,better [1 km: tied],,False,False
+elbe,middle,0,R1,CXR_t0,MAREA-0,rmse,-0.36821109362658005,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,0,R1,CXR_t0,MAREA-0,sd,-0.17310702254388166,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.15408300522234114,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,middle,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.0994364713626178,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,middle,own,R1 (R4),NIDEM,MAREA V0,rmse,0.07271631343214247,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,middle,own,R1 (R4),NIDEM,MAREA V0,sd,0.07089750587274721,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,middle,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.24724740543348167,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.021861919010607744,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,middle,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.5559177196331916,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.10756055129365355,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.005636336645041262,False,no clear change,no clear change,not reachable,no clear change,no clear change,no clear change,no clear change,no clear change,,False,False
+elbe,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.02836160109894792,False,the delay helps [truth-sensitive],the delay helps,not reachable,the delay helps,the delay helps,the delay helps,no clear change,the delay helps,,False,True
+elbe,inner,0,R1,NIDEM,MAREA-0,rmse,-0.2514602483452467,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,0,R1,NIDEM,MAREA-0,sd,0.020735560566034317,False,tied [truth-sensitive],tied,not reachable,tied,tied,tied,worse,tied,,False,True
+elbe,inner,0,R1,DEA_t0,MAREA-0,rmse,-0.30660278765412985,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,0,R1,DEA_t0,MAREA-0,sd,-0.09377946302659462,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,0,R1,CXR_t0,MAREA-0,rmse,-0.01913028309253495,False,tied,tied,not reachable,tied,tied,tied,tied,tied,,False,False
+elbe,inner,0,R1,CXR_t0,MAREA-0,sd,-0.20620898490940642,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.21447132219030451,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,inner,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.28645129576572426,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,inner,own,R1 (R4),NIDEM,MAREA V0,rmse,0.08028283302506867,False,worse [1 km: tied] [truth-sensitive],worse,not reachable,tied,worse,worse,tied,worse [1 km: tied],,False,True
+elbe,inner,own,R1 (R4),NIDEM,MAREA V0,sd,0.13156429359485078,False,worse,worse,not reachable,worse,worse,worse,worse,worse,,False,False
+elbe,inner,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.5469800413831187,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.01655050129070257,False,tied,tied,not reachable,tied,tied,tied,tied,tied,,False,False
+elbe,inner,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.4981310467327329,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.49556191047903697,False,better,better,not reachable,better,better,better,better,better,,False,False
+elbe,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,0.020315187805488355,False,no clear change,no clear change,not reachable,no clear change,no clear change,no clear change,no clear change,no clear change,,False,False
+elbe,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.2322784978846678,False,the delay helps,the delay helps,not reachable,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,,False,False
+elbe,,,R2,,,,,,not decisive [truth-sensitive],not decisive,not reachable,not decisive,not decisive,not decisive,decisive,not decisive,,False,True

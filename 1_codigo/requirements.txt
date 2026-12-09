@@ -1,0 +1,42 @@
+# Python 3.13. Versions with which the tests passed on 2026-12-09; newer minor versions should work.
+
+# arrays, tables and the data cube
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+xarray==2025.1.1
+zarr==3.2.1
+numcodecs==0.16.5
+dask==2026.6.0
+netCDF4==1.7.4            # reads the netCDF files that openEO delivers, before they become Zarr stores
+h5netcdf==1.8.1
+
+# maps, coordinates and geometry
+pyproj==3.7.2
+rasterio==1.5.0
+affine==2.4.0
+shapely==2.1.2
+scikit-image==0.26.0
+
+# tide model (EOT20 through pyTMD)
+eo-tides==0.10.4
+pyTMD==2.2.9.1
+
+# download: openEO on the Copernicus Data Space Ecosystem and its STAC catalogue
+openeo==0.50.0
+requests==2.34.2
+urllib3
+
+# figures, settings, parallel work
+matplotlib==3.10.9
+PyYAML==6.0.3
+joblib==1.5.3
+
+# running the notebooks (papermill is optional: scripts/run_campaign.py falls back to nbclient)
+nbformat==5.10.4
+nbclient==0.11.0
+ipykernel
+papermill
+
+# tests
+pytest

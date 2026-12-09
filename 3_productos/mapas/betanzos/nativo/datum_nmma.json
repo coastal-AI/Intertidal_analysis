@@ -1,0 +1,247 @@
+{
+ "what": "The datum constant C of the est10 betanzos production (results/est10/products_betanzos_10m/marea_eot20_g0): z_NMMA = z_level + C, in m above NMMA (REDNAP, mean sea level at Alicante)",
+ "rule": "experiments/v3/datum_nmma.py, unchanged (zero_of_scenes, villaviciosa_zero, mean_25h, Z0, MSL2011_NMMA, FER2_MSL2011): zero_k = Z0 + 0.5 D_k + 0.5 med where the gauge reads at scene k and Z0 + D_k where it does not; for an EOT20-alone level zero_k = 0.288 + (D_k - 2.161), D_k at Ferrol2; D_k the 25-h mean of the gauge (m above its CERO REDMAR) minus EOT20 at the box centroid around scene k (NaN under 80 % of the 5-min steps); C is the mean of zero_k over the scenes; the production has one window, its record",
+ "status": "ok",
+ "production": {
+  "folder": "results/est10/products_betanzos_10m/marea_eot20_g0",
+  "record_n": 189,
+  "first": "2022-01-12",
+  "last": "2026-11-06",
+  "level": "EOT20 alone",
+  "boundary": "EOT20",
+  "eot20_point_lat_lon": [
+   43.332499999999996,
+   -8.235
+  ],
+  "overpass": "results/est10/products_betanzos_10m/overpass_times.json"
+ },
+ "gauge": "fer2",
+ "gauge_role": "non-tidal level only (EOT20-alone rule)",
+ "gauge_distance_km": 16.01372288689687,
+ "Z0_m": -1.88,
+ "median_subtracted_m": null,
+ "msl2011_nmma_m": 0.288,
+ "fer2_msl2011_m": 2.161,
+ "C_m": 0.32576240468089834,
+ "C_minus_Z0_m": null,
+ "n_scenes_used": 143,
+ "D_missing": 46,
+ "gauge_at_scene": 0.0,
+ "scenes_without_D": [
+  {
+   "date": "2022-01-12",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-01-14",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-01-19",
+   "window_share": 0.6655518394648829
+  },
+  {
+   "date": "2022-08-12",
+   "window_share": 0.36789297658862874
+  },
+  {
+   "date": "2023-07-13",
+   "window_share": 0.48494983277591974
+  },
+  {
+   "date": "2025-01-18",
+   "window_share": 0.0
+  },
+  {
+   "date": "2025-02-05",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-01-18",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-04",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-17",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-21",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-22",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-24",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-27",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-03-31",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-03",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-06",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-08",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-26",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-05-20",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-05-26",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-05-31",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-07",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-17",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-27",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-02",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-05",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-22",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-27",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-29",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-08-06",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-08-11",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-08-16",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-08-18",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-03",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-05",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-13",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-20",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-23",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-25",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-10-28",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-11-02",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-11-06",
+   "window_share": 0.0
+  }
+ ],
+ "spread": {
+  "sd_scene_zero_m": 0.07801394862658781,
+  "se_mean_m": 0.006523854120808771,
+  "bootstrap_95_m": [
+   0.31298831185110954,
+   0.33876667507463676
+  ],
+  "n_boot": 20000,
+  "seed": 20261123,
+  "of": "zero_m",
+  "by_year": {
+   "2022": {
+    "mean_m": 0.2800754065570477,
+    "n": 29
+   },
+   "2023": {
+    "mean_m": 0.33609879222928096,
+    "n": 40
+   },
+   "2024": {
+    "mean_m": 0.3400948306911446,
+    "n": 35
+   },
+   "2025": {
+    "mean_m": 0.3362709311757125,
+    "n": 39
+   }
+  }
+ },
+ "uncertainty_1sigma_m": 0.055,
+ "uncertainty_by_analogy_with": "villaviciosa_2020 (EOT20 alone, Ferrol2 non-tidal level)"
+}

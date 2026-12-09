@@ -1,0 +1,311 @@
+{
+ "schema": "marea-layers-index/3",
+ "status": "public candidates, pending the review of the authors; the sites drawn on an automatic mask are preliminary",
+ "crs": "EPSG:3857",
+ "layers": [
+  "elevation",
+  "sigma",
+  "emersion",
+  "delay",
+  "mask"
+ ],
+ "domains": {
+  "hand-cleaned": "Pixels with a MAREA elevation inside the intertidal mask cleaned by hand (value 1). Every layer of the site is drawn on these pixels and nowhere else.",
+  "automatic": "Pixels with a MAREA elevation inside an automatic intertidal mask: the mask of the production (the pixels seen wet in 10 to 90 % of more than 30 clear Sentinel-2 looks), cleaned by a fixed rule without any hand editing: a 3 x 3 median filter removes isolated pixels, then only the pieces connected to the estuary, which reaches the open sea at its mouth, are kept. Every layer of the site is drawn on these pixels and nowhere else."
+ },
+ "licence": "per site: CC BY-NC 4.0 where the tide boundary used IOC records, CC BY 4.0 elsewhere",
+ "attribution": "MAREA products by the authors of the MAREA project (see 3_productos/README.md). Contains modified Copernicus Sentinel-2 data processed in the Copernicus Data Space Ecosystem. Tide: EOT20 (Hart-Davis et al., 2021, Earth System Science Data 13, 3869-3884; CC BY 4.0) and, where stated, sea-level records of the IOC Sea Level Station Monitoring Facility (VLIZ/IOC-UNESCO).",
+ "provenance": {
+  "generated_by": "notebooks/validation/est10_layers.ipynb",
+  "commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+  "branch": "validacion-10m",
+  "uncommitted_changes": true,
+  "library_uncommitted_changes": false,
+  "date_utc": "2026-11-24T09:58:06Z",
+  "versions": {
+   "python": "3.13.3",
+   "numpy": "2.4.6",
+   "pandas": "2.3.3",
+   "rasterio": "1.5.0",
+   "gdal": "3.12.1",
+   "pyproj": "3.7.2",
+   "xarray": "2025.1.1",
+   "Pillow": "12.2.0",
+   "scipy": "1.17.1",
+   "scikit-image": "0.26.0",
+   "shapely": "2.1.2",
+   "matplotlib": "3.10.9",
+   "pyintertidal": "0.1.0",
+   "pyTMD": "",
+   "eo-tides": "0.10.4"
+  }
+ },
+ "sites": [
+  {
+   "id": "corme",
+   "name": "Corme",
+   "long_name": "Ría de Corme e Laxe",
+   "manifest": "corme/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -9.0300824,
+    43.2115596,
+    -8.8959459,
+    43.3000885
+   ],
+   "centre_4326": [
+    -8.963014,
+    43.25584
+   ],
+   "preliminary": true,
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "noia",
+   "name": "Noia",
+   "long_name": "Ría de Noia (inner part)",
+   "manifest": "noia/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -8.9901044,
+    42.7374299,
+    -8.849704,
+    42.8375022
+   ],
+   "centre_4326": [
+    -8.919904,
+    42.787486
+   ],
+   "preliminary": true,
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "betanzos",
+   "name": "Betanzos",
+   "long_name": "Ría de Betanzos",
+   "manifest": "betanzos/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -8.3014314,
+    43.2793265,
+    -8.1982345,
+    43.4009584
+   ],
+   "centre_4326": [
+    -8.249833,
+    43.340173
+   ],
+   "preliminary": true,
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "ferrol",
+   "name": "Ferrol",
+   "long_name": "Ría de Ferrol",
+   "manifest": "ferrol/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -8.3233205,
+    43.4387414,
+    -8.1486404,
+    43.5194101
+   ],
+   "centre_4326": [
+    -8.23598,
+    43.479089
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "ortigueira",
+   "name": "Ortigueira",
+   "long_name": "Ría de Ortigueira",
+   "manifest": "ortigueira/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -7.9067321,
+    43.6594616,
+    -7.7876861,
+    43.7511796
+   ],
+   "centre_4326": [
+    -7.847209,
+    43.705338
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "foz",
+   "name": "Foz",
+   "long_name": "Ría de Foz",
+   "manifest": "foz/manifest.json",
+   "domain": "hand-cleaned",
+   "bounds_4326": [
+    -7.3020313,
+    43.536036,
+    -7.2127058,
+    43.6013405
+   ],
+   "centre_4326": [
+    -7.257369,
+    43.568697
+   ],
+   "preliminary": false,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "eo",
+   "name": "Eo",
+   "long_name": "Ría del Eo",
+   "manifest": "eo/manifest.json",
+   "domain": "hand-cleaned",
+   "bounds_4326": [
+    -7.0983001,
+    43.4450761,
+    -6.9805166,
+    43.5642386
+   ],
+   "centre_4326": [
+    -7.039408,
+    43.504687
+   ],
+   "preliminary": false,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "villaviciosa",
+   "name": "Villaviciosa",
+   "long_name": "Ría de Villaviciosa",
+   "manifest": "villaviciosa/manifest.json",
+   "domain": "hand-cleaned",
+   "bounds_4326": [
+    -5.4369485,
+    43.488053,
+    -5.3470836,
+    43.5523636
+   ],
+   "centre_4326": [
+    -5.392016,
+    43.520217
+   ],
+   "preliminary": false,
+   "licence": "CC BY 4.0"
+  },
+  {
+   "id": "tina_menor",
+   "name": "Tina Menor",
+   "long_name": "Ría de Tina Menor",
+   "manifest": "tina_menor/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -4.4963294,
+    43.3645537,
+    -4.4459596,
+    43.4056516
+   ],
+   "centre_4326": [
+    -4.471145,
+    43.385106
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "san_vicente",
+   "name": "San Vicente",
+   "long_name": "Ría de San Vicente de la Barquera",
+   "manifest": "san_vicente/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -4.441619,
+    43.3521444,
+    -4.358749,
+    43.4059984
+   ],
+   "centre_4326": [
+    -4.400184,
+    43.379077
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "mogro",
+   "name": "Mogro",
+   "long_name": "Ría de Mogro",
+   "manifest": "mogro/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -3.9973483,
+    43.4006882,
+    -3.941184,
+    43.4705322
+   ],
+   "centre_4326": [
+    -3.969266,
+    43.43562
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "santander",
+   "name": "Santander",
+   "long_name": "Bahía de Santander",
+   "manifest": "santander/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -3.8443101,
+    43.3885568,
+    -3.6788499,
+    43.4813977
+   ],
+   "centre_4326": [
+    -3.76158,
+    43.434995
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "santona",
+   "name": "Santoña",
+   "long_name": "Marismas de Santoña",
+   "manifest": "santona/manifest.json",
+   "domain": "automatic",
+   "bounds_4326": [
+    -3.5231891,
+    43.3469826,
+    -3.3989662,
+    43.4817298
+   ],
+   "centre_4326": [
+    -3.461078,
+    43.414394
+   ],
+   "preliminary": true,
+   "licence": "CC BY-NC 4.0"
+  },
+  {
+   "id": "mundaka",
+   "name": "Mundaka",
+   "long_name": "Ría de Mundaka (Urdaibai)",
+   "manifest": "mundaka/manifest.json",
+   "domain": "hand-cleaned",
+   "bounds_4326": [
+    -2.7356646,
+    43.334357,
+    -2.6241408,
+    43.4300504
+   ],
+   "centre_4326": [
+    -2.679903,
+    43.382223
+   ],
+   "preliminary": false,
+   "licence": "CC BY-NC 4.0"
+  }
+ ]
+}

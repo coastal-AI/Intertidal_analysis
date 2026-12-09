@@ -1,0 +1,224 @@
+{
+ "site": "ortigueira",
+ "product": "results/est10/products_ortigueira_10m/marea_eot20_g1",
+ "boundary": "consensus EOT20 + fer2",
+ "boundary_tag": "eot20_g1",
+ "mouth_side": "north",
+ "box": {
+  "west": -7.91,
+  "south": 43.64,
+  "east": -7.79,
+  "north": 43.75
+ },
+ "counts": {
+  "cube_scenes": 761,
+  "usable_dates": 130,
+  "record_scenes": 130,
+  "record_first": "2022-01-12",
+  "record_last": "2026-11-06",
+  "mask_px": 119092,
+  "pipeline_mask_px": 105214,
+  "px_with_z": 93149,
+  "coverage": 0.7821600107479931,
+  "area_with_z_km2": 9.3149,
+  "level_range_m": [
+   -2.023384382247925,
+   1.2664943014462788
+  ]
+ },
+ "delays": {
+  "band_km": 3.0,
+  "centres_km": [
+   1.76,
+   5.07,
+   7.400782104868031,
+   9.961858582251288,
+   12.385290039756365
+  ],
+  "px_per_section": [
+   12111,
+   20408,
+   43637,
+   34637,
+   3637
+  ],
+  "tau_fit_min": [
+   0.0,
+   3.760362968512904,
+   15.863750890952035,
+   22.1717449086166,
+   29.02205705340026
+  ],
+  "tau_applied_min": [
+   0.0,
+   3.760362968512904,
+   15.863750890952035,
+   22.1717449086166,
+   29.02205705340026
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   13.183911641952365,
+   18.814203288368127,
+   24.24415992063219
+  ],
+  "tau_hi_min": [
+   0.0,
+   8.195501294485942,
+   18.226198411796386,
+   24.70937466764641,
+   31.825456482907487
+  ],
+  "n_boot": 30,
+  "tau_px_min": 0.0,
+  "tau_px_max": 25.0,
+  "tau_px_median": 14.0,
+  "px_shifted": 114430,
+  "s_max_km": 12.990142822265625,
+  "negative_sections_clipped": false
+ },
+ "published": {
+  "published_min": 40,
+  "lines": {
+   "inner ría (Santa María +50) minus mouth (Cariño +10), after A Coruña": 40
+  },
+  "note": "Santa María de Ortigueira +50 min and Cariño +10 min after A Coruña: about +40 min inside",
+  "inner_sections_km": [
+   7.400782104868031,
+   9.961858582251288,
+   12.385290039756365
+  ],
+  "inner_applied_min": [
+   15.863750890952035,
+   22.1717449086166,
+   29.02205705340026
+  ],
+  "inner_fitted_min": [
+   15.863750890952035,
+   22.1717449086166,
+   29.02205705340026
+  ],
+  "inner_boot_range_min": [
+   13.183911641952365,
+   31.825456482907487
+  ],
+  "max_applied_min": 29.02205705340026,
+  "max_px_min": 25.0,
+  "within_pm10": true
+ },
+ "edges": [
+  {
+   "edge": "north",
+   "sea_edge": true,
+   "first_px": 363,
+   "length_px": 622,
+   "sea_px": 580,
+   "intertidal_px": 42,
+   "reaches_mouth": true,
+   "open_sea": true
+  },
+  {
+   "edge": "east",
+   "sea_edge": false,
+   "first_px": 0,
+   "length_px": 184,
+   "sea_px": 179,
+   "intertidal_px": 5,
+   "reaches_mouth": true,
+   "open_sea": true
+  }
+ ],
+ "no_mouth_path": {
+  "px": 4662,
+  "share": 0.03914620629429349,
+  "largest_pieces_px": [
+   3564,
+   283,
+   171,
+   145,
+   78
+  ]
+ },
+ "cleaned": {
+  "rule": "median 3x3, 1 pass, edge reflect, cleaned = median(M) & M; then ria: open sea by opening 10 px, linked through M + estuary water, gaps up to 2 x 3 px bridged (not through the open sea), the ria touches the open sea",
+  "module": "est10_mask.py",
+  "module_sha256": "75c0b36e5bf71f7c503aa312b48a7afa1fd9bfce9f81d0bef5e40e1eab555838",
+  "mask_px": 119092,
+  "median_px": 116501,
+  "kept_px": 116326,
+  "removed_by_median_px": 2591,
+  "removed_by_ria_px": 175,
+  "kept_share": 0.9767742585564102,
+  "kept_with_z": 92485,
+  "coverage_in_kept": 0.795050117772467,
+  "open_sea_on_landward_edges_px": {
+   "south": 0,
+   "west": 0,
+   "east": 169
+  }
+ },
+ "holes": {
+  "px": 23841,
+  "share_of_kept": 0.20494988222753296,
+  "patches": 1207,
+  "largest_px": [
+   3958,
+   3007,
+   2045,
+   1415,
+   978
+  ],
+  "patches_ge_1ha": 30,
+  "few_looks_share": 0.00020972274652908854
+ },
+ "gauge": {
+  "planned": "fer2",
+  "nearest": "fer2",
+  "distance_km": 40.27737200428131,
+  "in_boundary": true,
+  "cached_files": [
+   "ioc_fer2_2015-01-01_2019-12-31.json",
+   "ioc_fer2_2017-01-01_2023-12-31.json",
+   "ioc_fer2_2023-01-01_2025-12-31.json",
+   "ioc_fer2_2025-09-27_2025-12-31.json"
+  ],
+  "first": "2015-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.7307692307692307,
+  "reads_by_year": {
+   "2022": 0.8095238095238095,
+   "2023": 1.0,
+   "2024": 0.96875,
+   "2025": 0.9130434782608695,
+   "2026": 0.0
+  }
+ },
+ "datum": {
+  "C_m": 0.34357030134521993,
+  "C_minus_Z0_m": 2.22357030134522,
+  "gauge": "fer2",
+  "status": "ok",
+  "n_scenes_used": 92,
+  "uncertainty_1sigma_m": 0.047
+ },
+ "flags": [
+  {
+   "code": "mask_open_sea_landward",
+   "text": "the mask rule takes wide water on landward edge(s) as open sea: {'east': 169} px"
+  },
+  {
+   "code": "c_holes",
+   "text": "holes on the flats: 23,841 px (20% of the cleaned mask), largest patches [3958, 3007, 2045] px (1 px = 0.01 ha)"
+  },
+  {
+   "code": "gauge_partial",
+   "text": "the cached fer2 record (2015-01-01 to 2026-01-01) reads at 73% of the record scenes: EOT20 alone in [2026]"
+  },
+  {
+   "code": "C_partial",
+   "text": "C from 92 of 130 record scenes (the others have no gauge data around them)"
+  }
+ ],
+ "written_utc": "2026-11-23T23:13:27Z"
+}

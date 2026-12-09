@@ -1,0 +1,116 @@
+{
+ "key": "santander",
+ "pipeline": "est10 production: the production of validation v3, maps only (no truth)",
+ "config": {
+  "key": "santander",
+  "site": "santander",
+  "years": [
+   2021,
+   2026
+  ],
+  "period": [
+   "2021-01-01",
+   "2026-12-31"
+  ],
+  "cube": "results/est10/ndwi_cube_santander_2021-2026_10m.nc",
+  "box": {
+   "west": -3.88,
+   "south": 43.36,
+   "east": -3.68,
+   "north": 43.48
+  },
+  "out": "results/est10/products_santander_10m",
+  "overpass": "results/est10/products_santander_10m/overpass_times.json",
+  "tide_model": "EOT20",
+  "n_gauges": 1,
+  "judges": [],
+  "expected_gauge": "san2",
+  "nearest_gauge": "san2",
+  "mouth_side": "north",
+  "min_scenes": 40,
+  "maps_only": true,
+  "truth": null,
+  "boxes_file": "logs/v2/claude/est10/est10_boxes.py"
+ },
+ "design": "est10 (2026-11-23): the v3 production pipeline on the ten est10 cubes",
+ "template": "notebooks/validation/v3_production_site.ipynb (sections 0-9); est10 changes: the configuration from est10_boxes.py, the boundary from the cached gauge record only, no network",
+ "notebook": "notebooks/validation/est10_production_site.ipynb",
+ "git_commit": "8defd3e9d9f57827d8f6a7001d7dc1be5d68dc1e",
+ "git_dirty": true,
+ "cube": {
+  "path": "results/est10/ndwi_cube_santander_2021-2026_10m.nc",
+  "bytes": 2801299512,
+  "scenes": 483,
+  "shape": [
+   1349,
+   1632
+  ],
+  "first": "2021-01-01",
+  "last": "2026-11-21"
+ },
+ "usable_dates": 99,
+ "scene_rule": "transition",
+ "ndwi_threshold": 0.0,
+ "boundary": "consensus EOT20 + san2",
+ "boundary_members": [
+  "san2"
+ ],
+ "boundary_tag": "eot20_g1",
+ "gauge_record": {
+  "code": "san2",
+  "cached_files": [
+   "ioc_san2_2023-01-01_2025-12-31.json"
+  ],
+  "first": "2023-01-01T00:01:00",
+  "last": "2026-01-01T00:00:00",
+  "reads_at_record_scenes": 0.5151515151515151
+ },
+ "marea": {
+  "record_scenes": 99,
+  "pixels": 120381,
+  "pixels_with_z": 93965,
+  "band_centres_km": [
+   0.97,
+   4.96534054609519,
+   7.420163773909301,
+   9.921646096690711,
+   12.862367235014643
+  ],
+  "tau_fit_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_used_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_lo_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tau_hi_min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3066587996612524
+  ]
+ },
+ "extraction": {
+  "path": "results/est10/products_santander_10m/marea_extract.npz",
+  "keep_px": 120381,
+  "dates": 483
+ },
+ "products": "results/est10/products_santander_10m/comparison_eot20_g1/products.npz",
+ "marea_dir": "results/est10/products_santander_10m/marea_eot20_g1",
+ "pyintertidal": "0.1.0"
+}

@@ -1,0 +1,255 @@
+{
+ "what": "The datum constant C of the est10 santander production (results/est10/products_santander_10m/marea_eot20_g1): z_NMMA = z_level + C, in m above NMMA (REDNAP, mean sea level at Alicante)",
+ "rule": "experiments/v3/datum_nmma.py, unchanged (zero_of_scenes, villaviciosa_zero, mean_25h, Z0, MSL2011_NMMA, FER2_MSL2011): zero_k = Z0 + 0.5 D_k + 0.5 med where the gauge reads at scene k and Z0 + D_k where it does not; for an EOT20-alone level zero_k = 0.288 + (D_k - 2.161), D_k at Ferrol2; D_k the 25-h mean of the gauge (m above its CERO REDMAR) minus EOT20 at the box centroid around scene k (NaN under 80 % of the 5-min steps); C is the mean of zero_k over the scenes; the production has one window, its record",
+ "status": "not computed: no Z0 for san2 in experiments/v3/datum_nmma.py",
+ "production": {
+  "folder": "results/est10/products_santander_10m/marea_eot20_g1",
+  "record_n": 99,
+  "first": "2021-03-02",
+  "last": "2026-10-14",
+  "level": "0.5 EOT20 + 0.5 (G - med) where the gauge reads within 1 h, EOT20 alone elsewhere",
+  "boundary": "consensus EOT20 + san2",
+  "eot20_point_lat_lon": [
+   43.42,
+   -3.7800000000000007
+  ],
+  "overpass": "results/est10/products_santander_10m/overpass_times.json"
+ },
+ "gauge": "san2",
+ "gauge_role": "boundary member",
+ "gauge_distance_km": 4.673796993987122,
+ "Z0_m": null,
+ "median_subtracted_m": 2.961,
+ "msl2011_nmma_m": null,
+ "fer2_msl2011_m": null,
+ "C_m": null,
+ "C_minus_Z0_m": 2.9269025080817217,
+ "n_scenes_used": 50,
+ "D_missing": 49,
+ "gauge_at_scene": 0.5151515151515151,
+ "scenes_without_D": [
+  {
+   "date": "2021-03-02",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-05-11",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-05-31",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-06-05",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-06-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-06-15",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-06-20",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-07-05",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-07-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-10-08",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-10-13",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-10-23",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-10-28",
+   "window_share": 0.0
+  },
+  {
+   "date": "2021-12-17",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-01-06",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-01-26",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-04-06",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-04-16",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-04-26",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-06-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-06-15",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-07-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-07-15",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-07-30",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-08-09",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-08-19",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-10-03",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-10-23",
+   "window_share": 0.0
+  },
+  {
+   "date": "2022-12-17",
+   "window_share": 0.0
+  },
+  {
+   "date": "2025-10-12",
+   "window_share": 0.4983277591973244
+  },
+  {
+   "date": "2026-04-10",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-15",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-20",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-25",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-04-30",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-05-07",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-14",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-16",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-24",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-06-26",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-04",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-06",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-07-19",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-08-18",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-12",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-14",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-22",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-09-24",
+   "window_share": 0.0
+  },
+  {
+   "date": "2026-10-14",
+   "window_share": 0.0
+  }
+ ],
+ "spread": {
+  "sd_scene_zero_m": 0.04055101774370806,
+  "se_mean_m": 0.005734779926118396,
+  "bootstrap_95_m": [
+   2.9160518583912816,
+   2.938333808940184
+  ],
+  "n_boot": 20000,
+  "seed": 20261123,
+  "of": "zero_minus_Z0_m",
+  "by_year": {
+   "2023": {
+    "mean_m": 2.9408490579699427,
+    "n": 19
+   },
+   "2024": {
+    "mean_m": 2.9222821836295165,
+    "n": 10
+   },
+   "2025": {
+    "mean_m": 2.9164843555410482,
+    "n": 21
+   }
+  }
+ },
+ "uncertainty_1sigma_m": null,
+ "uncertainty_by_analogy_with": null
+}

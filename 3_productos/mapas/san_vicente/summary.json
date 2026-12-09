@@ -1,0 +1,102 @@
+{
+ "site": "san_vicente",
+ "name": "Ría de San Vicente de la Barquera",
+ "licence": "CC BY-NC 4.0",
+ "status": "preliminary public candidate (automatic mask, no accuracy assessment), pending the review of the authors",
+ "domain": "automatic",
+ "record_scenes": 117,
+ "record_first": "2021-01-06",
+ "record_last": "2026-11-06",
+ "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Santander (san2, 50.2 km), the gauge median-demeaned; EOT20 alone where the cached gauge record has no sample within 1 h (the gauge reads at 45 % of the record scenes)",
+ "pixels_with_elevation": 32245,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 1341,
+  "height": 1199,
+  "transform": [
+   6.879230982164991,
+   0.0,
+   -494438.7662202979,
+   0.0,
+   -6.879230982164991,
+   5373974.538384798
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32630",
+  "shape": [
+   733,
+   661
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   383270.0,
+   0.0,
+   -10.0,
+   4806800.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3737,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 32245,
+    "min": -1.9681,
+    "p02": -1.4741,
+    "median": 0.2199,
+    "p98": 0.7845,
+    "max": 0.9963
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 32245,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.22,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 32245,
+    "min": 0.7411,
+    "p02": 6.6169,
+    "median": 55.6422,
+    "p98": 73.9615,
+    "max": 81.2707
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 32245,
+    "min": 0.0,
+    "p02": 2.0,
+    "median": 5.0,
+    "p98": 12.0,
+    "max": 13.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 32245,
+    "production_mask_px": 39764
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.055,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

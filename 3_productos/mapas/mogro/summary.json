@@ -1,0 +1,102 @@
+{
+ "site": "mogro",
+ "name": "Ría de Mogro",
+ "licence": "CC BY-NC 4.0",
+ "status": "preliminary public candidate (automatic mask, no accuracy assessment), pending the review of the authors",
+ "domain": "automatic",
+ "record_scenes": 111,
+ "record_first": "2021-01-16",
+ "record_last": "2026-10-14",
+ "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Santander (san2, 13.2 km), the gauge median-demeaned; EOT20 alone where the cached gauge record has no sample within 1 h (the gauge reads at 54 % of the record scenes)",
+ "pixels_with_elevation": 15312,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 908,
+  "height": 1555,
+  "transform": [
+   6.885656875802665,
+   0.0,
+   -444982.7761102572,
+   0.0,
+   -6.885656875802665,
+   5383868.11064067
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32630",
+  "shape": [
+   899,
+   788
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   419330.0,
+   0.0,
+   -10.0,
+   4813500.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.3771,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 15312,
+    "min": -1.9748,
+    "p02": -1.6986,
+    "median": -0.2487,
+    "p98": 0.6488,
+    "max": 0.925
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 15312,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.32,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 15312,
+    "min": 0.7105,
+    "p02": 2.9163,
+    "median": 43.1072,
+    "p98": 69.0287,
+    "max": 78.9355
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 15312,
+    "min": 0.0,
+    "p02": 9.0,
+    "median": 16.0,
+    "p98": 28.0,
+    "max": 34.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 15312,
+    "production_mask_px": 21596
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.055,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

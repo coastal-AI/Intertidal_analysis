@@ -1,0 +1,102 @@
+{
+ "site": "eo",
+ "name": "Ría del Eo",
+ "licence": "CC BY-NC 4.0",
+ "status": "public candidate, pending the review of the authors",
+ "domain": "hand-cleaned",
+ "record_scenes": 114,
+ "record_first": "2017-01-25",
+ "record_last": "2023-12-30",
+ "tide_boundary": "mean of the EOT20 ocean tide model at the box centroid and the IOC tide gauge Ferrol2 (fer2, 97.6 km), the gauge median-demeaned",
+ "pixels_with_elevation": 42964,
+ "layers_grid": {
+  "crs": "EPSG:3857",
+  "width": 1902,
+  "height": 2653,
+  "transform": [
+   6.8935812519205975,
+   0.0,
+   -790179.14760713,
+   0.0,
+   -6.8935812519205975,
+   5398252.885176248
+  ]
+ },
+ "native_grid": {
+  "crs": "EPSG:32629",
+  "shape": [
+   1576,
+   927
+  ],
+  "transform": [
+   10.0,
+   0.0,
+   653800.0,
+   0.0,
+   -10.0,
+   4827200.0
+  ],
+  "pixel_m": 10.0
+ },
+ "nmma_offset_C_m": 0.324,
+ "layers": {
+  "elevation": {
+   "file": "elevation.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 42964,
+    "min": -1.8054,
+    "p02": -1.6057,
+    "median": -0.4743,
+    "p98": 0.8569,
+    "max": 0.99
+   }
+  },
+  "sigma": {
+   "file": "sigma.tif",
+   "units": "m",
+   "stats": {
+    "pixels": 42964,
+    "min": 0.03,
+    "p02": 0.03,
+    "median": 0.32,
+    "p98": 0.65,
+    "max": 0.65
+   }
+  },
+  "emersion": {
+   "file": "emersion.tif",
+   "units": "%",
+   "stats": {
+    "pixels": 42964,
+    "min": 1.2459,
+    "p02": 3.2595,
+    "median": 36.3734,
+    "p98": 77.5463,
+    "max": 82.2138
+   }
+  },
+  "delay": {
+   "file": "delay.tif",
+   "units": "min",
+   "stats": {
+    "pixels": 42964,
+    "min": 0.0,
+    "p02": 0.0,
+    "median": 0.0,
+    "p98": 0.0,
+    "max": 0.0
+   }
+  },
+  "mask": {
+   "file": "mask.tif",
+   "units": "1",
+   "stats": {
+    "pixels_inside": 42964,
+    "production_mask_px": 87331
+   }
+  }
+ },
+ "nmma_offset_sigma_m": 0.047,
+ "nmma_rule": "height above NMMA = layer value + C (C null: no NMMA tie)"
+}

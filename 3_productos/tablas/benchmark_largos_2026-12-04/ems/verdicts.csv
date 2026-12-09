@@ -1,0 +1,66 @@
+site,frame,reading,rule,a,b,metric,d_point,n90_reachable,verdict,n75,n90,km1,c_plus_sd,c_minus_sd,strict,final,datum_flips,datum_sensitive,strict_truth_changes_it
+ems,all,0,R1,NIDEM,MAREA-0,rmse,-0.13015158893224044,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,0,R1,NIDEM,MAREA-0,sd,0.02009002726850115,True,inconclusive (window),worse,better,worse,worse,worse,not applicable,inconclusive (window),,False,False
+ems,all,0,R1,DEA_t0,MAREA-0,rmse,-0.17756218147602443,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,0,R1,DEA_t0,MAREA-0,sd,0.0005321825688987258,True,tied,tied,tied,tied,tied,tied,not applicable,tied,,False,False
+ems,all,0,R1,CXR_t0,MAREA-0,rmse,-0.18666754604556735,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,0,R1,CXR_t0,MAREA-0,sd,-0.15504694256445706,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.05422336669958838,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,all,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.07050906808001028,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,all,own,R1 (R4),NIDEM,MAREA V0,rmse,0.09946422300444413,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,all,own,R1 (R4),NIDEM,MAREA V0,sd,0.1385513773242301,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,all,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.11328352529255548,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.07819861546031384,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,all,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.5031882245449876,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.07402186353188839,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.11359207679242511,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,all,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.150787223147185,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,outer,0,R1,NIDEM,MAREA-0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R1,NIDEM,MAREA-0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R1,DEA_t0,MAREA-0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R1,DEA_t0,MAREA-0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R1,CXR_t0,MAREA-0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R1,CXR_t0,MAREA-0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R3,MAREA-0 τ=0,MAREA-0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,0,R3,MAREA-0 τ=0,MAREA-0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R1 (R4),NIDEM,MAREA V0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R1 (R4),NIDEM,MAREA V0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R1 (R4),DEA 0.1,MAREA V0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R1 (R4),DEA 0.1,MAREA V0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R1 (R4),CXR 0.2,MAREA V0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R1 (R4),CXR 0.2,MAREA V0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,outer,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,,True,no gauge,no gauge,no gauge,no gauge,no gauge,no gauge,not applicable,no gauge,,False,False
+ems,middle,0,R1,NIDEM,MAREA-0,rmse,-0.10372462417705175,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,middle,0,R1,NIDEM,MAREA-0,sd,0.016570409351039178,True,inconclusive (window),worse,better,worse,worse,worse,not applicable,inconclusive (window),,False,False
+ems,middle,0,R1,DEA_t0,MAREA-0,rmse,-0.13414187606500177,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,middle,0,R1,DEA_t0,MAREA-0,sd,-0.0035353143017359534,True,tied,tied,tied,tied,tied,tied,not applicable,tied,,False,False
+ems,middle,0,R1,CXR_t0,MAREA-0,rmse,-0.1294259894910464,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,middle,0,R1,CXR_t0,MAREA-0,sd,-0.12550370848649614,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,middle,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.031518202887628466,True,inconclusive (window),the delay helps,no clear change,the delay helps,the delay helps,the delay helps,not applicable,inconclusive (window),,False,False
+ems,middle,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.05504217145686907,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,middle,own,R1 (R4),NIDEM,MAREA V0,rmse,0.14423319251422734,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,middle,own,R1 (R4),NIDEM,MAREA V0,sd,0.13319444719548063,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,middle,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.025188820228619346,True,tied,tied,tied,tied,tied,tied,not applicable,tied,,False,False
+ems,middle,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.09189496136343187,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,middle,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.4114735036824724,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,middle,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.0696080576185002,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.13495005868705656,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,middle,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.10374405807233111,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,inner,0,R1,NIDEM,MAREA-0,rmse,-0.1969402142584467,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,inner,0,R1,NIDEM,MAREA-0,sd,0.053504050013522264,True,inconclusive (window),worse,better,worse,worse,worse,not applicable,inconclusive (window),,False,False
+ems,inner,0,R1,DEA_t0,MAREA-0,rmse,-0.2836657481762453,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,inner,0,R1,DEA_t0,MAREA-0,sd,0.07094291449748924,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,inner,0,R1,CXR_t0,MAREA-0,rmse,-0.3220709200092107,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,inner,0,R1,CXR_t0,MAREA-0,sd,-0.19983449791815067,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,inner,0,R3,MAREA-0 τ=0,MAREA-0,rmse,-0.11063030723274031,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,inner,0,R3,MAREA-0 τ=0,MAREA-0,sd,-0.10279763512188889,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,inner,own,R1 (R4),NIDEM,MAREA V0,rmse,-0.020224129250996814,True,inconclusive (window),tied,better,tied,tied,tied,not applicable,inconclusive (window),,False,False
+ems,inner,own,R1 (R4),NIDEM,MAREA V0,sd,0.17287954010067824,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,inner,own,R1 (R4),DEA 0.1,MAREA V0,rmse,-0.3346944519002881,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,inner,own,R1 (R4),DEA 0.1,MAREA V0,sd,0.15085086189252536,True,worse,worse,worse,worse,worse,worse,not applicable,worse,,False,False
+ems,inner,own,R1 (R4),CXR 0.2,MAREA V0,rmse,-0.7452643930552274,True,better,better,better,better,better,better,not applicable,better,,False,False
+ems,inner,own,R1 (R4),CXR 0.2,MAREA V0,sd,-0.015069457766452576,True,tied,tied,tied,tied,tied,tied,not applicable,tied,,False,False
+ems,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,rmse,-0.04340514573663712,True,inconclusive (window),no clear change,the delay helps,no clear change,no clear change,no clear change,not applicable,inconclusive (window),,False,False
+ems,inner,own,R3 (R4),MAREA V0 τ=0,MAREA V0,sd,-0.18233782006640303,True,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,the delay helps,not applicable,the delay helps,,False,False
+ems,,,R2,,,,,,not decisive,not decisive,not decisive,not decisive,not decisive,not decisive,not applicable,not decisive,,False,False
