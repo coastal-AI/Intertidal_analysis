@@ -59,14 +59,14 @@ código y dónde están. Los símbolos de las fórmulas están en [`METODO.md`, 
 |---|---|---|
 | **Curva de inundación** | `_fit_block` | NDWI = a + b·Φ((h − z)/σ): el NDWI de un píxel frente al nivel h que le llega. |
 | **Cota** | `z`, `z_v0` | La altura del fondo del píxel (m sobre el cero de la marea en la bocana). |
-| **Anchura** | `sigma` | Lo gradual que es el paso de seco a mojado (m): relieve dentro del píxel y ruido. |
+| **Anchura** | `sigma` | Lo gradual que es el paso de seco a mojado (m). Mezcla el relieve dentro del píxel con los errores de la marea, del retardo o de la hora; no es el relieve ni una barra de error. |
 | **a, b** | `fit_a`, `fit_b` | Nivel de NDWI en seco y salto de seco a mojado de la curva. |
 | **Guardas** | `min_obs`, `min_b`, `max_b`, `max_a` | Mínimos de un ajuste aceptable: 8 miradas, 0,15 < b < 2,5 y abs(a) < 2,5. |
 | **Regla de calidad** | `QUALITY_MIN_BRACKET = 3` | Al menos 3 miradas despejadas con el nivel por debajo de la cota y 3 por encima. |
 | **V0** | `z_v0` | La cota leída en el punto medio de la curva. Es la de los mapas de producción. |
 | **MAREA-0** | `z_marea0` | La cota leída donde la curva cruza NDWI = 0: h0 = z + σ·Φ⁻¹(−a/b). Es la de las validaciones desde el 22-11-2026. |
 | **Cota sin retardo** | `z_no_delay` | La misma inversión con la marea de la bocana sin retrasar, para ver qué cambia el retardo. |
-| **Limpieza de la máscara** | `masks.clean_production`, `mask_clean` | Mediana 3 × 3 y conexión con la ría por la bocana. Solo quita píxeles; no cambia ninguna cota. |
+| **Limpieza de la máscara** | `masks.clean_production`, `mask_clean` | Mediana 3 × 3 y conexión con la ría: el trozo que toca el mar abierto, que es el mar ancho que llega a cualquier borde del marco (no usa `mouth_side`). Solo quita píxeles; no cambia ninguna cota. |
 | **Curva hipsométrica** | `hypsometry.curve_with_uncertainty` | El área por debajo de cada cota, con una banda que sale de la anchura de cada píxel. |
 
 ## Alturas y validación

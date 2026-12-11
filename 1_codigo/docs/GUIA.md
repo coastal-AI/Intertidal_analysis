@@ -104,7 +104,7 @@ Los GeoTIFF están en la rejilla del cubo: UTM, 10 m, float32, sin dato = NaN.
 
 | Síntoma | Causa probable | Qué hacer |
 |---|---|---|
-| «menos de 40 escenas con hora de paso: no hay mapa» | Pocos años descargados o un estuario muy nuboso | Sube `target_scenes` u `oldest_year` en el cuaderno 01 y descarga más años. |
+| «menos de 40 escenas con hora de paso: no hay mapa» | Pocos años descargados o un estuario muy nuboso | Sube `target_scenes` o baja `oldest_year` en el cuaderno 01 y descarga más años. |
 | `FileNotFoundError` del mareógrafo | Falta su registro en `gauges_dir` | Deja `gauge = ''` (solo EOT20) o copia el registro a `gauges_dir`. |
 | Error con EOT20 | Falta el modelo o la carpeta está mal | Comprueba `tide_model_dir/EOT20/ocean_tides/*.nc`. |
 | La bocana sale en un río | `mouth_side = 'any'` con un río que sale por un borde | Indica el borde del mar en `mouth_side`. |
