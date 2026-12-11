@@ -46,10 +46,10 @@ medio de EOT20, o la media de EOT20 y del mareógrafo sin su mediana). Altura so
 (nivel medio en Alicante) = valor de la capa + C (`heights.json`, `summary.json`).
 
 **Código que las hace.** En esta rama: [`1_codigo/notebooks/02_marea_map.ipynb`](../1_codigo/notebooks/02_marea_map.ipynb),
-sección 18 (Products). Estas capas concretas salieron de los cuadernos antiguos
+sección 18 (Productos). Estas capas concretas salieron de los cuadernos antiguos
 `notebooks/validation/est10_layers.ipynb` (diez sitios, 24-11-2026) y del cuaderno de capas con
 máscaras depuradas a mano (cuatro sitios, 23-11-2026; en los manifiestos,
-`map_layers_hand_masks.ipynb`); equivalente en `1_codigo/notebooks/02_marea_map.ipynb`, sección 18.
+`map_layers_hand_masks.ipynb`). El cuaderno 02 da las mismas cotas, anchuras, retardos y máscara en la rejilla nativa de 10 m (sección 18); la reproyección web y la capa de emersión eran pasos de esos cuadernos de capas y no están en `1_codigo/`.
 
 **Registro.** Aprobación de los diez estuarios automáticos (23-11-2026) y regla de dibujar los
 cuatro sitios validados dentro de las máscaras depuradas a mano (23-11-2026):

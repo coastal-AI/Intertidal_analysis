@@ -4,12 +4,12 @@ import json
 from pathlib import Path
 
 NOTEBOOK = Path(__file__).resolve().parents[1] / "notebooks" / "02_marea_map.ipynb"
-SECTIONS = ["1 Parameters", "2 Setup", "3 Study area", "4 The data cube", "5 Water threshold",
-            "6 Scene screening", "7 Water frequency and intertidal pixels", "8 Tide at the mouth",
-            "9 Overpass times and tide per scene", "10 Wet/dry record", "11 Mouth, distance and sections",
-            "12 Delay per section", "13 Delay of each pixel", "14 Elevation (V0) and quality rule",
-            "15 Reading at NDWI = 0 (MAREA-0)", "16 Mask cleaning", "17 Heights in NMMA", "18 Products",
-            "19 Quick looks", "20 Provenance"]
+SECTIONS = ["1 Parámetros", "2 Preparación", "3 Zona de estudio", "4 El cubo de datos", "5 Umbral de agua",
+            "6 Cribado de escenas", "7 Frecuencia de agua y píxeles intermareales", "8 Marea en la bocana",
+            "9 Hora de paso y marea de cada escena", "10 Registro de miradas mojadas y secas",
+            "11 Bocana, distancia y tramos", "12 Retardo de cada tramo", "13 Retardo de cada píxel",
+            "14 Cota V0 y regla de calidad", "15 Lectura en NDWI = 0 (MAREA-0)", "16 Limpieza de la máscara",
+            "17 Alturas sobre el NMMA", "18 Productos", "19 Vistas rápidas", "20 Procedencia"]
 REQUIRED = {"site", "west", "south", "east", "north", "stores_root", "maps_root", "tide_model_dir",
             "gauges_dir", "gauge", "min_scenes", "max_delay_min", "threads"}
 

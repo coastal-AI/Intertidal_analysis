@@ -23,10 +23,17 @@ Esta rama reúne lo necesario para seguir el trabajo, en tres carpetas enlazadas
 
 ## Por dónde empezar
 
-1. Para entender el método: [`1_codigo/docs/METODO.md`](1_codigo/docs/METODO.md).
-2. Para hacer el mapa de un estuario nuevo: [`1_codigo/docs/GUIA.md`](1_codigo/docs/GUIA.md).
-3. Para lanzar muchos estuarios a la vez: [`1_codigo/docs/CAMPANA.md`](1_codigo/docs/CAMPANA.md).
-4. Para saber por qué se hizo cada cosa: [`2_registros/decisiones.md`](2_registros/decisiones.md).
+**Lee primero [`1_codigo/docs/EMPIEZA_AQUI.md`](1_codigo/docs/EMPIEZA_AQUI.md).** Trae un plan de lectura por pasos,
+una tabla «quiero... → dónde» y las preguntas frecuentes. Después:
+
+1. Para ver qué sale en cada paso sin instalar nada: el
+   [cuaderno de ejemplo ya ejecutado](1_codigo/notebooks/ejemplo/README.md) (Bahía de Santander, 2023-2025).
+2. Para entender el método: [`1_codigo/docs/METODO.md`](1_codigo/docs/METODO.md) y el
+   [`GLOSARIO.md`](1_codigo/docs/GLOSARIO.md).
+3. Para moverse por el código: [`1_codigo/docs/MAPA_DEL_CODIGO.md`](1_codigo/docs/MAPA_DEL_CODIGO.md).
+4. Para hacer el mapa de un estuario nuevo: [`1_codigo/docs/GUIA.md`](1_codigo/docs/GUIA.md).
+5. Para lanzar muchos estuarios a la vez: [`1_codigo/docs/CAMPANA.md`](1_codigo/docs/CAMPANA.md).
+6. Para saber por qué se hizo cada cosa: [`2_registros/decisiones.md`](2_registros/decisiones.md).
 
 ## Lo que no está en esta rama
 

@@ -121,8 +121,9 @@ el ajuste (`stability.reference_and_clouds` y `stability.filter_dates`), en dos 
    el marco. Las escenas con un 5 % o menos votan: cada píxel con clase de voto dice
    mojado (NDWI > 0) o seco. Un píxel es **agua estable** si al menos el 95 % de sus votos
    son mojados, **tierra estable** si al menos el 95 % son secos; el resto es la **zona de
-   transición**, que se ensancha 10 píxeles (100 m) en todas direcciones. La zona de
-   transición es donde están las llanuras.
+   transición**, que se ensancha 10 píxeles con la cruz de 4 vecinos: 100 m a lo largo de
+   filas y columnas y unos 70 m en diagonal. La zona de transición es donde están las
+   llanuras.
 2. **Nubosidad de cada escena.** Si la escena tiene un 5 % o menos de píxeles malos en
    todo el marco, esa es su nubosidad. Si tiene más, su nubosidad es la fracción de píxeles
    malos dentro de la zona de transición.
@@ -141,8 +142,8 @@ es el cociente. Un píxel es:
 * **mar permanente** si tiene más de 30 miradas despejadas y su frecuencia es 0,90 o más.
 
 Solo los píxeles intermareales reciben cota. El mar permanente sirve para encontrar la
-bocana ([sección 5](#5-el-retardo)). Un estuario con menos de 3.000 píxeles intermareales se
-rechaza.
+bocana ([sección 5](#5-el-retardo)). Solo `marea.reconstruct` rechaza un estuario con menos
+de 3.000 píxeles intermareales; el cuaderno 02 no lo comprueba.
 
 ### 2.6 El registro y las horas reales de paso
 
@@ -155,7 +156,8 @@ basta: hace falta la hora. MAREA la lee del catálogo STAC de Copernicus
 (`overpass.get_overpass_times`): la hora UTC de inicio de la toma que figura en el nombre del
 producto (por ejemplo `S2A_MSIL2A_20240104T110421_...` es el 4 de enero de 2024 a las
 11:04:21 UTC), no el campo de fecha del catálogo, que a veces viene redondeado a las 00:00.
-Si un día tiene dos pasos, se queda el primero. Una escena sin hora queda fuera del
+Si un día tiene varios productos, se queda la hora del primero que devuelve el catálogo,
+que no es necesariamente el más temprano. Una escena sin hora queda fuera del
 registro. En la costa cantábrica las pasadas son hacia las 11 UTC.
 
 ![NDWI de cada mirada despejada de un píxel real de Villaviciosa a lo largo de los años, en azul las mojadas y en marrón las secas.](figuras/miradas_de_un_pixel.png)
@@ -176,10 +178,12 @@ instante $t$ a la entrada del estuario. MAREA la toma de una de estas fuentes
 * **Un mareógrafo** de la red IOC: su registro limpio de picos y con su mediana restada, que solo se usa a menos de 1 h de una medida.
 * **El consenso**: la media de EOT20 y del mareógrafo donde el mareógrafo tiene dato, y EOT20 solo donde no lo tiene.
 
-`boundary.make_boundary` monta cualquiera de las tres. En las producciones de las rías
-españolas se usó el consenso con el mareógrafo más cercano cuando tenía al menos 1.000
-medidas en el periodo, y EOT20 solo en los demás casos (carpetas `marea_eot20_g1` y
-`marea_eot20_g0`). En el test de los estuarios largos se usó EOT20 solo, en un punto del
+En el código son cuatro clases de `boundary.py`: `PyTMDBoundary` (EOT20), `GaugeBoundary`
+(un mareógrafo), `InterpolatedGauges` (la mezcla de mareógrafos por distancia; con uno solo
+da su nivel) y `EnsembleBoundary` (el consenso); la sección 8 del cuaderno 02 las monta
+según el parámetro `gauge`. En las producciones de las rías españolas se usó el consenso con
+el mareógrafo más cercano cuando tenía al menos 1.000 medidas en el periodo, y EOT20 solo en
+los demás casos. En el test de los estuarios largos se usó EOT20 solo, en un punto del
 borde del mar. Los registros de los mareógrafos no se redistribuyen (su licencia no lo
 permite).
 
@@ -214,8 +218,9 @@ continua de la [sección 4](#4-el-modelo-del-píxel), porque $a$ y $b$ son libre
 El **retardo**, en cambio, sí se ve. Retrasar la marea cambia el orden de los niveles entre
 escenas: dos imágenes con el mismo nivel en la bocana, una en llenante y otra en vaciante,
 tienen niveles distintos dentro de la ría. Ninguna cota fija puede arreglar un orden
-equivocado. Por eso MAREA solo estima la fase (el retardo), con la ganancia fija en 1
-(`fit_alpha=False` en `tide_estimators.m2a_rasch`). Consecuencia práctica: el tamaño de la
+equivocado. Por eso MAREA solo estima la fase (el retardo), con la ganancia fija en 1 por
+construcción: `tide_estimators.m2a_rasch` solo tiene retardos como parámetros libres, sin
+ninguna ganancia que ajustar. Consecuencia práctica: el tamaño de la
 marea y su cero vienen siempre de la marea de la bocana, y un error en ellos pasa a las
 cotas sin que las imágenes puedan avisar.
 
@@ -498,15 +503,18 @@ más alta.
 
 **Qué se guarda.** Para cada píxel intermareal: la cota (en sus dos lecturas, sección
 siguiente), la anchura $\sigma$, el tramo, la distancia $s$ y el retardo aplicado; para
-cada tramo: su retardo, su intervalo y los 30 retardos bootstrap. La biblioteca original
-guardaba esto en `marea.npz` (claves `z`, `sigma`, `s_km`, `band`, `keep`, `tau_min`,
-`tau_usado_min`, `tau_lo_min`, `tau_hi_min`, `tau_px_min`, `tau_boot_min`) con un
-`result.json` de resumen.
+cada tramo: su retardo, su intervalo y los 30 retardos bootstrap. El cuaderno 02 lo guarda
+en `marea_map.npz`, con un `summary.json` de resumen; la lista de claves está en
+[`MAPA_DEL_CODIGO.md`](MAPA_DEL_CODIGO.md#38-los-productos). La biblioteca
+original usaba otros nombres (`z`, `band`, `tau_usado_min`...), que se citan en los registros
+antiguos; la equivalencia está en el [`README.md`](../README.md#de-dónde-viene-cada-pieza).
 
 **Tiempo de emersión.** Es la fracción del tiempo en que la marea retrasada del píxel está
 en su cota o por debajo, $h_B(t - \tau_p) \le z_p$, calculada sobre una serie continua de
 marea del periodo (cada 10 min o cada minuto), no en los instantes de las imágenes, que
 muestrean la marea de forma desigual. Un valor de 0,5 son 12 horas al día fuera del agua.
+El código de esta carpeta no lo calcula: sale de `z_v0`, `tau_px_min` (de `marea_map.npz`) y
+una serie continua de la misma marea en la bocana (`tide.levels`).
 
 ![Dos mapas de Villaviciosa: la cota z y la anchura sigma de cada píxel intermareal.](figuras/cota_y_anchura.png)
 
@@ -540,8 +548,7 @@ Solo existe si 0 está estrictamente entre el nivel seco y el inundado, $a < 0 <
 no, el píxel queda sin valor. Usa el mismo ajuste, las mismas guardas y la misma regla de
 calidad que V0 (en los informes se llama $h_0$). Por ejemplo, con $a = -0{,}4$ y $b = 1{,}0$:
 $-a/b = 0{,}4$, $\Phi^{-1}(0{,}4) \approx -0{,}25$ y $z_0 \approx z - 0{,}25 \sigma$. Es la
-fórmula de las validaciones (`marea_fit` en
-`notebooks/validation/_build_05_attribution.py` del repositorio original).
+fórmula de las validaciones; en el código, `marea.reading_at_ndwi_zero`.
 
 **Por qué se calculan las dos.** El punto medio está donde el NDWI vale $a + b/2$. Como el
 agua suele estar más lejos de 0 por arriba que el fondo seco por abajo, $a + b/2$ suele ser
@@ -734,26 +741,29 @@ sección del cuaderno `notebooks/02_marea_map.ipynb` donde se ejecuta el paso.
 
 | paso | módulo y función | sección del cuaderno 02 |
 |---|---|---|
-| Parámetros del estuario (caja, carpetas, opciones) | – | 1 Parameters |
-| Bibliotecas y comprobaciones | – | 2 Setup |
-| Caja del estuario sobre la imagen | – | 3 Study area |
-| Leer los almacenes Zarr de cada año | `zarr_cube.py`: `ZarrCube` (`open_cube`) | 4 The data cube |
-| NDWI y umbral 0, mojado y seco | `water.py`: `water_land_masks`; `marea.py`: `extract` | 5 Water threshold |
-| Cribado de escenas | `stability.py`: `reference_and_clouds`, `filter_dates` | 6 Scene screening |
-| Frecuencia de agua, píxeles intermareales y mar permanente | `marea.py`: `extract` | 7 Water frequency and intertidal pixels |
-| Marea en la bocana (EOT20, mareógrafo, consenso) y banco de mareas desplazadas | `boundary.py`: `make_boundary`; `marea.py`: `build_bank`; `tide_estimators.py`: `ShiftBank` | 8 Tide at the mouth |
-| Hora real de cada escena y nivel de marea por escena | `overpass.py`: `get_overpass_times` | 9 Overpass times and tide per scene |
-| Registro de miradas mojadas y secas | (mojado = despejado y NDWI > 0) | 10 Wet/dry record |
-| Bocana, distancia por el agua y tramos de 3 km | `geometry.py`: `mouth_seeds`, `along_distance`; `tide_estimators.py`: `make_bands_fixed` | 11 Mouth, distance and sections |
-| Retardo por tramo e intervalo bootstrap | `tide_estimators.py`: `m2a_rasch` (con `_band_nll` y `ShiftBank`), `bootstrap_lags` | 12 Delay per section |
-| Retardo de cada píxel | `tide_estimators.py`: `smooth_lag_profile` | 13 Delay of each pixel |
-| Cota V0, anchura, guardas y regla de calidad | `marea.py`: `invert_series`; `elevation.py`: `_fit_block` | 14 Elevation (V0) and quality rule |
-| Cota MAREA-0 (cruce con NDWI = 0) | fórmula de la [sección 7](#7-las-lecturas-de-la-cota-v0-y-marea-0) sobre $a$, $b$, $z$, $\sigma$ del mismo ajuste | 15 Reading at NDWI = 0 (MAREA-0) |
-| Limpieza del ruido de la máscara (mediana 3 × 3 y conexión con la ría) | `masks.py` (las funciones de la regla automática de máscaras) | 16 Mask cleaning |
-| Alturas en NMMA | `datum.py` (las funciones del cálculo de $C$) | 17 Heights in NMMA |
-| Productos (capas y resumen) | – | 18 Products |
-| Vistas rápidas | – | 19 Quick looks |
-| Huellas de los almacenes Zarr y de las salidas | `provenance.py` | 20 Provenance |
+| Parámetros del estuario (caja, carpetas, opciones) | celda con la etiqueta `parameters` | 1 Parámetros |
+| Hilos de cálculo, carpeta del código e importaciones | – | 2 Preparación |
+| Centro de la caja (donde se lee EOT20) y mareógrafos cercanos | `boundary.py`: `box_centre`, `nearest_gauges` | 3 Zona de estudio |
+| Leer los almacenes Zarr de cada año | `zarr_cube.py`: `ZarrCube` | 4 El cubo de datos |
+| Umbral 0 del NDWI (Otsu solo como control) | `water.py`: `calibrate_threshold` | 5 Umbral de agua |
+| Cribado de escenas | `stability.py`: `reference_and_clouds`, `filter_dates` | 6 Cribado de escenas |
+| Frecuencia de agua, píxeles intermareales y mar permanente | `marea.py`: `extract` | 7 Frecuencia de agua y píxeles intermareales |
+| Marea en la bocana (EOT20, mareógrafo, consenso) | `boundary.py`: `PyTMDBoundary`, `GaugeBoundary`, `InterpolatedGauges`, `EnsembleBoundary`; `gauges.py`: `load_cached_ioc`, `despike` | 8 Marea en la bocana |
+| Hora real de cada escena y nivel de marea por escena | `overpass.py`: `load_overpass` (las horas las guarda la descarga con `get_overpass_times`) | 9 Hora de paso y marea de cada escena |
+| Registro de miradas mojadas y secas | `marea.py`: `record_arrays` (mojado = despejado y NDWI > 0) | 10 Registro de miradas mojadas y secas |
+| Bocana, distancia por el agua y tramos de 3 km | `marea.py`: `mouth_distance` (con `geometry.py`: `mouth_seeds`, `along_distance`); `tide_estimators.py`: `make_bands_fixed` | 11 Bocana, distancia y tramos |
+| Banco de mareas desplazadas, retardo por tramo e intervalo bootstrap | `marea.py`: `delay_taus`, `delay_bank`, `fit_section_delays` (con `tide_estimators.py`: `ShiftBank`, `m2a_rasch`, `_band_nll`, `bootstrap_lags`) | 12 Retardo de cada tramo |
+| Retardo de cada píxel | `marea.py`: `pixel_delays` (con `tide_estimators.py`: `smooth_lag_profile`) | 13 Retardo de cada píxel |
+| Cota V0, anchura, guardas, regla de calidad y curva hipsométrica (se guarda en la 18 y se dibuja en la 19) | `marea.py`: `invert_with_delays`, `invert_series`; `elevation.py`: `_fit_block`; `hypsometry.py`: `curve_with_uncertainty` | 14 Cota V0 y regla de calidad |
+| Cota MAREA-0 (cruce con NDWI = 0) | `marea.py`: `reading_at_ndwi_zero`, la fórmula de la [sección 7](#7-las-lecturas-de-la-cota-v0-y-marea-0) sobre $a$, $b$, $z$, $\sigma$ del mismo ajuste | 15 Lectura en NDWI = 0 (MAREA-0) |
+| Limpieza del ruido de la máscara (mediana 3 × 3 y conexión con la ría) | `masks.py`: `clean_production` (con `median_clean`, `connect_clean`, `ria_parts`, `open_sea`) | 16 Limpieza de la máscara |
+| Alturas en NMMA | `datum.py`: `mean_25h`, `zero_of_scenes`, `villaviciosa_zero`, `Z0`, `UNCERTAINTY` | 17 Alturas sobre el NMMA |
+| Productos (capas, matrices y resumen, con la curva hipsométrica de la sección 14) | `marea.py`: `save_json` | 18 Productos |
+| Vistas rápidas | – | 19 Vistas rápidas |
+| Huellas de los almacenes Zarr, del código y de las salidas | `provenance.py`: `cube_fingerprint`, `code_fingerprint`, `file_sha256`, `library_versions` | 20 Procedencia |
+
+Las secciones 10 a 15 también se pueden ejecutar de una vez con `marea.reconstruct`. Qué datos pasan de un paso al
+siguiente, con su forma y sus unidades, está en [`MAPA_DEL_CODIGO.md`](MAPA_DEL_CODIGO.md).
 
 **La limpieza de la máscara** (sección 16 del cuaderno) no cambia ningún valor de MAREA: solo
 quita píxeles de la máscara intermareal. Tiene dos etapas:

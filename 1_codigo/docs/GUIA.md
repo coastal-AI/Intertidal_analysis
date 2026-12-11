@@ -21,10 +21,14 @@ para lanzar muchos estuarios a la vez, [`CAMPANA.md`](CAMPANA.md). Todas las ór
 * **`site`** es un nombre corto en minúsculas (`'ria_de_noia'`). Da nombre a la carpeta de los almacenes y a la del
   mapa.
 
-Para Europa, [`../estuaries/europe.json`](../estuaries/europe.json) ya trae cajas para 458 estuarios, rías y lagunas.
-Se pueden ver sobre el mapa abriendo [`../estuaries/europe_map.html`](../estuaries/europe_map.html) en el navegador.
-Los micromareales (Báltico, Mediterráneo) tienen poco rango de marea y el método apenas tiene con qué trabajar. El
-campo `info.tidal_regime` los marca.
+Para Europa, [`../estuaries/europe.json`](../estuaries/europe.json) ya trae 2894 cajas: estuarios, rías, lagunas,
+llanuras intermareales y marismas de toda la costa europea, islas incluidas (Atlántico, mar del Norte, Ártico, Báltico,
+Mediterráneo y mar Negro). Se pueden ver sobre el mapa abriendo
+[`../estuaries/europe_map.html`](../estuaries/europe_map.html) en el navegador. De dónde sale cada caja, las reglas y lo
+que falta están en [`../estuaries/europe_sources.md`](../estuaries/europe_sources.md). Los micromareales (Báltico,
+Mediterráneo, mar Negro) tienen poco rango de marea y el método apenas tiene con qué trabajar. El campo
+`info.tidal_regime` los marca. La lista entera costaría de 30 000 a 49 000 créditos por año descargado: conviene elegir
+antes un subconjunto.
 
 ## 3. Planificar y descargar
 
@@ -100,7 +104,7 @@ Los GeoTIFF están en la rejilla del cubo: UTM, 10 m, float32, sin dato = NaN.
 
 | Síntoma | Causa probable | Qué hacer |
 |---|---|---|
-| «fewer than 40 scenes with an overpass time: no map» | Pocos años descargados o un estuario muy nuboso | Sube `target_scenes` u `oldest_year` en el cuaderno 01 y descarga más años. |
+| «menos de 40 escenas con hora de paso: no hay mapa» | Pocos años descargados o un estuario muy nuboso | Sube `target_scenes` u `oldest_year` en el cuaderno 01 y descarga más años. |
 | `FileNotFoundError` del mareógrafo | Falta su registro en `gauges_dir` | Deja `gauge = ''` (solo EOT20) o copia el registro a `gauges_dir`. |
 | Error con EOT20 | Falta el modelo o la carpeta está mal | Comprueba `tide_model_dir/EOT20/ocean_tides/*.nc`. |
 | La bocana sale en un río | `mouth_side = 'any'` con un río que sale por un borde | Indica el borde del mar en `mouth_side`. |

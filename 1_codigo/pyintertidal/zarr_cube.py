@@ -1,263 +1,408 @@
 # -*- coding: utf-8 -*-
-"""The yearly Zarr stores of an estuary, and the cube the MAREA method reads from them.
+"""zarr_cube.py: los almacenes Zarr anuales de un estuario y el cubo que el método MAREA lee de ellos.
 
-Every estuary keeps its Sentinel-2 images as one Zarr store per calendar year:
+Qué hace
+    Sabe dónde están los almacenes de un estuario, cuáles están terminados, y cómo abrirlos y
+    juntarlos en un solo cubo que se lee por bloques de fechas. Solo lee almacenes:
+    ``pyintertidal.download.to_zarr`` es quien los escribe.
 
-    <stores_root>/<site>/<year>.zarr
+Dónde encaja
+    El cuaderno 01 usa las rutas (``site_dir``, ``store_path``, ``sidecar_path``,
+    ``overpass_path``), ``is_complete``, ``list_years``, ``year_window`` y ``ZarrCube`` (para
+    contar las escenas útiles). El cuaderno 02 abre el cubo con ``ZarrCube`` (sección 4) y lee
+    ``overpass_path``. Lo que el método lee del cubo pasa por ``ZarrCube.stream``:
+    ``marea.extract``, ``stability.reference_and_clouds`` y ``water.calibrate_threshold``.
+    ``provenance.cube_fingerprint`` usa ``store_paths``. ``to_zarr`` toma de aquí las
+    constantes del formato.
 
-with small files beside the stores: ``<year>.job.json`` (the openEO job that made the year;
-``<year>_<window>.job.json`` when a big box was split into sub-year jobs), ``<year>.verify.json``
-(the comparison with the netCDF file(s) openEO sent) and ``overpass_times.json`` (the UTC time
-of every scene).
+Dónde están los almacenes
+    Cada estuario guarda sus imágenes Sentinel-2 como un almacén Zarr por año natural:
 
-Layout of a store (format ``pyintertidal-zarr-cube/1``, the same as every store written since
-October 2026, so old and new stores open alike):
+        <stores_root>/<site>/<año>.zarr
 
-* Zarr version 2 with consolidated metadata (``.zmetadata``).
-* Dimensions ``t, y, x``. ``t`` is the acquisition date as openEO labels it (00:00 UTC);
-  ``y`` runs from north to south and ``x`` from west to east; both are pixel centres in metres
-  in the UTM zone openEO chose for the box, 10 m apart.
-* One variable per band, B03, B08 and SCL, holding the int16 values exactly as delivered
-  (10000 x reflectance for B03 and B08, class codes for SCL); -32768 means no data.
-* A ``crs`` variable with the coordinate system as WKT and the GDAL geotransform.
-* Chunks of 16 dates x 256 x 256 pixels, compressed with Blosc/Zstd level 5 and byte shuffle.
-* The global attribute ``complete = 1`` is written last, after the whole store was compared
-  with the netCDF file: a store without it is not finished and is never read.
+    con ficheros pequeños al lado: ``<año>.job.json`` (el trabajo de openEO que hizo el año;
+    ``<año>_<ventana>.job.json`` cuando una caja grande se partió en trabajos menores que un año),
+    ``<año>.verify.json`` (la comparación con el netCDF que envió openEO) y ``overpass_times.json``
+    (la hora UTC de cada escena). Hay además una carpeta ``netcdf/`` con las partes ``<parte>.nc``
+    que envía openEO; cada parte se borra cuando su año queda verificado (salvo con
+    ``keep_netcdf = True``), pero la carpeta se queda.
 
-This module only reads stores; ``pyintertidal.download.to_zarr`` writes them.
+Formato de un almacén
+    Formato ``pyintertidal-zarr-cube/1``, el mismo de todos los almacenes escritos desde octubre de
+    2026, así que los viejos y los nuevos se abren igual:
+
+    * Zarr versión 2 con metadatos consolidados (``.zmetadata``: todos los metadatos en un fichero).
+    * Dimensiones ``t, y, x``. ``t`` es la fecha de la toma tal como la etiqueta openEO (00:00 UTC;
+      la hora real de paso está en ``overpass_times.json``); ``y`` va de norte a sur y ``x`` de
+      oeste a este; las dos son centros de píxel en metros, en la zona UTM que openEO eligió
+      para la caja, a 10 m unos de otros.
+    * Una variable por banda, B03, B08 y SCL, con los valores int16 exactamente como llegaron
+      (10000 × reflectancia en B03 y B08, códigos de clase en SCL); −32768 significa sin dato.
+    * Una variable ``crs`` con el sistema de coordenadas en WKT y la geotransformación de GDAL.
+    * Trozos (chunks) de 16 fechas × 256 × 256 píxeles, comprimidos con Blosc/Zstd de nivel 5 y
+      reordenación de bytes (shuffle).
+    * El atributo global ``complete = 1`` se escribe el último, cuando el almacén entero ya se
+      comparó con el netCDF: un almacén sin él no está terminado y nunca se lee. Lo mismo uno con
+      otro ``format``.
+
+Contenido
+    site_dir, store_path, sidecar_path, overpass_path   rutas de la carpeta, los almacenes y sus ficheros
+    year_window       la ventana temporal de openEO de un año
+    store_attrs       los atributos globales de un almacén
+    is_complete       ¿está terminado un almacén?
+    list_years        los años con almacén terminado
+    open_store        un almacén como Dataset perezoso
+    dates             las fechas de un almacén o cubo como texto
+    open_cube         los almacenes terminados de un estuario juntos a lo largo del tiempo
+    time_block        cuántas fechas lee cada bloque
+    ZarrCube          el cubo de un estuario, con la interfaz que esperan las funciones del método
+
+Más detalle: docs/CAMPANA.md, sección 1; docs/METODO.md, sección 2.1.
 """
+# json: leer los metadatos consolidados sin abrir el almacén
 import json
+# re: reconocer las carpetas <año>.zarr
 import re
+# Path: las rutas de carpetas y almacenes
 from pathlib import Path
 
+# numpy: comparar rejillas y fechas; pandas: fechas como texto; xarray: abrir y juntar almacenes
 import numpy as np
 import pandas as pd
 import xarray as xr
 
-#: identifier of the store layout described above (global attribute ``format``)
+#: identificador del formato de almacén descrito arriba (atributo global ``format``)
 FORMAT_ID = "pyintertidal-zarr-cube/1"
-#: the bands MAREA reads: green and near infrared for the water index, and the scene classes
+#: las bandas que lee MAREA: verde e infrarrojo cercano para el índice de agua, y las clases de escena
 BANDS = ("B03", "B08", "SCL")
-#: no-data value of the int16 bands, as openEO delivers it
+#: valor de «sin dato» de las bandas int16, tal como lo entrega openEO
 FILL = -32768
-#: native resolution of each band in metres (SCL is resampled from 20 m to 10 m by openEO)
+#: resolución nativa de cada banda en metros (openEO remuestrea SCL de 20 m a 10 m)
 NATIVE_RES_M = {"B03": 10, "B08": 10, "SCL": 20}
-#: chunk shape of every band: 16 dates x 256 x 256 pixels of int16 = 2 MiB
+#: forma de los trozos de todas las bandas: 16 fechas × 256 × 256 píxeles de int16 = 2 MiB
 CHUNKS = {"t": 16, "y": 256, "x": 256}
-#: compression of every band: Blosc with Zstd level 5 and byte shuffle
+#: compresión de todas las bandas: Blosc con Zstd de nivel 5 y reordenación de bytes
 COMPRESSOR = {"cname": "zstd", "clevel": 5, "shuffle": "shuffle"}
 
 
 # ---------------------------------------------------------------------------
-#  Where the stores are
+#  Dónde están los almacenes
 # ---------------------------------------------------------------------------
 
 def site_dir(site, stores_root):
-    """The folder of one estuary, ``<stores_root>/<site>`` (a Path)."""
-    return Path(stores_root) / str(site)
+    """La carpeta de un estuario, ``<stores_root>/<site>`` (un Path)."""
+    return Path(stores_root) / str(site)                     # p. ej. data/stores/noia
 
 
 def store_path(site, year, stores_root):
-    """The store of one year, ``<stores_root>/<site>/<year>.zarr`` (a Path)."""
-    return site_dir(site, stores_root) / f"{int(year)}.zarr"
+    """El almacén de un año, ``<stores_root>/<site>/<año>.zarr`` (un Path)."""
+    return site_dir(site, stores_root) / f"{int(year)}.zarr"   # p. ej. data/stores/noia/2024.zarr
 
 
 def sidecar_path(site, year, kind, stores_root):
-    """A file kept beside a yearly store, ``<stores_root>/<site>/<year>.<kind>``.
+    """Un fichero que acompaña a un almacén anual, ``<stores_root>/<site>/<año>.<kind>``.
 
-    ``kind`` is ``"job.json"`` (the openEO job and its cost) or ``"verify.json"`` (the
-    comparison of the store with the netCDF file it was made from).
+    ``kind`` es ``"job.json"`` (el trabajo de openEO y su coste) o ``"verify.json"`` (la
+    comparación del almacén con el netCDF del que salió). Devuelve un Path.
     """
-    return site_dir(site, stores_root) / f"{int(year)}.{kind}"
+    return site_dir(site, stores_root) / f"{int(year)}.{kind}"   # p. ej. .../noia/2024.verify.json
 
 
 def overpass_path(site, stores_root):
-    """``<stores_root>/<site>/overpass_times.json``: the UTC time of every scene, by date."""
-    return site_dir(site, stores_root) / "overpass_times.json"
+    """``<stores_root>/<site>/overpass_times.json``: la hora UTC de cada escena, por fecha (un Path).
+
+    Es un solo fichero por estuario, para todos los años: {'AAAA-MM-DD': hora ISO}.
+    """
+    return site_dir(site, stores_root) / "overpass_times.json"   # uno por estuario, no por año
 
 
 def year_window(year):
-    """The openEO time window of one year, ``("YYYY-01-01", "YYYY+1-01-01")``.
+    """La ventana temporal de openEO de un año, ``("AAAA-01-01", "AAAA+1-01-01")``.
 
-    openEO excludes the last day of a temporal extent, so the window ends on the first day of
-    the next year and still holds 31 December.
+    openEO excluye el último día de una ventana temporal, así que la ventana termina el primer
+    día del año siguiente y aun así incluye el 31 de diciembre.
     """
-    return f"{int(year):04d}-01-01", f"{int(year) + 1:04d}-01-01"
+    return f"{int(year):04d}-01-01", f"{int(year) + 1:04d}-01-01"   # 2024 -> ('2024-01-01', '2025-01-01')
 
 
 # ---------------------------------------------------------------------------
-#  Which stores are finished
+#  Qué almacenes están terminados
 # ---------------------------------------------------------------------------
 
 def store_attrs(path):
-    """The global attributes of a store, read from its consolidated metadata ({} if none)."""
-    metadata_file = Path(path) / ".zmetadata"
+    """Los atributos globales de un almacén, leídos de sus metadatos consolidados ({} si no hay).
+
+    Lee directamente el JSON ``.zmetadata`` en lugar de abrir el almacén con zarr: es más rápido
+    y no falla con un almacén a medias.
+
+    Parámetros: ``path``, str o Path del almacén. Devuelve un dict (p. ej. ``complete``,
+    ``format``, ``site``, ``year``, ``job_id``...).
+    """
+    metadata_file = Path(path) / ".zmetadata"           # JSON con todos los metadatos del almacén
+    # sin .zmetadata no hay almacén consolidado: todavía no se terminó de escribir
     if not metadata_file.is_file():
         return {}
     try:
         with open(metadata_file, encoding="utf-8") as handle:
-            metadata = json.load(handle)
-    except (OSError, ValueError):           # a store cut short while it was copied
+            metadata = json.load(handle)    # .zmetadata es un JSON normal
+    except (OSError, ValueError):           # un almacén que se cortó mientras se copiaba
         return {}
-    return dict(metadata.get("metadata", {}).get(".zattrs", {}))
+    # en Zarr v2, los atributos del grupo raíz están bajo la clave ".zattrs" de "metadata"
+    return dict(metadata.get("metadata", {}).get(".zattrs", {}))   # {} si el grupo no tiene atributos
 
 
 def is_complete(path):
-    """True when the store at ``path`` is finished: our format and ``complete = 1``."""
-    attrs = store_attrs(path)
-    return attrs.get("complete") == 1 and attrs.get("format") == FORMAT_ID
+    """True cuando el almacén de ``path`` está terminado: nuestro formato y ``complete = 1``.
+
+    Quién la llama: ``list_years`` y la función ``get_year`` del cuaderno 01 (un año terminado
+    no se vuelve a pedir).
+    """
+    attrs = store_attrs(path)                   # {} si el almacén no está consolidado
+    # las dos condiciones: verificado (complete = 1) y escrito con el formato de este módulo
+    return attrs.get("complete") == 1 and attrs.get("format") == FORMAT_ID   # a medias u otro formato: False
 
 
 def list_years(site, stores_root):
-    """The years of ``site`` that have a finished store, sorted (a list of int)."""
-    folder = site_dir(site, stores_root)
+    """Los años de ``site`` con almacén terminado, ordenados (una lista de int).
+
+    Las carpetas que no se llaman exactamente ``<año>.zarr`` (``.zarr.tmp``,
+    ``.zarr.superseded-...``) y los almacenes sin terminar se saltan.
+    """
+    folder = site_dir(site, stores_root)        # <stores_root>/<site>
+    # un estuario sin carpeta todavía no tiene ningún año
     if not folder.is_dir():
         return []
     years = []
+    # cada entrada de la carpeta del estuario: almacenes, ficheros .json, netcdf/...
     for entry in folder.iterdir():
-        match = re.fullmatch(r"(\d{4})\.zarr", entry.name)     # <year>.zarr, nothing else
+        match = re.fullmatch(r"(\d{4})\.zarr", entry.name)     # <año>.zarr, nada más
         if match and entry.is_dir() and is_complete(entry):
             years.append(int(match.group(1)))
-    return sorted(years)
+    return sorted(years)                        # p. ej. [2021, 2022, 2023, 2024, 2025]
 
 
 # ---------------------------------------------------------------------------
-#  Reading
+#  Leer
 # ---------------------------------------------------------------------------
 
 def open_store(path, bands=BANDS, masked=True):
-    """One yearly store as a lazy xarray Dataset holding ``bands`` and ``crs``.
+    """Un almacén anual como Dataset perezoso de xarray con ``bands`` y ``crs``.
 
-    ``masked=True`` gives float32 with NaN where there is no data, as xarray reads the netCDF
-    files; ``masked=False`` gives the int16 values as stored (no data = -32768).
+    ``masked=True`` da float32 con NaN donde no hay dato, igual que xarray lee los netCDF;
+    ``masked=False`` da los valores int16 tal como están guardados (sin dato = −32768).
+
+    Parámetros
+    ----------
+    path : str o Path del almacén.
+    bands : secuencia de str, las bandas que se quieren (todas por defecto).
+    masked : bool, véase arriba.
+
+    Devuelve
+    --------
+    ``xarray.Dataset`` con las variables de ``bands`` (t, y, x) y ``crs``; los datos no se leen
+    hasta que se piden (dask, en los trozos del almacén). Lanza FileNotFoundError si no hay
+    ``.zmetadata`` y KeyError si falta alguna banda.
     """
+    # sin .zmetadata (los metadatos consolidados) el almacén no se terminó de escribir: no se abre
     path = Path(path)
     if not (path / ".zmetadata").is_file():
         raise FileNotFoundError(f"{path}: not a consolidated Zarr store (no .zmetadata)")
+    # chunks={}: dask con los trozos del propio almacén; mask_and_scale: −32768 -> NaN (float32)
     dataset = xr.open_zarr(path, consolidated=True, chunks={}, mask_and_scale=bool(masked),
                            decode_times=True)
-    missing = [band for band in bands if band not in dataset.data_vars]
+    missing = [band for band in bands if band not in dataset.data_vars]    # bandas pedidas que no están
     if missing:
         raise KeyError(f"{path}: bands {missing} are not in the store")
-    return dataset[list(bands) + ["crs"]]
+    # solo las bandas pedidas y la variable crs (que lleva el sistema de coordenadas)
+    return dataset[list(bands) + ["crs"]]       # perezoso: todavía no se ha leído ningún valor
 
 
 def dates(dataset):
-    """The acquisition dates of a store or cube as 'YYYY-MM-DD' strings."""
+    """Las fechas de toma de un almacén o un cubo como texto 'AAAA-MM-DD' (una lista de str)."""
+    # el eje t (datetime64) formateado como texto, p. ej. ['2024-01-03', '2024-01-08', ...]
     return [str(day) for day in pd.DatetimeIndex(dataset["t"].values).strftime("%Y-%m-%d")]
 
 
 def _same_grid(first, other):
-    """True when two stores have the same pixel centres and the same coordinate system."""
+    """True cuando dos almacenes tienen los mismos centros de píxel y el mismo sistema de coordenadas.
+
+    Quién la llama: ``open_cube``, antes de juntar los años.
+    """
+    # x e y idénticos valor a valor (sin tolerancia), y el mismo WKT comparado como texto
     return (np.array_equal(first["x"].values, other["x"].values)
             and np.array_equal(first["y"].values, other["y"].values)
-            and first["crs"].attrs.get("crs_wkt") == other["crs"].attrs.get("crs_wkt"))
+            and first["crs"].attrs.get("crs_wkt") == other["crs"].attrs.get("crs_wkt"))   # mismo WKT
 
 
 def open_cube(site, stores_root, years=None, bands=BANDS, masked=True):
-    """The finished yearly stores of ``site`` joined along time, lazily.
+    """Los almacenes terminados de ``site`` juntos a lo largo del tiempo, sin leer los datos.
 
-    ``years``: the years to open (default: every finished year). A year that is asked for but
-    has no finished store raises FileNotFoundError. All the stores must share the grid; the
-    dates must increase across them. Returns ``(dataset, paths)``: the joined Dataset and the
-    list of store paths it was read from, oldest first. No sun or view angles are read.
+    Todos los almacenes deben compartir la rejilla, y las fechas deben crecer de uno a otro. No
+    se leen ángulos del sol ni de observación.
+
+    Parámetros
+    ----------
+    site : str, el estuario; stores_root : str o Path, la carpeta de los almacenes.
+    years : iterable de int, los años que se abren (por defecto, todos los terminados). Un año
+        pedido que no tiene almacén terminado lanza FileNotFoundError.
+    bands, masked : como en ``open_store``.
+
+    Devuelve
+    --------
+    ``(dataset, paths)``: el Dataset unido (t de todos los años, y, x) y la lista de rutas de los
+    almacenes de los que se leyó, del más antiguo al más reciente.
     """
+    # qué años hay terminados y cuáles se piden
     finished = list_years(site, stores_root)
-    wanted = finished if years is None else sorted(int(year) for year in years)
-    absent = [year for year in wanted if year not in finished]
+    wanted = finished if years is None else sorted(int(year) for year in years)   # del más antiguo al último
+    absent = [year for year in wanted if year not in finished]                     # pedidos pero sin terminar
     if absent or not wanted:
         raise FileNotFoundError(f"{site}: no finished store for {absent or 'any year'} under "
                                 f"{site_dir(site, stores_root)} (finished: {finished})")
+    # un Dataset perezoso por año, del más antiguo al más reciente
     paths = [store_path(site, year, stores_root) for year in wanted]
-    parts = [open_store(path, bands=bands, masked=masked) for path in paths]
+    parts = [open_store(path, bands=bands, masked=masked) for path in paths]   # un Dataset por año
+    # todos los años deben estar en la rejilla del primero
     for year, part in zip(wanted[1:], parts[1:]):
-        if not _same_grid(parts[0], part):          # another frame: the years cannot be joined
+        if not _same_grid(parts[0], part):          # otro marco: los años no se pueden juntar
             raise ValueError(f"{site}: the {year} store is not on the grid of the {wanted[0]} store")
     if len(parts) == 1:
-        dataset = parts[0]
+        dataset = parts[0]                          # un solo año: nada que juntar
     else:
-        # join along time only; the grid and crs are the first store's (checked equal above)
+        # se juntan solo a lo largo del tiempo; la rejilla y el crs son los del primer almacén
+        # (comprobados iguales arriba). data_vars="minimal": solo se concatenan las variables con
+        # eje t (las bandas); join="exact": x e y deben coincidir exactamente; combine_attrs=
+        # "override": los atributos globales son los del primer año
         dataset = xr.concat(parts, dim="t", data_vars="minimal", coords="minimal",
                             compat="override", join="exact", combine_attrs="override")
-    times = dataset["t"].values
+    # las fechas deben crecer estrictamente de un año al siguiente (ninguna repetida)
+    times = dataset["t"].values                     # datetime64[ns], en el orden de los años
     if len(times) > 1 and not np.all(np.diff(times) > np.timedelta64(0, "ns")):
         raise ValueError(f"{site}: the dates do not increase across the yearly stores")
-    return dataset, paths
+    return dataset, paths                           # el cubo unido y sus almacenes, del más antiguo al último
 
 
 def time_block(pixels, chunk=None, budget_bytes=400_000_000, cap=128, bytes_per_obs=20):
-    """How many dates one streamed block holds (the rule of pyintertidal.cube.auto_chunk).
+    """Cuántas fechas tiene cada bloque que se lee (la regla de ``pyintertidal.cube.auto_chunk``).
 
-    ``pixels`` is rows x columns. A block of dates must stay within ``budget_bytes`` (400 MB)
-    at about 20 bytes per pixel and date (two float32 bands, the index, SCL and masks), with at
-    least 4 and at most 128 dates. ``chunk`` forces the block size.
+    Un bloque de fechas debe caber en ``budget_bytes`` (400 MB) a unos 20 bytes por píxel y
+    fecha (dos bandas float32, el índice, SCL y máscaras), con 4 fechas como mínimo y 128 como
+    máximo. ``chunk`` fuerza el tamaño del bloque. (``pyintertidal.cube`` es el módulo del cubo
+    de netCDF del repositorio original del proyecto; no está en esta rama, pero la regla se
+    mantiene para que los bloques sean los mismos.)
+
+    Parámetros
+    ----------
+    pixels : int, filas × columnas de la rejilla.
+    chunk : int o None, el tamaño forzado (lo usa ``marea.extract`` con ``T_CHUNK``).
+    budget_bytes, cap, bytes_per_obs : la memoria por bloque, el máximo de fechas y los bytes
+        por píxel y fecha.
+
+    Devuelve
+    --------
+    int, fechas por bloque.
     """
+    # un tamaño forzado manda (al menos 1)
     if chunk is not None:
         return max(1, int(chunk))
+    # fechas que caben en el presupuesto, entre 4 y 128; p. ej. 1000 × 1000 px -> 20 fechas
+    # max(..., 1) evita dividir por cero con una rejilla vacía
     return max(4, min(cap, int(budget_bytes / max(pixels * bytes_per_obs, 1))))
 
 
 class ZarrCube:
-    """The Sentinel-2 cube of one estuary, read from its yearly Zarr stores.
+    """El cubo Sentinel-2 de un estuario, leído de sus almacenes Zarr anuales.
 
-    It offers what the MAREA functions read from a cube (the interface of
-    ``pyintertidal.cube.SentinelCube``): ``dates``, ``shape``, ``grid``, ``water``, ``bands``
-    and ``stream``. The values are float32 with NaN where there is no data, as xarray gives
-    them from the netCDF files, so every number computed downstream is the same.
+    Ofrece lo que las funciones de MAREA leen de un cubo (la interfaz de
+    ``pyintertidal.cube.SentinelCube``, el cubo de netCDF del repositorio original):
+    ``dates``, ``shape``, ``grid``, ``water``, ``bands`` y ``stream``. Los valores son float32
+    con NaN donde no hay dato, como los da xarray desde los netCDF, así que todos los números
+    que se calculan después son los mismos.
 
-    Attributes
-    ----------
-    site, stores_root : the estuary and the folder that holds ``<site>/<year>.zarr``.
-    store_paths : the store paths that were opened, oldest year first.
-    dates : 'YYYY-MM-DD' of every scene.
-    shape : (rows, cols) of the grid.
-    grid : (affine transform, CRS) as rasterio objects; the transform's origin is the
-        upper-left pixel corner.
-    crs_wkt : the coordinate system as WKT text.
+    Los años se juntan con ``open_cube`` (todos los terminados, o los pedidos), sin leer los
+    datos: se leen al recorrer ``stream``, un bloque de fechas cada vez.
+
+    Atributos
+    ---------
+    site, stores_root : el estuario y la carpeta que contiene ``<site>/<año>.zarr``.
+    store_paths : las rutas de los almacenes abiertos, del año más antiguo al más reciente.
+    dates : 'AAAA-MM-DD' de cada escena (list de str).
+    shape : (filas, columnas) de la rejilla.
+    grid : (transformación afín, CRS) como objetos de rasterio; el origen de la transformación es
+        la esquina superior izquierda del primer píxel.
+    crs_wkt : el sistema de coordenadas como texto WKT.
+    dataset : el Dataset unido de ``open_cube`` (perezoso).
+    water : "ndwi", el índice de agua del método; bands : las bandas que necesita.
+
+    Ejemplo: ``cube = ZarrCube('noia', 'data/stores')`` abre todos los años terminados de Noia.
     """
 
-    water = "ndwi"                    # the water index of the method
-    bands = BANDS                     # the bands it needs
+    water = "ndwi"                    # el índice de agua del método
+    bands = BANDS                     # las bandas que necesita
 
     def __init__(self, site, stores_root, years=None):
-        """Open the finished stores of ``site`` (all years, or ``years``) under ``stores_root``."""
+        """Abre los almacenes terminados de ``site`` (todos los años, o ``years``).
+
+        Parámetros: ``site`` (str), ``stores_root`` (str o Path, la carpeta que contiene
+        ``<site>/<año>.zarr``) y ``years`` (iterable de int, o None para todos los terminados).
+        """
+        # el estuario y la carpeta, como texto (provenance usa stores_root para las rutas relativas)
         self.site = site
         self.stores_root = str(stores_root)
+        # los años juntos, sin leer los datos (masked=True: float32 con NaN)
         self.dataset, self.store_paths = open_cube(site, stores_root, years=years)
-        self.dates = dates(self.dataset)
-        self.shape = (int(self.dataset.sizes["y"]), int(self.dataset.sizes["x"]))
-        self.crs_wkt = self.dataset["crs"].attrs.get("crs_wkt")
+        self.dates = dates(self.dataset)                                          # una por escena
+        self.shape = (int(self.dataset.sizes["y"]), int(self.dataset.sizes["x"]))  # (filas, columnas)
+        self.crs_wkt = self.dataset["crs"].attrs.get("crs_wkt")                   # del primer almacén
 
     @property
     def grid(self):
-        """``(transform, crs)``: the affine transform of the pixel corners and the rasterio CRS."""
+        """``(transform, crs)``: la transformación afín de las esquinas de píxel y el CRS de rasterio.
+
+        La transformación pasa de (columna, fila) a (x, y) en metros. Se calcula a partir de los
+        centros de píxel guardados, así que necesita al menos dos píxeles en cada eje.
+        """
+        # rasterio solo hace falta aquí: la transformación afín y el objeto CRS
         import rasterio.crs
         import rasterio.transform
 
+        # los centros de píxel guardados, en metros
         x_centres = np.asarray(self.dataset["x"].values, dtype="float64")
         y_centres = np.asarray(self.dataset["y"].values, dtype="float64")
         pixel_width = float(x_centres[1] - x_centres[0])     # +10 m
-        pixel_step_y = float(y_centres[1] - y_centres[0])    # -10 m (north up)
-        # the origin is the corner of the first pixel, half a pixel from its centre
+        pixel_step_y = float(y_centres[1] - y_centres[0])    # −10 m (norte arriba)
+        # el origen es la esquina del primer píxel, a medio píxel de su centro (5 m al oeste y
+        # 5 m al norte); from_origin recibe el alto del píxel en positivo
         transform = rasterio.transform.from_origin(x_centres[0] - pixel_width / 2.0,
                                                    y_centres[0] - pixel_step_y / 2.0,
                                                    pixel_width, -pixel_step_y)
-        return transform, rasterio.crs.CRS.from_wkt(self.crs_wkt)
+        return transform, rasterio.crs.CRS.from_wkt(self.crs_wkt)    # (Affine, CRS)
 
     def stream(self, chunk=None):
-        """Yield ``(time slice, {band: float32 array (dates, rows, cols)})`` block by block.
+        """Da ``(slice de tiempo, {banda: array float32 (fechas, filas, columnas)})`` bloque a bloque.
 
-        The blocks have the size ``pyintertidal.cube.SentinelCube.stream`` uses for the same
-        grid, so a function that reads blocks sees the same arrays from either cube.
+        Los bloques tienen el tamaño que usa ``pyintertidal.cube.SentinelCube.stream`` para la
+        misma rejilla (``time_block``), así que una función que lee bloques ve los mismos arrays
+        con cualquiera de los dos cubos. Cada bloque se lee a memoria entero (todas las bandas,
+        toda la rejilla); el slice dice qué fechas del cubo son.
+
+        Parámetros
+        ----------
+        chunk : int o None, fechas por bloque (None: la regla de ``time_block``).
+
+        Quién la llama: ``marea.extract`` (dos pasadas con ``T_CHUNK``),
+        ``stability.reference_and_clouds`` y ``water.calibrate_threshold``.
         """
-        dates_per_block = time_block(self.shape[0] * self.shape[1], chunk)
+        dates_per_block = time_block(self.shape[0] * self.shape[1], chunk)   # fechas por bloque
         for start in range(0, len(self.dates), dates_per_block):
-            block = slice(start, min(start + dates_per_block, len(self.dates)))
+            block = slice(start, min(start + dates_per_block, len(self.dates)))   # el último, más corto
+            # aquí es donde se leen de verdad los datos: un bloque de fechas de cada banda
             arrays = {band: np.asarray(self.dataset[band].isel(t=block).values)
                       for band in self.bands}
-            yield block, arrays
+            yield block, arrays             # el siguiente bloque no se lee hasta que se pide
 
     def __repr__(self):
-        """A one-line description: site, number of scenes and grid size."""
+        """Una descripción de una línea: estuario, escenas, tamaño de la rejilla y almacenes."""
+        # p. ej. ZarrCube('noia': 412 scenes, 1150 x 1300 px, 6 stores)
         return (f"ZarrCube({self.site!r}: {len(self.dates)} scenes, "
                 f"{self.shape[0]} x {self.shape[1]} px, {len(self.store_paths)} stores)")

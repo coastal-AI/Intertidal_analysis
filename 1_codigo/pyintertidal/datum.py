@@ -1,83 +1,171 @@
-"""datum.py: the constant C that turns a MAREA elevation into a height above NMMA (Spain only).
+"""datum.py: la constante C que pasa una cota MAREA a altura sobre el NMMA (solo en España).
 
-MAREA elevations are on the zero of the tide level at the mouth. A height above NMMA
-(REDNAP, mean sea level at Alicante; the datum of the PNOA LiDAR) is
+Qué hace
+    Las cotas de MAREA están sobre el cero del nivel de la marea en la bocana (el cero de la marea usada,
+    docs/METODO.md, sección 3.2), que no es un datum nacional. Una altura sobre el NMMA (REDNAP, el nivel medio del
+    mar en Alicante; el datum del LiDAR del PNOA) es
 
-    z_NMMA = z_level + C.
+        z_NMMA = z_nivel + C,
 
-At a record scene k the level's zero, in m above NMMA, is
+    con C la altura sobre el NMMA del cero de la marea del mapa, una constante por sitio. Este módulo tiene las
+    constantes y las fórmulas; el cálculo lo monta la sección 17 del cuaderno 02.
 
-    zero_k = Z0 + 0.5 D_k + 0.5 med   where the gauge of the boundary reads at the scene,
-             Z0 + D_k                 where it does not,
+De dónde sale C
+    En una escena k del registro, el cero del nivel, en m sobre el NMMA, es
 
-Z0 being the gauge's zero (CERO REDMAR) above NMMA, med the median of the gauge's cached
-record, and D_k the 25-hour mean of (gauge - EOT20) around the scene: the non-tidal level
-(mean sea level, surge and EOT20's seasonal terms). For a level of EOT20 alone (no gauge
-at the site) zero_k = 0.288 + (D_k at Ferrol2 - 2.161), the Villaviciosa rule. C is the
-mean of zero_k over the record's scenes with a D_k.
+        cero_k = Z0 + 0.5 D_k + 0.5 med   donde el mareógrafo de la marea en la bocana lee en la escena,
+                 Z0 + D_k                 donde no lee,
 
-Sources (read 2026-11-09):
-  Bilbao3 (REDMAR 3114): benchmark MAREOG.2-NEW 4.891 m NMMA and 6.954 m above CERO
-      REDMAR (2009), so Z0 = -2.063 m; https://portus.puertos.es/Portus/pdf/datums/3114.pdf
-  Ferrol2 (REDMAR 3217): benchmark NGX-804 = REDNAP 4583018, H 3.6793 m; CERO REDMAR
-      5.559 m below it, so Z0 = -1.880 m; https://portus.puertos.es/Portus/pdf/datums/3217.pdf
-  Mean sea level 2011 above NMMA (0.288 m on this coast: Ferrol2 +0.282, A Coruna +0.287,
+    con Z0 el cero del mareógrafo (CERO REDMAR) sobre el NMMA, med la mediana del registro del mareógrafo en la
+    copia local (la que se le resta en la sección 8 del cuaderno), y D_k la media de 25 horas de
+    (mareógrafo - EOT20) alrededor de la escena: el nivel no mareal (nivel medio del mar sobre el cero del
+    mareógrafo, temporales y la parte estacional que no coincide con los términos estacionales de EOT20).
+
+    Por qué esa fórmula. El mareógrafo mide G = E + D_k sobre su cero (la marea, que se supone la de EOT20, E, más
+    el nivel no mareal), así que el agua está a Z0 + E + D_k sobre el NMMA. El nivel de la marea en la bocana es
+    el consenso h = (E + (G - med)) / 2 = E + 0.5 D_k - 0.5 med donde el mareógrafo lee, y h = E (EOT20 solo)
+    donde no lee. El cero del nivel es la diferencia entre las dos alturas del agua, (Z0 + E + D_k) - h, que da
+    las dos líneas de arriba.
+
+    Para un nivel de EOT20 solo (sin mareógrafo en el sitio), cero_k = 0.288 + (D_k en Ferrol2 - 2.161): la regla
+    de Villaviciosa. 0.288 m es el nivel medio del mar de 2011 en esta costa sobre el NMMA y 2.161 m es la media
+    de 2011 de Ferrol2 sobre su CERO REDMAR; D_k - 2.161 es lo que el nivel no mareal de Ferrol2 se aparta de su
+    media de 2011 en la escena k, y se supone igual en el estuario.
+
+    C es la media de cero_k sobre las escenas del registro que tienen D_k.
+
+Dónde encaja
+    Sección 17 «Alturas sobre el NMMA» del cuaderno 02, solo con ``datum_rule = 'spain'``: arma la rejilla de
+    instantes a ±12 h 25 min de cada escena con ``HALF_MIN`` y ``STEP_MIN``, lee en ella EOT20 y el mareógrafo
+    (el de la bocana sobre su propio cero o, sin mareógrafo, Ferrol2), calcula D_k con ``mean_25h``, los ceros con
+    ``zero_of_scenes`` más ``Z0`` o con ``villaviciosa_zero``, y C como su media; la 1σ se toma de ``UNCERTAINTY``.
+    La sección 18 escribe la capa ``z_nmma`` = cota V0 + C.
+
+Contenido
+    Z0                         cero de cada mareógrafo (CERO REDMAR) sobre el NMMA (m)
+    MSL2011_NMMA, FER2_MSL2011 nivel medio de 2011 en NMMA y media de 2011 de Ferrol2 sobre su cero (m)
+    HALF_MIN, STEP_MIN         media ventana de 25 h y paso de la media (min)
+    UNCERTAINTY                1σ de C (m) en las verdades de validación
+    zero_of_scenes             cero_k de cada escena de un sitio con mareógrafo
+    villaviciosa_zero          cero de un nivel de EOT20 solo (regla de Villaviciosa)
+    mean_25h                   D_k, la media de 25 h de (mareógrafo - EOT20) alrededor de cada escena
+
+Fuentes (consultadas el 2026-11-09):
+  Bilbao3 (REDMAR 3114): la señal de nivelación MAREOG.2-NEW está a 4.891 m sobre el NMMA y a 6.954 m sobre el
+      CERO REDMAR (2009), así que Z0 = -2.063 m; https://portus.puertos.es/Portus/pdf/datums/3114.pdf
+  Ferrol2 (REDMAR 3217): la señal NGX-804 = REDNAP 4583018, H 3.6793 m; el CERO REDMAR está 5.559 m por debajo,
+      así que Z0 = -1.880 m; https://portus.puertos.es/Portus/pdf/datums/3217.pdf
+  Nivel medio del mar de 2011 sobre el NMMA (0.288 m en esta costa: Ferrol2 +0.282, A Coruña +0.287,
       Bilbao3 +0.296):
       https://portus.puertos.es/Portus/pdf/referencias/Descripcion_Referencia_NivelDelMar_es.pdf
-  Santander2 (san2): no tie of its CERO REDMAR to NMMA is used; its effective zero is
-      Z0_eff = 0.288 - 2.846 = -2.558 m, 2.846 m being Santander2's 2011 mean above its
-      CERO REDMAR (the Villaviciosa-type rule of notebooks/validation/est10_datum_cantabria.ipynb,
-      2026-11-24; sensitivities: the gauge's own 1998 tie +0.103 m, Bilbao3's 2011 mean
-      +0.008 m; 1-sigma 0.055 m by analogy with Villaviciosa).
-  PNOA heights: orthometric on REDNAP/NMMA with EGM08-REDNAP (3.8 cm):
+  Santander2 (san2): no se usa ningún enlace de su CERO REDMAR con el NMMA; su cero efectivo es
+      Z0_eff = 0.288 - 2.846 = -2.558 m, con 2.846 m la media de 2011 de Santander2 sobre su CERO REDMAR (la regla
+      de tipo Villaviciosa de notebooks/validation/est10_datum_cantabria.ipynb, 2026-11-24, un cuaderno del
+      repositorio original cuyas tablas están en 3_productos/tablas/est10/datum_cantabria/; sensibilidades: el
+      enlace propio del mareógrafo de 1998, +0.103 m; la media de 2011 de Bilbao3, +0.008 m; 1σ 0.055 m por
+      analogía con Villaviciosa).
+  Alturas del PNOA: ortométricas sobre REDNAP/NMMA con EGM08-REDNAP (3.8 cm):
       https://datos-geodesia.ign.es/geoide/EGM08-REDNAP_Spain_IGN.pdf
+
+Fuera de España este paso no existe: las cotas se quedan sobre el cero de la marea.
+
+Más detalle: docs/METODO.md, sección 8; valores fijos en docs/PARAMETROS.md, sección 10.
 """
 
-from __future__ import annotations
+from __future__ import annotations   # anotaciones de tipo como texto (compatibilidad entre versiones de Python)
 
-import numpy as np
+import numpy as np                   # arrays; pandas se importa dentro de mean_25h
 
-#: The gauge zero (CERO REDMAR) above NMMA (m); san2 is an effective zero (see the module docstring).
+#: El cero del mareógrafo (CERO REDMAR) sobre el NMMA (m), por código IOC: Bilbao3, Ferrol2 y Santander2. El de
+#: san2 es un cero efectivo (ver la cabecera del módulo), no un enlace medido.
 Z0 = {"bil3": -2.063, "fer2": -1.880, "san2": -2.558}
-#: The REDNAP-tied mean sea level of 2011 on this coast (m above NMMA) and Ferrol2's 2011 mean (m above its CERO REDMAR).
+#: El nivel medio del mar de 2011 de esta costa enlazado a REDNAP (m sobre el NMMA) y la media de 2011 de Ferrol2
+#: (m sobre su CERO REDMAR); los dos los usa la regla de Villaviciosa.
 MSL2011_NMMA, FER2_MSL2011 = 0.288, 2.161
-#: Half of 24 h 50 min, and the step of the 25-hour mean (min).
+#: La mitad de 24 h 50 min (745 min = 12 h 25 min) y el paso de la media de 25 horas (5 min). La ventana dura un día
+#: lunar (dos periodos de M2), de modo que lo que quede de marea en la diferencia mareógrafo - EOT20 se promedia.
 HALF_MIN, STEP_MIN = 745, 5
-#: 1-sigma uncertainty of C (m), from the validation truths: EGM08-REDNAP 3.8 cm, the
-#: transfer from the gauge to the estuary, the tie and D.
+#: Incertidumbre 1σ de C (m), de las verdades de validación: EGM08-REDNAP 3,8 cm, el paso del mareógrafo al
+#: estuario, el enlace y D. La sección 17 del cuaderno toma la de Villaviciosa sin mareógrafo o con san2, y la de
+#: Foz en los demás casos.
 UNCERTAINTY = {"urdaibai_2017": 0.042, "urdaibai_2024": 0.042, "foz_2016": 0.047, "eo_2020": 0.047,
-               "villaviciosa_2020": 0.055}
+               "villaviciosa_2020": 0.055}   # m; claves: estuario_año de la verdad LiDAR
 
 
 def zero_of_scenes(D, reads, z0, med):
-    """zero_k (m) of each scene: z0 + 0.5 D + 0.5 med where the gauge reads, z0 + D where not.
+    """cero_k (m) de cada escena: z0 + 0.5 D + 0.5 med donde el mareógrafo lee, z0 + D donde no.
 
-    D : (scenes,) 25-hour means (m), NaN stays NaN. reads : (scenes,) bool.
-    z0 : the gauge zero above NMMA (m). med : the median of the gauge record (m).
+    La deducción está en la cabecera del módulo: donde el mareógrafo lee, el nivel es el consenso (media de EOT20
+    y del mareógrafo menos su mediana) y su cero queda 0.5 D + 0.5 med por encima del cero del mareógrafo; donde no
+    lee, el nivel es EOT20 solo y su cero queda D por encima del cero del mareógrafo.
+
+    Parámetros
+    ----------
+    D : (escenas,) medias de 25 horas (m), de ``mean_25h``; un NaN sigue siendo NaN.
+    reads : (escenas,) bool, True donde el mareógrafo de la marea en la bocana tiene una medida a menos de 1 h de
+        la escena (es decir, donde entró en el consenso).
+    z0 : float, el cero del mareógrafo sobre el NMMA (m). El cuaderno pasa 0.0 (ceros sobre el cero del
+        mareógrafo) y suma ``Z0[gauge]`` después, si se conoce.
+    med : float, la mediana del registro del mareógrafo (m sobre su cero).
+
+    Devuelve
+    --------
+    float64 (escenas,): el cero del nivel en cada escena (m sobre el NMMA si z0 es el de ``Z0``).
+
+    Quién la llama: la sección 17 «Alturas sobre el NMMA» del cuaderno 02, en los sitios con mareógrafo.
     """
+    # arrays: D en metros, reads como bool
     D, reads = np.asarray(D, float), np.asarray(reads, bool)
+    # consenso donde el mareógrafo lee; EOT20 solo donde no
     return np.where(reads, z0 + 0.5 * D + 0.5 * med, z0 + D)
 
 
 def villaviciosa_zero(D_mean_fer2):
-    """zero (m above NMMA) of an EOT20-alone level: 0.288 + (D at Ferrol2 - 2.161)."""
+    """cero (m sobre el NMMA) de un nivel de EOT20 solo: 0.288 + (D en Ferrol2 - 2.161).
+
+    Parámetros
+    ----------
+    D_mean_fer2 : float o array (escenas,), la media de 25 h de (Ferrol2 - EOT20) (m). Pese al nombre, el cuaderno
+        pasa un valor por escena (el D_k de cada una) y luego hace la media de los ceros; la fórmula es la misma.
+
+    Devuelve
+    --------
+    float o array con la forma de la entrada: el cero en m sobre el NMMA.
+
+    Quién la llama: la sección 17 «Alturas sobre el NMMA» del cuaderno 02, cuando ``gauge`` es '' (sin mareógrafo).
+    """
+    # nivel medio de 2011 en NMMA, más lo que el nivel no mareal de Ferrol2 se aparta de su media de 2011
     return MSL2011_NMMA + (D_mean_fer2 - FER2_MSL2011)
 
 
 def mean_25h(G, E, grid, times):
-    """D_k: the mean of G - E over t_k +- 12 h 25 min in 5-min steps, for each instant.
+    """D_k: la media de G - E sobre t_k ± 12 h 25 min en pasos de 5 min, para cada instante.
 
-    G, E : gauge and model levels (m) on ``grid`` (a DatetimeIndex holding every instant
-    t_k + offset). Returns (len(times),) means; NaN where fewer than 80 % of the steps
-    have both values.
+    Parámetros
+    ----------
+    G, E : float (instantes de la rejilla,), los niveles del mareógrafo y del modelo (m) en ``grid``. G sobre el
+        cero propio del mareógrafo (con NaN donde no hay medida); E de EOT20.
+    grid : pandas.DatetimeIndex que contiene todos los instantes t_k + desfase, para cada escena y cada uno de los
+        299 desfases de -745 a +745 min cada 5; si falta alguno, KeyError.
+    times : pandas.DatetimeIndex (escenas,), los instantes t_k del registro.
+
+    Devuelve
+    --------
+    float64 (escenas,): las medias (m); NaN donde menos del 80 % de los pasos tienen los dos valores.
+
+    Quién la llama: la sección 17 «Alturas sobre el NMMA» del cuaderno 02.
     """
-    import pandas as pd
+    import pandas as pd                                       # los desfases como intervalos de tiempo
 
+    # posición de cada instante en la rejilla, para leer G y E sin buscar
     position = {instant: i for i, instant in enumerate(grid)}
+    # los 299 desfases de -745 a +745 min cada 5 min
     offsets = pd.to_timedelta(np.arange(-HALF_MIN, HALF_MIN + 1, STEP_MIN), unit="min")
-    D = np.full(len(times), np.nan)
+    D = np.full(len(times), np.nan)                           # (escenas,), NaN hasta que se calcule
     for k, instant in enumerate(times):
+        # mareógrafo menos modelo en los 299 instantes alrededor de la escena (m); NaN donde falta el mareógrafo
         differences = np.asarray([G[position[x]] - E[position[x]] for x in (instant + offsets)], float)
+        # solo con el 80 % de la ventana o más; la media ignora los NaN
         if np.isfinite(differences).mean() >= 0.8:
-            D[k] = np.nanmean(differences)
-    return D
+            D[k] = np.nanmean(differences)                    # m sobre el cero del mareógrafo
+    return D                                                  # (escenas,), NaN sin datos suficientes

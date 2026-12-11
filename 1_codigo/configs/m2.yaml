@@ -1,10 +1,29 @@
-# Settings of the delay fit (pyintertidal.marea.fit_section_delays), unchanged from the
-# 2026-11-23 production. Only the keys read by the code are kept; the key names are the
-# original ones, so that the records still match.
+# Ajustes del ajuste del retardo por tramo (pyintertidal.marea.fit_section_delays), sin cambios
+# desde la producción del 2026-11-23. Solo quedan las claves que lee el código; los nombres de
+# las claves son los originales, para que los registros sigan coincidiendo.
+#
+# Los lee marea.load_delay_settings. Cambiar cualquier valor cambia los retardos y deja de
+# reproducir los mapas de producción (docs/PARAMETROS.md, secciones 5 y 11).
 
-seed: 20260819          # random seed: pixel subsample of the fit (seed + 31) and the bootstrap (seed)
-sigma0_m: 0.20          # fixed width sigma (m), used only if no sigma grid is given (never in the production)
-sigma_perfil_m: [0.06, 0.1, 0.15, 0.22, 0.32, 0.45]   # widths sigma (m) profiled per pixel in the likelihood
-z_puntos: 60            # levels of the elevation grid profiled per pixel
+# semilla base de todo lo aleatorio del retardo: la muestra de píxeles del ajuste usa seed + 31,
+# los remuestreos de escenas del bootstrap usan seed y la muestra de píxeles de cada remuestreo b
+# usa seed + 100 + b
+seed: 20260819
+
+# anchura σ fija de la curva (m); solo se usa si no se da la rejilla de anchuras de abajo, así que
+# en MAREA no se usa nunca (tampoco en la producción)
+sigma0_m: 0.20
+
+# anchuras σ de la curva (m) que se perfilan en cada píxel dentro de la verosimilitud: para cada
+# retardo candidato, cada píxel se queda con su mejor anchura, para que un desajuste de escala no
+# se cuele en el retardo
+sigma_perfil_m: [0.06, 0.1, 0.15, 0.22, 0.32, 0.45]
+
+# niveles de la rejilla de cotas que se perfilan en cada píxel, de la marea mínima − 0,3 m a la
+# máxima + 0,3 m del registro sin retardo
+z_puntos: 60
+
+# píxeles por tramo en la muestra del ajuste; m2a es el nombre del estimador del retardo
+# (tide_estimators.m2a_rasch)
 max_px_banda:
-  m2a: 1200             # at most this many pixels per section in the fit (600 in the bootstrap)
+  m2a: 1200             # como mucho 1200 píxeles por tramo en el ajuste (600 en el bootstrap, fijado en marea.py)

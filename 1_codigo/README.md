@@ -6,8 +6,15 @@ Aquí está solo lo necesario para hacer mapas MAREA:
 2. hacer su mapa;
 3. hacerlo para muchos estuarios a la vez.
 
-El método se explica en [`docs/METODO.md`](docs/METODO.md). Los registros que justifican cada decisión están en
-[`../2_registros/`](../2_registros/README.md) y los mapas ya hechos en [`../3_productos/`](../3_productos/README.md).
+Si es la primera vez que entras, empieza por [`docs/EMPIEZA_AQUI.md`](docs/EMPIEZA_AQUI.md). El método se explica en
+[`docs/METODO.md`](docs/METODO.md); el recorrido del código, función por función, en
+[`docs/MAPA_DEL_CODIGO.md`](docs/MAPA_DEL_CODIGO.md); las palabras, en [`docs/GLOSARIO.md`](docs/GLOSARIO.md). Los
+registros que justifican cada decisión están en [`../2_registros/`](../2_registros/README.md) y los mapas ya hechos en
+[`../3_productos/`](../3_productos/README.md).
+
+Los módulos y las funciones conservan los nombres de la librería original (en inglés). Las claves de salida se
+renombraron al inglés; las equivalencias con los nombres antiguos están en la sección 18 del cuaderno 02 y en la tabla
+de «De dónde viene cada pieza». Los comentarios, las docstrings, los cuadernos y la documentación están en español.
 
 ## Qué hay
 
@@ -15,11 +22,12 @@ El método se explica en [`docs/METODO.md`](docs/METODO.md). Los registros que j
 1_codigo/
 ├── notebooks/
 │   ├── 01_download_site.ipynb   descarga un estuario a almacenes Zarr anuales hasta tener N escenas utilizables
-│   └── 02_marea_map.ipynb       el mapa MAREA de un estuario a partir de sus almacenes (20 secciones)
+│   ├── 02_marea_map.ipynb       el mapa MAREA de un estuario a partir de sus almacenes (20 secciones)
+│   └── ejemplo/                 el cuaderno 02 ya ejecutado sobre la Bahía de Santander (2023-2025), para leerlo
 ├── scripts/run_campaign.py      lanza 01 y/o 02 para una lista de estuarios, varios a la vez (papermill o nbclient)
 ├── estuaries/
 │   ├── example.json             tres estuarios gallegos de ejemplo
-│   ├── europe.json              458 estuarios, rías y lagunas de Europa (cajas e información)
+│   ├── europe.json              estuarios, rías, bahías mareales y lagunas de Europa (cajas e información)
 │   ├── europe_map.html          los polígonos de europe.json sobre OpenStreetMap
 │   └── europe_sources.md        fuentes y licencias de esa lista
 ├── pyintertidal/                la librería (nombres de módulos y funciones del proyecto original)
@@ -38,7 +46,9 @@ El método se explica en [`docs/METODO.md`](docs/METODO.md). Los registros que j
 │   ├── provenance.py            huellas de los almacenes y del código
 │   └── net.py                   certificados TLS para las llamadas de red
 ├── configs/                     m2.yaml (ajuste del retardo) y overpass_corrections.json
-├── docs/                        METODO.md, GUIA.md, CAMPANA.md, PARAMETROS.md y figuras/
+├── docs/                        EMPIEZA_AQUI.md, METODO.md, MAPA_DEL_CODIGO.md, GLOSARIO.md, GUIA.md,
+│                                CAMPANA.md, PARAMETROS.md, figuras/ y ARQUITECTURA.md (la guía visual:
+│                                el código y el método en diagramas sencillos)
 ├── tests/                       pruebas rápidas sin red (pytest)
 └── requirements.txt
 ```
@@ -77,24 +87,24 @@ Todos los parámetros de cada cuaderno están en su primera celda y se describen
 
 ## Dónde está cada paso del método
 
-La tabla completa, paso por paso con su función y su sección del cuaderno 02, está en
-[`docs/METODO.md`, sección 11](docs/METODO.md#11-dónde-está-cada-paso-en-el-código). En resumen:
+La tabla completa, con las estructuras de datos que pasan de un paso a otro, está en
+[`docs/MAPA_DEL_CODIGO.md`](docs/MAPA_DEL_CODIGO.md#2-el-mapa-de-un-estuario-sección-a-sección). En resumen:
 
 | Sección del cuaderno 02 | Función |
 |---|---|
-| 4 The data cube | `zarr_cube.ZarrCube` |
-| 5-6 Umbral y cribado | `water.calibrate_threshold`, `stability.reference_and_clouds`, `stability.filter_dates` |
-| 7 Píxeles intermareales | `marea.extract` |
-| 8-9 Marea en la bocana y por escena | `boundary.PyTMDBoundary`, `boundary.GaugeBoundary`, `boundary.EnsembleBoundary`, `overpass.load_overpass` |
-| 10 Registro mojado/seco | `marea.record_arrays` |
+| 4 El cubo de datos | `zarr_cube.ZarrCube` |
+| 5-6 Umbral de agua y cribado de escenas | `water.calibrate_threshold`, `stability.reference_and_clouds`, `stability.filter_dates` |
+| 7 Frecuencia de agua y píxeles intermareales | `marea.extract` |
+| 8-9 Marea en la bocana; hora de paso y marea de cada escena | `boundary.PyTMDBoundary`, `boundary.GaugeBoundary`, `boundary.EnsembleBoundary`, `overpass.load_overpass` |
+| 10 Registro de miradas mojadas y secas | `marea.record_arrays` |
 | 11 Bocana, distancia y tramos | `marea.mouth_distance` (`geometry.mouth_seeds`, `geometry.along_distance`), `tide_estimators.make_bands_fixed` |
-| 12 Retardo por tramo | `marea.fit_section_delays` (`tide_estimators.m2a_rasch`, `bootstrap_lags`) |
+| 12 Retardo de cada tramo | `marea.fit_section_delays` (`tide_estimators.m2a_rasch`, `bootstrap_lags`) |
 | 13 Retardo de cada píxel | `marea.pixel_delays` (`tide_estimators.smooth_lag_profile`) |
-| 14 Cota V0 y regla de calidad | `marea.invert_with_delays`, `marea.invert_series` (`elevation._fit_block`) |
-| 15 Lectura MAREA-0 | `marea.reading_at_ndwi_zero` |
+| 14 Cota V0 y regla de calidad | `marea.invert_with_delays`, `marea.invert_series` (`elevation._fit_block`); `hypsometry.curve_with_uncertainty` (la curva hipsométrica: se guarda en la 18 y se dibuja en la 19) |
+| 15 Lectura en NDWI = 0 (MAREA-0) | `marea.reading_at_ndwi_zero` |
 | 16 Limpieza de la máscara | `masks.clean_production` |
-| 17 Alturas en NMMA | `datum.mean_25h`, `datum.zero_of_scenes`, `datum.villaviciosa_zero` |
-| 18-20 Productos y procedencia | `hypsometry.curve_with_uncertainty`, `provenance.cube_fingerprint` |
+| 17 Alturas sobre el NMMA | `datum.mean_25h`, `datum.zero_of_scenes`, `datum.villaviciosa_zero` |
+| 18-20 Productos, vistas rápidas y procedencia | `marea.save_json`, `provenance.cube_fingerprint` |
 
 ## De dónde viene cada pieza
 
@@ -125,3 +135,9 @@ Las claves de salida pasan al inglés. Son las mismas cifras con otro nombre: `z
   2023-2025: las 29 matrices comparadas son idénticas.
 * La reproducción completa de San Vicente se describe en
   [`../2_registros/ejecuciones/reproduccion_san_vicente.md`](../2_registros/ejecuciones/reproduccion_san_vicente.md).
+* Los comentarios y docstrings en español se añadieron después de esas comprobaciones, sin cambiar la lógica: el
+  árbol sintáctico de cada fichero de la librería (sin docstrings) es idéntico al anterior. Fuera de comentarios y
+  docstrings solo cambiaron textos: en los dos cuadernos se tradujeron los mensajes que se imprimen y los de las aserciones, y
+  `tests/test_notebook_02.py` cambió los títulos de sección que espera. Pero la procedencia de cada
+  mapa (`provenance.json`) guarda el sha256 de los ficheros de código, que sí cambió; por eso los mapas hechos antes
+  no coinciden byte a byte en esa huella, aunque la lógica sea la misma.
